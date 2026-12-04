@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T07:17:32+00:00",
+  "as_of": "2026-12-04T07:58:45+00:00",
   "companies": [
     {
       "ticker": "NVDA",
@@ -534,7 +534,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0001045810-26-000075",
           "analyzed_at": "2026-10-01T04:41:32+00:00",
@@ -999,7 +999,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0001730168-26-000080",
           "analyzed_at": "2026-10-01T04:51:22+00:00",
@@ -1547,7 +1547,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0000002488-26-000191",
           "analyzed_at": "2026-11-04T19:45:52+00:00",
@@ -2073,7 +2073,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0000804328-26-000128",
           "analyzed_at": "2026-11-05T06:46:45+00:00",
@@ -2582,7 +2582,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0000097476-26-000169",
           "analyzed_at": "2026-10-23T18:51:35+00:00",
@@ -3127,7 +3127,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0001628280-26-058235",
           "analyzed_at": "2026-10-01T05:01:34+00:00",
@@ -3609,7 +3609,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0000707549-26-000054",
           "analyzed_at": "2026-10-23T00:58:42+00:00",
@@ -4136,7 +4136,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0000723125-26-000023",
           "analyzed_at": "2026-10-09T12:36:19+00:00",
@@ -4703,7 +4703,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0001193125-26-436133",
           "analyzed_at": "2026-10-28T22:35:49+00:00",
@@ -5219,7 +5219,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0001193125-26-389274",
           "analyzed_at": "2026-10-01T05:03:21+00:00",
@@ -5241,16 +5241,6 @@
       "cik": "0001108524",
       "fundamentals": {
         "quarters": [
-          {
-            "end": "2024-10-31",
-            "revenue": 9444000000.0,
-            "net_income": 1527000000.0,
-            "net_margin": 0.1617,
-            "revenue_yoy": 0.083,
-            "debt_to_equity": 0.1441,
-            "current_ratio": 1.1058,
-            "negative_equity": false
-          },
           {
             "end": "2025-01-31",
             "revenue": 9993000000.0,
@@ -5320,19 +5310,29 @@
             "debt_to_equity": 1.0237,
             "current_ratio": 0.8385,
             "negative_equity": false
+          },
+          {
+            "end": "2026-10-31",
+            "revenue": 11630000000.0,
+            "net_income": 2034000000.0,
+            "net_margin": 0.1749,
+            "revenue_yoy": 0.1336,
+            "debt_to_equity": 0.9593,
+            "current_ratio": 0.7301,
+            "negative_equity": false
           }
         ],
         "latest": {
-          "period_end": "2026-07-31",
-          "revenue_yoy": 0.1083,
-          "net_margin": 0.3108,
-          "debt_to_equity": 1.0237,
-          "current_ratio": 0.8385
+          "period_end": "2026-10-31",
+          "revenue_yoy": 0.1336,
+          "net_margin": 0.1749,
+          "debt_to_equity": 0.9593,
+          "current_ratio": 0.7301
         },
         "trend": {
-          "revenue_yoy_slope": 0.0078,
-          "net_margin_change_yoy": 0.1265,
-          "debt_to_equity_change_yoy": 0.8861
+          "revenue_yoy_slope": 0.0014,
+          "net_margin_change_yoy": -0.0284,
+          "debt_to_equity_change_yoy": 0.8187
         },
         "concepts_used": {
           "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -5345,20 +5345,20 @@
           "debt_current": "LongTermDebtCurrent"
         },
         "cash_flow": {
-          "period_end": "2026-07-31",
-          "revenue_ttm": 43938000000.0,
-          "operating_cash_flow_ttm": 15750000000.0,
-          "capex_ttm": 596000000.0,
-          "fcf_ttm": 15154000000.0,
-          "sbc_ttm": 3665000000.0,
-          "fcf_margin": 0.3449,
-          "sbc_pct_revenue": 0.0834,
-          "fcf_less_sbc_margin": 0.2615,
-          "cash": 8310000000.0,
-          "short_term_investments": 3093000000.0,
-          "debt": 39288000000.0,
-          "shares_outstanding": 823000000.0,
-          "shares_as_of": "2026-08-20",
+          "period_end": "2026-10-31",
+          "revenue_ttm": 45309000000.0,
+          "operating_cash_flow_ttm": 15068000000.0,
+          "capex_ttm": 625000000.0,
+          "fcf_ttm": 14443000000.0,
+          "sbc_ttm": 3836000000.0,
+          "fcf_margin": 0.3188,
+          "sbc_pct_revenue": 0.0847,
+          "fcf_less_sbc_margin": 0.2341,
+          "cash": 6624000000.0,
+          "short_term_investments": 702000000.0,
+          "debt": 39295000000.0,
+          "shares_outstanding": 796000000.0,
+          "shares_as_of": "2026-11-27",
           "concepts": {
             "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
             "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
@@ -5367,35 +5367,9 @@
         },
         "warnings": []
       },
-      "fundamentals_as_of": "2026-10-01T05:13:29+00:00",
+      "fundamentals_as_of": "2026-12-04T07:56:20+00:00",
       "qualitative": {
         "filings": [
-          {
-            "accession": "0001108524-24-000034",
-            "form": "10-Q",
-            "filed": "2024-12-04",
-            "period_end": "2024-10-31",
-            "analyzed_at": "2026-10-01T04:24:39+00:00",
-            "model": "llama3.2:3b",
-            "prompt_version": "v2",
-            "status": "ok",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000034/crm-20241031.htm",
-            "mda_chars": 52371,
-            "chars_analyzed": 24051,
-            "tone": "bullish",
-            "tone_score": 0.723,
-            "tone_rationale": "Management is confident in the company's growth levers and expects to see improvements in operating expenses.",
-            "red_flags": [
-              {
-                "category": "impairment_writedown",
-                "summary": "Strategic investment losses increased",
-                "quote": "our strategic investment portfolio losses were primarily driven by impairments on privately held equity investments of $242 million."
-              }
-            ],
-            "unverified_flags_dropped": 0,
-            "non_flags_dropped": 13,
-            "pattern_flags": 0
-          },
           {
             "accession": "0001108524-25-000006",
             "form": "10-K",
@@ -5554,11 +5528,50 @@
             "unverified_flags_dropped": 2,
             "non_flags_dropped": 12,
             "pattern_flags": 1
+          },
+          {
+            "accession": "0001108524-26-000260",
+            "form": "10-Q",
+            "filed": "2026-12-03",
+            "period_end": "2026-10-31",
+            "analyzed_at": "2026-12-04T07:56:20+00:00",
+            "model": "llama3.2:3b",
+            "prompt_version": "v2",
+            "status": "ok",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm",
+            "mda_chars": 52328,
+            "chars_analyzed": 24088,
+            "tone": "bullish",
+            "tone_score": 0.778,
+            "tone_rationale": "Management is confident in the company's growth prospects and expects continued improvements in operating expenses.",
+            "red_flags": [
+              {
+                "category": "customer_concentration",
+                "summary": "Attrition rate increased",
+                "quote": "attrition represents the reduction or loss of the annualized value of our contracts with customers."
+              },
+              {
+                "category": "restructuring_layoffs",
+                "summary": "Restructuring charge recorded",
+                "quote": "In the three and nine months ended October 31, 2026, we incurred approximately $71 million and $245 million, respectively, of costs related to our restructuring initiatives, which were primarily related to employee transitions, severance payments and employee benefits.",
+                "source": "pattern"
+              }
+            ],
+            "unverified_flags_dropped": 1,
+            "non_flags_dropped": 13,
+            "pattern_flags": 1
           }
         ]
       },
-      "qualitative_as_of": "2026-10-01T05:13:31+00:00",
+      "qualitative_as_of": "2026-12-04T07:58:41+00:00",
       "recent_filings": [
+        {
+          "form": "10-Q",
+          "filed": "2026-12-03",
+          "accession": "0001108524-26-000260",
+          "items": [],
+          "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm"
+        },
         {
           "form": "8-K",
           "filed": "2026-12-02",
@@ -5637,45 +5650,42 @@
             "Officer or director change"
           ],
           "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000131/crm-20260528.htm"
-        },
-        {
-          "form": "10-Q",
-          "filed": "2026-05-28",
-          "accession": "0001108524-26-000127",
-          "items": [],
-          "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000127/crm-20260430.htm"
         }
       ],
       "score": {
-        "composite": 67.6,
-        "rating": "Buy",
-        "rationale": "Buy \u2014 margin improving, though tight liquidity.",
+        "composite": 56.2,
+        "rating": "Hold",
+        "rationale": "Hold \u2014 revenue up 13% YoY but restructuring layoffs flagged 2 filings running.",
         "quant": {
-          "score": 61.2,
-          "raw": 61.17612666666665,
+          "score": 49.3,
+          "raw": 49.27111999999999,
           "parts": {
-            "revenue_growth": 60.9,
-            "net_margin": 91.7,
-            "liquidity": 27.1,
-            "leverage": 41.5
+            "revenue_growth": 63.7,
+            "net_margin": 52.0,
+            "liquidity": 18.4,
+            "leverage": 43.1
           },
           "missing": [],
           "negative_equity": false
         },
         "qualitative": {
-          "score": 82.5,
-          "raw": 82.5,
+          "score": 72.5,
+          "raw": 72.5,
           "parts": {
             "tone": 75.0,
-            "red_flags": 90.0
+            "red_flags": 70.0
           },
           "tone": "bullish",
           "tone_shift": 0,
           "consecutive_bearish": 0,
           "flags": [
             {
-              "category": "restructuring_layoffs",
+              "category": "customer_concentration",
               "consecutive_filings": 1
+            },
+            {
+              "category": "restructuring_layoffs",
+              "consecutive_filings": 2
             }
           ]
         },
@@ -5683,11 +5693,11 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
-          "filing": "0001108524-26-000190",
-          "analyzed_at": "2026-10-01T04:51:31+00:00",
-          "fundamentals_as_of": "2026-10-01T05:13:29+00:00"
+          "filing": "0001108524-26-000260",
+          "analyzed_at": "2026-12-04T07:56:20+00:00",
+          "fundamentals_as_of": "2026-12-04T07:56:20+00:00"
         }
       },
       "rating_history": [
@@ -5701,6 +5711,12 @@
           "rating": "Buy",
           "composite": 69.1,
           "cause": "reanalysis"
+        },
+        {
+          "at": "2026-12-04T07:58:45+00:00",
+          "rating": "Hold",
+          "composite": 56.2,
+          "cause": "new_filing"
         }
       ]
     },
@@ -6198,7 +6214,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0000796343-26-000156",
           "analyzed_at": "2026-10-01T05:03:04+00:00",
@@ -6654,7 +6670,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0000896878-26-000045",
           "analyzed_at": "2026-11-20T07:15:58+00:00",
@@ -7184,7 +7200,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0001373715-26-000096",
           "analyzed_at": "2026-10-28T22:38:31+00:00",
@@ -7688,7 +7704,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0001327567-26-000033",
           "analyzed_at": "2026-11-19T20:37:24+00:00",
@@ -8210,7 +8226,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0000320193-26-000026",
           "analyzed_at": "2026-11-03T14:14:22+00:00",
@@ -8764,7 +8780,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0000858877-26-000185",
           "analyzed_at": "2026-11-18T07:28:58+00:00",
@@ -9311,7 +9327,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0000051143-26-000095",
           "analyzed_at": "2026-10-22T12:54:33+00:00",
@@ -9886,7 +9902,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0001467373-26-000049",
           "analyzed_at": "2026-10-16T12:54:29+00:00",
@@ -10494,7 +10510,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-03T07:17:32+00:00",
+        "scored_at": "2026-12-04T07:58:45+00:00",
         "basis": {
           "filing": "0001645590-26-000080",
           "analyzed_at": "2026-10-01T05:05:17+00:00",

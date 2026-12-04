@@ -1,147 +1,103 @@
 {
   "ticker": "CRM",
-  "generated_at": "2026-10-01T17:15:47+00:00",
+  "generated_at": "2026-12-04T07:58:42+00:00",
   "previous": {
-    "accession": "0001108524-26-000127",
-    "form": "10-Q",
-    "filed": "2026-05-28",
-    "period_end": "2026-04-30",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000127/crm-20260430.htm"
-  },
-  "current": {
     "accession": "0001108524-26-000190",
     "form": "10-Q",
     "filed": "2026-08-27",
     "period_end": "2026-07-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/crm-20260731.htm"
   },
+  "current": {
+    "accession": "0001108524-26-000260",
+    "form": "10-Q",
+    "filed": "2026-12-03",
+    "period_end": "2026-10-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm"
+  },
   "counts": {
-    "unchanged": 50,
+    "unchanged": 38,
     "figures": 16,
-    "revised": 24,
-    "added": 16,
+    "revised": 45,
+    "added": 7,
     "removed": 6,
-    "boilerplate": 0
+    "boilerplate": 1
   },
   "items": [
     {
       "kind": "revised",
       "topics": [
+        "guidance",
         "liquidity"
       ],
       "key": true,
-      "changed_words": 76,
-      "basis": "ytd",
+      "changed_words": 63,
       "diff": [
         [
           "=",
-          "\u2022Net Income per Share: For the"
+          "In March 2026, we entered into accelerated share repurchase agreements (the \u201cASR Agreements\u201d) with a syndicate of financial institutions to repurchase an aggregate of $25.0 billion of our common stock and received an initial delivery of approximately 103 million shares at an average price per share of"
         ],
         [
           "-",
-          "three"
+          "$198.34, which represents approximately 80 percent"
         ],
         [
           "+",
-          "six"
+          "$198.34. In October 2026, upon final settlement"
         ],
         [
           "=",
-          "months ended"
+          "of the"
+        ],
+        [
+          "+",
+          "ASR Agreements, we received approximately 30 million additional shares of our common stock, bringing the"
+        ],
+        [
+          "=",
+          "total"
+        ],
+        [
+          "+",
+          "number of"
+        ],
+        [
+          "=",
+          "shares"
         ],
         [
           "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
+          "expected to be"
         ],
         [
           "=",
-          "2026, diluted net income per share was"
+          "repurchased under the ASR"
         ],
         [
           "-",
-          "$2.42"
+          "Agreements. The final settlement"
         ],
         [
           "+",
-          "$6.67"
+          "Agreements to approximately 133 million shares at an average price per share"
         ],
         [
           "=",
-          "as compared to diluted net income per share of"
+          "of"
         ],
         [
           "-",
-          "$1.59"
+          "repurchased shares is expected to occur in the third quarter of fiscal 2027."
         ],
         [
           "+",
-          "$3.55"
-        ],
-        [
-          "=",
-          "from a year ago."
-        ],
-        [
-          "+",
-          "Gains (losses) on strategic investments impacted our diluted net income per share by $2.87 and ($0.05) for the six months ended July 31, 2026 and 2025, respectively, based on a U.S. tax rate of 23.5%."
-        ],
-        [
-          "=",
-          "Our $25 billion"
-        ],
-        [
-          "-",
-          "Accelerated Share Repurchase (\u201cASR Agreements\u201d) executed"
-        ],
-        [
-          "+",
-          "accelerated share repurchase program, which commenced"
-        ],
-        [
-          "=",
-          "in March"
-        ],
-        [
-          "-",
-          "2026"
-        ],
-        [
-          "+",
-          "2026,"
-        ],
-        [
-          "=",
-          "resulted in the repurchase of approximately 103 million shares"
-        ],
-        [
-          "-",
-          "in the period and benefitted"
-        ],
-        [
-          "+",
-          "which benefited"
-        ],
-        [
-          "=",
-          "our diluted net income per share by"
-        ],
-        [
-          "-",
-          "$0.14."
-        ],
-        [
-          "+",
-          "$0.57 for the six months ended July 31, 2026."
+          "$187.91."
         ]
       ],
       "similarity": 0.68
     },
     {
-      "kind": "added",
+      "kind": "removed",
       "topics": [
         "guidance"
       ],
@@ -155,175 +111,8 @@
         "guidance"
       ],
       "key": true,
-      "changed_words": 65,
-      "text": "In June 2026, the Company entered into an agreement to acquire Intercom, Inc. (\u201cFin\u201d), a customer agent platform providing autonomous, end-to-end AI service agents, for approximately $3.6 billion in cash, and subject to customary purchase price adjustments. The acquisition is expected to close in the third quarter of the Company\u2019s fiscal year 2027, subject to customary closing conditions, including the receipt of required regulatory approvals."
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "liquidity"
-      ],
-      "key": true,
-      "changed_words": 52,
-      "diff": [
-        [
-          "=",
-          "The net cash used in financing activities during the"
-        ],
-        [
-          "-",
-          "three"
-        ],
-        [
-          "+",
-          "six"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026 was primarily related to"
-        ],
-        [
-          "-",
-          "proceeds from the issuance of debt, net of issuance costs of $24.8 billion and proceeds from equity plans of $230 million partially offset by"
-        ],
-        [
-          "=",
-          "repurchases of common stock of"
-        ],
-        [
-          "-",
-          "$27.2"
-        ],
-        [
-          "+",
-          "$27.3"
-        ],
-        [
-          "=",
-          "billion, which includes our March 2026 accelerated share repurchase, and payments of dividends and equivalents of"
-        ],
-        [
-          "-",
-          "$365 million."
-        ],
-        [
-          "+",
-          "$729 million, partially offset by proceeds from the issuance of debt, net of issuance costs of $24.8 billion."
-        ]
-      ],
-      "similarity": 0.67
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "liquidity"
-      ],
-      "key": true,
-      "changed_words": 52,
-      "diff": [
-        [
-          "=",
-          "In March 2026, we entered into a $6.0 billion five-year senior unsecured term loan credit agreement (the \u201c2026 Term Loan Credit Agreement\u201d) with the lenders party thereto and JPMorgan Chase Bank, N.A., as administrative agent. The 2026 Term Loan Credit Agreement matures in March 2031. We used the full proceeds of the 2026 Term Loan Credit Agreement to"
-        ],
-        [
-          "+",
-          "settle all of the outstanding borrowings under our $4.0 billion 364-day Credit Agreement and our $2.0 billion Three-year Credit Agreement, which were originally entered into in June 2025 to finance the acquisition of Informatica. As of July 31, 2026, the full $6.0 billion was outstanding under the 2026 Term Loan Credit Agreement."
-        ]
-      ],
-      "similarity": 0.7
-    },
-    {
-      "kind": "removed",
-      "topics": [
-        "liquidity"
-      ],
-      "key": true,
-      "changed_words": 52,
-      "text": "settle all of the outstanding borrowings under our $4.0 billion 364-day Credit Agreement and our $2.0 billion Three-year Credit Agreement, which were originally entered into in June 2025 to finance the acquisition of Informatica. As of April 30, 2026, the full $6.0 billion was outstanding under the 2026 Term Loan Credit Agreement."
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "margins"
-      ],
-      "key": true,
-      "changed_words": 32,
-      "basis": "ytd",
-      "diff": [
-        [
-          "=",
-          "\u2022Income from Operations: For the"
-        ],
-        [
-          "-",
-          "three"
-        ],
-        [
-          "+",
-          "six"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026, income from operations was"
-        ],
-        [
-          "-",
-          "$2.3"
-        ],
-        [
-          "+",
-          "$4.7"
-        ],
-        [
-          "=",
-          "billion as compared to"
-        ],
-        [
-          "-",
-          "$1.9"
-        ],
-        [
-          "+",
-          "$4.3"
-        ],
-        [
-          "=",
-          "billion"
-        ],
-        [
-          "-",
-          "from a year ago. Operating margin, which represents income from operations as a percentage"
-        ],
-        [
-          "+",
-          "for the six months ended July 31, 2025."
-        ]
-      ],
-      "similarity": 0.63
+      "changed_words": 131,
+      "text": "In October 2026, we entered into an agreement to acquire Braze, Inc. (\u201cBraze\u201d), a provider of a leading customer engagement platform. Under the terms of the agreement, holders of Braze Class A common stock will receive $47.50 in cash per share and we will acquire all outstanding shares of common stock of Braze. The transaction represents an equity value of approximately $6.0 billion, or approximately $5.7 billion in enterprise value after adjusting for estimated net cash. The agreement also provides for our assumption of unvested equity awards held by Braze employees. We expect to fund the transaction with cash on our balance sheet. The acquisition is expected to close in our fiscal year 2028, subject to customary closing conditions, including approval by Braze\u2019s stockholders and the receipt of required regulatory approvals."
     },
     {
       "kind": "revised",
@@ -331,19 +120,31 @@
         "capacity"
       ],
       "key": true,
-      "changed_words": 26,
+      "changed_words": 51,
       "diff": [
         [
           "=",
-          "The net cash used in investing activities during the"
+          "The net cash"
         ],
         [
           "-",
-          "three"
+          "used in"
         ],
         [
           "+",
+          "provided by"
+        ],
+        [
+          "=",
+          "investing activities during the"
+        ],
+        [
+          "-",
           "six"
+        ],
+        [
+          "+",
+          "nine"
         ],
         [
           "=",
@@ -351,33 +152,359 @@
         ],
         [
           "-",
-          "April 30,"
+          "July"
         ],
         [
           "+",
-          "July 31,"
+          "October"
         ],
         [
           "=",
-          "2026 was primarily related to net outflows for acquisitions of $1.5 billion, of which $1.1 billion related to the Qualified acquisition, as well as net outflows from marketable securities activity of"
+          "31,"
         ],
         [
           "-",
-          "$676 million and capital expenditures of $145 million, partially offset by net inflows from strategic investment activity of $90"
+          "2026"
         ],
         [
           "+",
+          "2025"
+        ],
+        [
+          "=",
+          "was primarily related to net"
+        ],
+        [
+          "-",
+          "outflows for acquisitions of $1.5 billion, of which $1.1 billion related to the Qualified acquisition, as well as net outflows"
+        ],
+        [
+          "+",
+          "inflows"
+        ],
+        [
+          "=",
+          "from marketable securities activity of"
+        ],
+        [
+          "-",
           "$871"
+        ],
+        [
+          "+",
+          "$2.9 billion, partially offset by net outflows from strategic investment activity of $1.3 billion and capital expenditures of $453"
         ],
         [
           "=",
           "million."
         ]
       ],
-      "similarity": 0.84
+      "similarity": 0.52
     },
     {
-      "kind": "added",
+      "kind": "removed",
+      "topics": [
+        "guidance"
+      ],
+      "key": true,
+      "changed_words": 50,
+      "text": "As of July 31, 2026, we expect approximately $170 million to $190 million in future cash payments related to our restructuring initiatives, primarily related to workforce costs, such as severance payments. We generally expect to satisfy these commitments with cash on our balance sheet and cash provided by operating activities."
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "capacity"
+      ],
+      "key": true,
+      "changed_words": 37,
+      "diff": [
+        [
+          "=",
+          "Cost of subscription and support revenues primarily consists of"
+        ],
+        [
+          "-",
+          "expenses related to our"
+        ],
+        [
+          "=",
+          "employee-related costs, which includes salaries, benefits and stock-based compensation expense,"
+        ],
+        [
+          "+",
+          "as well as the costs of"
+        ],
+        [
+          "=",
+          "delivering our"
+        ],
+        [
+          "-",
+          "service"
+        ],
+        [
+          "+",
+          "services"
+        ],
+        [
+          "=",
+          "and providing support, including"
+        ],
+        [
+          "-",
+          "the costs of"
+        ],
+        [
+          "=",
+          "data center"
+        ],
+        [
+          "-",
+          "capacity, certain"
+        ],
+        [
+          "+",
+          "costs,"
+        ],
+        [
+          "=",
+          "fees paid to"
+        ],
+        [
+          "-",
+          "various"
+        ],
+        [
+          "=",
+          "third parties for the use of their technology, services and data, and allocated overhead. Our cost of subscription and support revenues also includes amortization of"
+        ],
+        [
+          "-",
+          "certain acquisition-related"
+        ],
+        [
+          "=",
+          "intangible"
+        ],
+        [
+          "-",
+          "assets, such as the amortization of the cost"
+        ],
+        [
+          "+",
+          "assets"
+        ],
+        [
+          "=",
+          "associated with"
+        ],
+        [
+          "-",
+          "an"
+        ],
+        [
+          "+",
+          "technologies of"
+        ],
+        [
+          "=",
+          "acquired"
+        ],
+        [
+          "-",
+          "company\u2019s developed technology."
+        ],
+        [
+          "+",
+          "companies."
+        ],
+        [
+          "=",
+          "Also included in the cost of subscription and support revenues are expenses incurred supporting the free user base of Slack, including third-party hosting costs and employee-related costs specific to customer experience and technical operations."
+        ]
+      ],
+      "similarity": 0.83
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "capacity"
+      ],
+      "key": true,
+      "changed_words": 30,
+      "diff": [
+        [
+          "=",
+          "The net cash used in investing activities during the"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31,"
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2026"
+        ],
+        [
+          "=",
+          "was primarily related to net outflows"
+        ],
+        [
+          "+",
+          "for acquisitions of $6.2 billion and net outflows"
+        ],
+        [
+          "=",
+          "from strategic"
+        ],
+        [
+          "-",
+          "investment"
+        ],
+        [
+          "+",
+          "investments"
+        ],
+        [
+          "=",
+          "activity of"
+        ],
+        [
+          "-",
+          "$279 million and capital expenditures of $314 million,"
+        ],
+        [
+          "+",
+          "$1.2 billion,"
+        ],
+        [
+          "=",
+          "partially offset by net inflows from marketable securities activity of"
+        ],
+        [
+          "-",
+          "$245 million."
+        ],
+        [
+          "+",
+          "$1.5 billion."
+        ]
+      ],
+      "similarity": 0.83
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance"
+      ],
+      "key": true,
+      "changed_words": 27,
+      "diff": [
+        [
+          "=",
+          "In the three and"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026, we incurred approximately"
+        ],
+        [
+          "-",
+          "$94"
+        ],
+        [
+          "+",
+          "$71"
+        ],
+        [
+          "=",
+          "million and"
+        ],
+        [
+          "-",
+          "$174"
+        ],
+        [
+          "+",
+          "$245"
+        ],
+        [
+          "=",
+          "million, respectively, of costs related to our restructuring initiatives, which were primarily related to employee transitions, severance payments and employee benefits."
+        ],
+        [
+          "-",
+          "We do not expect to incur significant additional charges in connection with our restructuring initiatives in the near term."
+        ]
+      ],
+      "similarity": 0.75
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance"
+      ],
+      "key": true,
+      "changed_words": 23,
+      "basis": "ytd",
+      "diff": [
+        [
+          "=",
+          "We expect that research and development expenses will likely remain consistent as a percentage of revenue over time as we continue investing in new and existing technologies, including AI, agents, Data Cloud offerings, and the integration of"
+        ],
+        [
+          "+",
+          "recent acquisitions. We plan to reinvest savings from efficiencies realized from the rapid deployment of generative AI technologies to accelerate our product roadmap."
+        ]
+      ],
+      "similarity": 0.76
+    },
+    {
+      "kind": "removed",
       "topics": [
         "guidance"
       ],
@@ -388,42 +515,564 @@
     {
       "kind": "revised",
       "topics": [
-        "guidance",
         "liquidity"
       ],
       "key": true,
-      "changed_words": 14,
+      "changed_words": 62,
+      "diff": [
+        [
+          "-",
+          "\u2022Net Income per Share: For the six months ended July 31, 2026, diluted net income per share was $6.67 as compared to diluted net income per share of $3.55 from a year ago. Gains (losses) on strategic investments impacted our"
+        ],
+        [
+          "=",
+          "diluted net income per share by"
+        ],
+        [
+          "-",
+          "$2.87"
+        ],
+        [
+          "+",
+          "$3.33"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "($0.05)"
+        ],
+        [
+          "+",
+          "$0.16"
+        ],
+        [
+          "=",
+          "for the"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026 and 2025, respectively, based on a U.S. tax rate of 23.5%. Our $25 billion accelerated share repurchase program, which"
+        ],
+        [
+          "-",
+          "commenced"
+        ],
+        [
+          "+",
+          "settled"
+        ],
+        [
+          "=",
+          "in"
+        ],
+        [
+          "-",
+          "March"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "2026, resulted in the repurchase of approximately"
+        ],
+        [
+          "-",
+          "103"
+        ],
+        [
+          "+",
+          "133"
+        ],
+        [
+          "=",
+          "million"
+        ],
+        [
+          "-",
+          "shares"
+        ],
+        [
+          "+",
+          "shares,"
+        ],
+        [
+          "=",
+          "which benefited our diluted net income per share by"
+        ],
+        [
+          "-",
+          "$0.57"
+        ],
+        [
+          "+",
+          "$0.89"
+        ],
+        [
+          "=",
+          "for the"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026."
+        ]
+      ],
+      "similarity": 0.72
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance"
+      ],
+      "key": true,
+      "changed_words": 35,
       "diff": [
         [
           "=",
-          "In March 2026, we entered into"
+          "In"
         ],
         [
           "-",
-          "the ASR Agreements"
+          "June"
         ],
         [
           "+",
-          "accelerated share repurchase agreements (the \u201cASR Agreements\u201d)"
+          "November"
         ],
         [
           "=",
-          "with a syndicate of financial institutions to repurchase an aggregate of $25.0 billion of our common stock and received an initial delivery of approximately 103 million shares at an average price per share of $198.34, which represents approximately 80 percent of the total shares expected to be repurchased under the ASR Agreements. The final settlement of repurchased shares is expected to occur in the"
+          "2026,"
         ],
         [
           "-",
-          "second half"
+          "the Company"
         ],
         [
           "+",
-          "third quarter"
+          "we"
         ],
         [
           "=",
-          "of fiscal 2027."
+          "entered into an agreement to acquire"
+        ],
+        [
+          "-",
+          "Intercom,"
+        ],
+        [
+          "+",
+          "Cresta Intelligence,"
+        ],
+        [
+          "=",
+          "Inc."
+        ],
+        [
+          "-",
+          "(\u201cFin\u201d),"
+        ],
+        [
+          "+",
+          "(\u201cCresta\u201d),"
+        ],
+        [
+          "=",
+          "a"
+        ],
+        [
+          "+",
+          "provider of a voice-first"
+        ],
+        [
+          "=",
+          "customer"
+        ],
+        [
+          "-",
+          "agent platform providing autonomous, end-to-end AI service agents,"
+        ],
+        [
+          "+",
+          "experience operating system,"
+        ],
+        [
+          "=",
+          "for approximately"
+        ],
+        [
+          "-",
+          "$3.6"
+        ],
+        [
+          "+",
+          "$2.7"
+        ],
+        [
+          "=",
+          "billion in cash,"
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "=",
+          "subject to customary purchase price adjustments. The acquisition is expected to close in the"
+        ],
+        [
+          "-",
+          "third"
+        ],
+        [
+          "+",
+          "first"
+        ],
+        [
+          "=",
+          "quarter of"
+        ],
+        [
+          "-",
+          "the Company\u2019s"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          "fiscal year"
+        ],
+        [
+          "-",
+          "2027,"
+        ],
+        [
+          "+",
+          "2028,"
+        ],
+        [
+          "=",
+          "subject to customary closing conditions, including the receipt of required regulatory approvals."
         ]
       ],
-      "similarity": 0.93
+      "similarity": 0.77
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance"
+      ],
+      "key": true,
+      "changed_words": 31,
+      "diff": [
+        [
+          "=",
+          "The revenue growth rates of each of our service offerings, as described below in \u201cResults of Operations,\u201d fluctuate from quarter to quarter and over time. Additionally, we manage the total balanced product portfolio to deliver solutions to our customers and, as a result, the revenue result for each offering is not necessarily indicative of the results to be expected for any subsequent quarter. In addition, some of our Cloud Service offerings have similar features and functions. For example, customers may use our Sales, Service or Platform service offerings to record account and contact information, which are similar features across these service offerings. Depending on a customer\u2019s actual and projected business requirements, more than one"
+        ],
+        [
+          "+",
+          "service offering may satisfy the customer\u2019s current and future needs. We record revenue based on the individual products ordered by a customer, not according to the customer\u2019s business requirements and usage."
+        ]
+      ],
+      "similarity": 0.88
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 30,
+      "diff": [
+        [
+          "=",
+          "As of"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026, our principal sources of liquidity were cash, cash"
+        ],
+        [
+          "-",
+          "equivalents"
+        ],
+        [
+          "+",
+          "equivalents,"
+        ],
+        [
+          "=",
+          "and marketable securities totaling"
+        ],
+        [
+          "-",
+          "$11.4"
+        ],
+        [
+          "+",
+          "$7.3"
+        ],
+        [
+          "=",
+          "billion and accounts receivable of"
+        ],
+        [
+          "-",
+          "$6.3"
+        ],
+        [
+          "+",
+          "$6.4"
+        ],
+        [
+          "=",
+          "billion. Our cash equivalents and marketable securities are comprised primarily of corporate notes and obligations, U.S. treasury securities,"
+        ],
+        [
+          "-",
+          "U.S. agency obligations,"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          "asset-backed"
+        ],
+        [
+          "-",
+          "securities, foreign government obligations, mortgage-backed obligations, covered bonds, time deposits, money market mutual funds and municipal"
+        ],
+        [
+          "=",
+          "securities. Our Revolving Loan Credit Agreement (as defined below), which provides the ability to borrow up to $5.0 billion in unsecured financing (the \u201cCredit Facility\u201d) as of"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026, also serves as a source of liquidity."
+        ]
+      ],
+      "similarity": 0.87
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance"
+      ],
+      "key": true,
+      "changed_words": 30,
+      "diff": [
+        [
+          "=",
+          "The net cash provided by operating activities during the"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026 was primarily comprised of net income of"
+        ],
+        [
+          "-",
+          "$5.6"
+        ],
+        [
+          "+",
+          "$7.7"
+        ],
+        [
+          "=",
+          "billion, adjusted for non-cash items, including"
+        ],
+        [
+          "-",
+          "$3.2"
+        ],
+        [
+          "+",
+          "$3.6"
+        ],
+        [
+          "=",
+          "billion of gains on strategic investments,"
+        ],
+        [
+          "-",
+          "$2.0"
+        ],
+        [
+          "+",
+          "$2.9"
+        ],
+        [
+          "=",
+          "billion of depreciation and amortization, and"
+        ],
+        [
+          "-",
+          "$1.8"
+        ],
+        [
+          "+",
+          "$2.8"
+        ],
+        [
+          "=",
+          "billion of stock-based compensation expense. Net cash provided by operating activities can be significantly impacted by factors such as growth in new business, timing of cash receipts from customers, vendor payment terms and timing of payments to vendors. Net cash provided by operating activities during the"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026 was further benefited by the change in accounts receivable, net of"
+        ],
+        [
+          "-",
+          "$8.0"
+        ],
+        [
+          "+",
+          "$8.1"
+        ],
+        [
+          "=",
+          "billion, partially offset by the changes in unearned revenue of"
+        ],
+        [
+          "-",
+          "$5.6"
+        ],
+        [
+          "+",
+          "$7.5 billion and costs capitalized to obtain revenue contracts of $1.6"
+        ],
+        [
+          "=",
+          "billion. As our business continues to grow, and assuming our expenses remain in line with or less than our revenue growth, we expect to continue to see growth in net cash provided by operating activities."
+        ]
+      ],
+      "similarity": 0.97
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 15,
+      "diff": [
+        [
+          "=",
+          "In the future, we may enter into arrangements to acquire or invest in complementary businesses, services, technologies and intellectual property rights. To facilitate these acquisitions or investments, we may seek additional equity or debt financing, which may not be available on terms favorable to us or at all, impacting our ability to complete subsequent acquisitions or investments."
+        ],
+        [
+          "-",
+          "For example, we entered into certain credit agreements in connection with our acquisition of Informatica."
+        ],
+        [
+          "=",
+          "See discussion in \u201cDebt\u201d below."
+        ]
+      ],
+      "similarity": 0.89
     },
     {
       "kind": "revised",
@@ -435,43 +1084,51 @@
       "diff": [
         [
           "=",
-          "As of"
+          "The net cash used in financing activities during the"
         ],
         [
           "-",
-          "April 30,"
+          "six"
         ],
         [
           "+",
-          "July 31,"
+          "nine"
         ],
         [
           "=",
-          "2026, we had senior unsecured"
+          "months ended"
         ],
         [
           "-",
-          "debt"
+          "July"
         ],
         [
           "+",
-          "notes"
+          "October"
         ],
         [
           "=",
-          "outstanding, with maturities starting in March 2028 and extending through March 2066, with a total carrying value of $33.3 billion. We were in compliance with all debt covenants as of"
+          "31, 2026 was primarily related to repurchases of common stock of $27.3 billion, which includes our"
         ],
         [
           "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
+          "March 2026"
         ],
         [
           "=",
-          "2026."
+          "accelerated share repurchase, and payments of dividends and equivalents of"
+        ],
+        [
+          "-",
+          "$729 million,"
+        ],
+        [
+          "+",
+          "$1.1 billion,"
+        ],
+        [
+          "=",
+          "partially offset by proceeds from the issuance of debt, net of issuance costs of $24.8 billion."
         ]
       ],
       "similarity": 0.97
@@ -479,591 +1136,75 @@
     {
       "kind": "revised",
       "topics": [
-        "guidance"
-      ],
-      "key": true,
-      "changed_words": 49,
-      "diff": [
-        [
-          "=",
-          "The net cash provided by operating activities during the"
-        ],
-        [
-          "-",
-          "three"
-        ],
-        [
-          "+",
-          "six"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026 was primarily comprised of net income of"
-        ],
-        [
-          "-",
-          "$2.1"
-        ],
-        [
-          "+",
-          "$5.6"
-        ],
-        [
-          "=",
-          "billion, adjusted for non-cash items, including"
-        ],
-        [
-          "-",
-          "$985 million"
-        ],
-        [
-          "+",
-          "$3.2 billion of gains on strategic investments, $2.0 billion"
-        ],
-        [
-          "=",
-          "of depreciation and"
-        ],
-        [
-          "-",
-          "amortization"
-        ],
-        [
-          "+",
-          "amortization,"
-        ],
-        [
-          "=",
-          "and"
-        ],
-        [
-          "-",
-          "$857 million"
-        ],
-        [
-          "+",
-          "$1.8 billion"
-        ],
-        [
-          "=",
-          "of stock-based compensation expense. Net cash provided by operating activities can be significantly impacted by factors such as growth in new business, timing of cash receipts from customers, vendor payment terms and timing of payments to vendors. Net cash provided by operating activities during the"
-        ],
-        [
-          "-",
-          "three"
-        ],
-        [
-          "+",
-          "six"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026 was further benefited by the change in accounts receivable, net of"
-        ],
-        [
-          "-",
-          "$9.4 billion"
-        ],
-        [
-          "+",
-          "$8.0 billion,"
-        ],
-        [
-          "=",
-          "partially offset by the changes in unearned revenue of"
-        ],
-        [
-          "-",
-          "$4.0 billion and accounts payable and accrued expenses and other liabilities of $1.9"
-        ],
-        [
-          "+",
-          "$5.6"
-        ],
-        [
-          "=",
-          "billion. As our business continues to grow, and assuming our expenses remain in line with or less than our revenue growth, we expect to continue to see growth in net cash provided by operating activities."
-        ]
-      ],
-      "similarity": 0.93
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "capacity"
-      ],
-      "key": true,
-      "changed_words": 31,
-      "diff": [
-        [
-          "=",
-          "The net cash used in investing activities during the"
-        ],
-        [
-          "-",
-          "three"
-        ],
-        [
-          "+",
-          "six"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2025 was primarily related to net outflows from"
-        ],
-        [
-          "-",
-          "marketable securities activity of $1.2 billion, net outflows from"
-        ],
-        [
-          "=",
-          "strategic investment activity of"
-        ],
-        [
-          "-",
-          "$143"
-        ],
-        [
-          "+",
-          "$279"
-        ],
-        [
-          "=",
-          "million and capital expenditures of"
-        ],
-        [
-          "-",
-          "$179"
-        ],
-        [
-          "+",
-          "$314 million, partially offset by net inflows from marketable securities activity of $245"
-        ],
-        [
-          "=",
-          "million."
-        ]
-      ],
-      "similarity": 0.75
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "liquidity"
-      ],
-      "key": true,
-      "changed_words": 22,
-      "basis": "ytd",
-      "diff": [
-        [
-          "=",
-          "\u2022Dividend Program: For the"
-        ],
-        [
-          "-",
-          "three"
-        ],
-        [
-          "+",
-          "six"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026, we paid approximately"
-        ],
-        [
-          "-",
-          "$365"
-        ],
-        [
-          "+",
-          "$729"
-        ],
-        [
-          "=",
-          "million in dividends and dividend equivalents as compared to"
-        ],
-        [
-          "-",
-          "$402"
-        ],
-        [
-          "+",
-          "$801"
-        ],
-        [
-          "=",
-          "million"
-        ],
-        [
-          "-",
-          "from a year ago."
-        ],
-        [
-          "+",
-          "for the six months ended July 31, 2025."
-        ]
-      ],
-      "similarity": 0.8
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "guidance"
-      ],
-      "key": true,
-      "changed_words": 20,
-      "diff": [
-        [
-          "=",
-          "We expect"
-        ],
-        [
-          "+",
-          "that"
-        ],
-        [
-          "=",
-          "research and development expenses will likely remain consistent as a percentage of revenue over time as we continue investing in new and existing technologies, including AI, agents, Data Cloud offerings, and the integration of"
-        ],
-        [
-          "-",
-          "Informatica. Efficiencies realized from the rapid deployment of generative AI technologies will be reinvested to accelerate our product roadmap."
-        ]
-      ],
-      "similarity": 0.78
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "guidance",
-        "capacity"
-      ],
-      "key": true,
-      "changed_words": 19,
-      "diff": [
-        [
-          "-",
-          "During the three months ended April 30, 2026 and in future years, we have made, and"
-        ],
-        [
-          "+",
-          "We"
-        ],
-        [
-          "=",
-          "expect to continue to"
-        ],
-        [
-          "-",
-          "make,"
-        ],
-        [
-          "+",
-          "make"
-        ],
-        [
-          "=",
-          "additional investments in enterprise cloud computing services to allow us to scale with our customers and continue to evolve our security measures. We plan to upgrade or replace various internal systems to scale with our overall growth. While we continue to make investments in our infrastructure service providers to provide capacity for the growth of our business, our strategy may continue to change related to these investments and we may slow the pace of our investments."
-        ]
-      ],
-      "similarity": 0.92
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "demand"
-      ],
-      "key": true,
-      "changed_words": 18,
-      "diff": [
-        [
-          "=",
-          "The"
-        ],
-        [
-          "-",
-          "increase"
-        ],
-        [
-          "+",
-          "decrease"
-        ],
-        [
-          "=",
-          "in professional services and other revenues for the three"
-        ],
-        [
-          "+",
-          "and six"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026 was primarily due"
-        ],
-        [
-          "-",
-          "incremental revenue from Informatica which was partially offset by"
-        ],
-        [
-          "+",
-          "to"
-        ],
-        [
-          "=",
-          "less demand for larger, multi-year transformation engagements, which may continue in the near term."
-        ]
-      ],
-      "similarity": 0.81
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "guidance"
-      ],
-      "key": true,
-      "changed_words": 18,
-      "diff": [
-        [
-          "=",
-          "In the three"
-        ],
-        [
-          "+",
-          "and six"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026,"
-        ],
-        [
-          "+",
-          "we incurred"
-        ],
-        [
-          "=",
-          "approximately"
-        ],
-        [
-          "-",
-          "$80"
-        ],
-        [
-          "+",
-          "$94"
-        ],
-        [
-          "=",
-          "million"
-        ],
-        [
-          "+",
-          "and $174 million, respectively,"
-        ],
-        [
-          "=",
-          "of costs"
-        ],
-        [
-          "-",
-          "were incurred"
-        ],
-        [
-          "=",
-          "related to our restructuring initiatives, which"
-        ],
-        [
-          "-",
-          "was"
-        ],
-        [
-          "+",
-          "were"
-        ],
-        [
-          "=",
-          "primarily related to employee transitions, severance payments and employee benefits. We do not expect to incur significant additional charges in connection with our restructuring initiatives in the near term."
-        ]
-      ],
-      "similarity": 0.87
-    },
-    {
-      "kind": "figures",
-      "topics": [
-        "guidance"
-      ],
-      "key": true,
-      "changed_words": 8,
-      "diff": [
-        [
-          "=",
-          "As of"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026, there were no significant changes to our estimates of future payments under our fixed contractual obligations and commitments as presented in \u201cManagement\u2019s Discussion and Analysis of Financial Condition and Results of Operations\u201d included in Item 7 of Part II of our Annual Report on Form 10-K for the fiscal year ended January 31, 2026. For more information regarding our lease obligations as of"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026, see Note 5 \u201cLeases and Other Commitments\u201d to the condensed consolidated financial statements in Item 1 of Part I of this Quarterly Report on Form 10-Q. We generally expect to satisfy these commitments with cash on hand and cash provided by operating activities."
-        ]
-      ]
-    },
-    {
-      "kind": "figures",
-      "topics": [
-        "guidance"
-      ],
-      "key": true,
-      "changed_words": 8,
-      "diff": [
-        [
-          "=",
-          "As of"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026, we expect approximately"
-        ],
-        [
-          "-",
-          "$130"
-        ],
-        [
-          "+",
-          "$170"
-        ],
-        [
-          "=",
-          "million to"
-        ],
-        [
-          "-",
-          "$150"
-        ],
-        [
-          "+",
-          "$190"
-        ],
-        [
-          "=",
-          "million in future cash payments related to our restructuring initiatives, primarily related to workforce costs, such as severance payments. We generally expect to satisfy these commitments with cash on our balance sheet and cash provided by operating activities."
-        ]
-      ]
-    },
-    {
-      "kind": "figures",
-      "topics": [
-        "guidance",
         "liquidity"
       ],
       "key": true,
       "changed_words": 6,
+      "diff": [
+        [
+          "=",
+          "As of"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026, we were authorized to purchase a remaining $22.9 billion of the Company\u2019s common stock under the Share Repurchase Program. Subsequent to"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026, we have not completed any"
+        ],
+        [
+          "-",
+          "additional"
+        ],
+        [
+          "+",
+          "material"
+        ],
+        [
+          "=",
+          "share repurchases under the Share Repurchase Program."
+        ]
+      ],
+      "similarity": 0.97
+    },
+    {
+      "kind": "figures",
+      "topics": [
+        "guidance",
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 4,
       "basis": "ytd",
       "diff": [
         [
           "=",
-          "Interest expense primarily relates to our debt as well as our finance leases. Interest expense increased during the three"
+          "Interest expense primarily relates to our debt as well as our finance leases. Interest expense increased during the three and"
+        ],
+        [
+          "-",
+          "six"
         ],
         [
           "+",
-          "and six"
+          "nine"
         ],
         [
           "=",
@@ -1071,15 +1212,281 @@
         ],
         [
           "-",
-          "April 30,"
+          "July"
         ],
         [
           "+",
-          "July 31,"
+          "October"
         ],
         [
           "=",
-          "2026, primarily due to incremental interest expense associated with our March 2026 debt offering. We expect this debt offering to cause interest expense to increase as compared to prior year throughout fiscal 2027."
+          "31, 2026, primarily due to incremental interest expense associated with our March 2026 debt offering. We expect this debt offering to cause interest expense to increase as compared to prior year throughout fiscal 2027."
+        ]
+      ]
+    },
+    {
+      "kind": "figures",
+      "topics": [
+        "guidance"
+      ],
+      "key": true,
+      "changed_words": 4,
+      "diff": [
+        [
+          "=",
+          "As of"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026, there were no significant changes to our estimates of future payments under our fixed contractual obligations and commitments as presented in \u201cManagement\u2019s Discussion and Analysis of Financial Condition and Results of Operations\u201d included in Item 7 of Part II of our Annual Report on Form 10-K for the fiscal year ended January 31, 2026. For more information regarding our lease obligations as of"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026, see Note 5 \u201cLeases and Other Commitments\u201d to the condensed consolidated financial statements in Item 1 of Part I of this Quarterly Report on Form 10-Q. We generally expect to satisfy these commitments with cash on hand and cash provided by operating activities."
+        ]
+      ]
+    },
+    {
+      "kind": "boilerplate",
+      "topics": [
+        "guidance"
+      ],
+      "key": false,
+      "changed_words": 3,
+      "diff": [
+        [
+          "=",
+          "This Quarterly Report on Form 10-Q contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. All statements other than statements of historical fact, which may consist of, among other things, trend analyses and statements regarding future events, future financial performance, anticipated growth, and industry prospects, are forward-looking. Words such as \u201caims,\u201d \u201canticipates,\u201d \u201cassumes,\u201d \u201cbelieves,\u201d \u201ccommitments,\u201d \u201ccould,\u201d \u201cestimates,\u201d \u201cexpects,\u201d \u201cforecasts,\u201d \u201cforesees,\u201d \u201cgoals,\u201d \u201cintends,\u201d \u201cmay,\u201d \u201cplans,\u201d \u201cpredicts,\u201d \u201cprojects,\u201d \u201cseeks,\u201d \u201cshould,\u201d"
+        ],
+        [
+          "-",
+          "\u201ctargets\u201d"
+        ],
+        [
+          "+",
+          "\u201ctargets,\u201d \u201cwill,\u201d"
+        ],
+        [
+          "=",
+          "and \u201cwould,\u201d and variations of such words and similar expressions are intended to identify such forward-looking statements. These forward-looking statements are inherently uncertain and based on management\u2019s current expectations and assumptions, which are subject to risks and uncertainties that are difficult to predict, including those described in Part I, Item 2, \u201cManagement\u2019s Discussion and Analysis of Financial Condition and Results of Operations,\u201d Part I, Item 3, \u201cQuantitative and Qualitative Disclosures About Market Risk,\u201d Part II, Item 1A, \u201cRisk Factors,\u201d and elsewhere in this Quarterly Report on Form 10-Q. Moreover, we operate in a very competitive and rapidly changing environment and new risks emerge from time to time. It is not possible for our management to predict all risks, nor can we assess the impact of all factors on our business or the extent to which any factor, or combination of factors, may cause actual results or outcomes to differ materially from those contained in any forward-looking statements."
+        ]
+      ],
+      "similarity": 0.99
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 9,
+      "diff": [
+        [
+          "=",
+          "Our platform unites sales, service, marketing,"
+        ],
+        [
+          "-",
+          "commerce"
+        ],
+        [
+          "+",
+          "commerce,"
+        ],
+        [
+          "=",
+          "and IT teams by connecting customer data across systems,"
+        ],
+        [
+          "-",
+          "apps"
+        ],
+        [
+          "+",
+          "apps,"
+        ],
+        [
+          "=",
+          "and devices to create a complete view of customers. With this single source of customer truth and integrated artificial intelligence (\u201cAI\u201d), teams can be more responsive,"
+        ],
+        [
+          "-",
+          "productive"
+        ],
+        [
+          "+",
+          "productive,"
+        ],
+        [
+          "=",
+          "and efficient, deliver intelligent, personalized experiences across every channel and increase productivity. We continue to expand the capabilities of our autonomous AI agent layer integrated across our platform. Agentforce enables organizations to deploy autonomous agents that reason, make decisions, and execute tasks. Salesforce is the platform that powers how humans and agents work together, whether using Customer 360 apps, Slack,"
+        ],
+        [
+          "-",
+          "Headless 360,"
+        ],
+        [
+          "+",
+          "AIforce,"
+        ],
+        [
+          "=",
+          "or other user interfaces. We continue to invest for growth, including investing in generative and agentic AI across all products, which we believe will change how our customers help their customers, and continuously look to expand our leadership role in the cloud computing industry."
+        ]
+      ],
+      "similarity": 0.97
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 104,
+      "diff": [
+        [
+          "=",
+          "We continue to focus on several key growth levers, including driving"
+        ],
+        [
+          "+",
+          "adoption of"
+        ],
+        [
+          "=",
+          "multiple service"
+        ],
+        [
+          "-",
+          "offering adoption,"
+        ],
+        [
+          "+",
+          "offerings,"
+        ],
+        [
+          "=",
+          "increasing our penetration with enterprise and international"
+        ],
+        [
+          "-",
+          "customers"
+        ],
+        [
+          "+",
+          "customers,"
+        ],
+        [
+          "=",
+          "and expanding our industry-specific reach with more vertical software"
+        ],
+        [
+          "-",
+          "solutions."
+        ],
+        [
+          "+",
+          "solutions, as customers with these characteristics typically drive higher annual revenues and have lower attrition rates than our company averages."
+        ],
+        [
+          "=",
+          "These growth levers often require a more sophisticated go-to-market approach and, as a result, we may incur additional costs upfront to obtain new customers and expand our relationships with existing customers, including additional sales and marketing expenses specific to subscription and support revenue."
+        ],
+        [
+          "-",
+          "As a result, we have seen that customers with many of these characteristics drive higher annual revenues and have lower attrition rates than our company average."
+        ],
+        [
+          "=",
+          "In addition to these growth levers,"
+        ],
+        [
+          "-",
+          "our mergers and acquisitions framework has included several"
+        ],
+        [
+          "+",
+          "we have recently completed a number of"
+        ],
+        [
+          "=",
+          "acquisitions that have"
+        ],
+        [
+          "-",
+          "accelerated"
+        ],
+        [
+          "+",
+          "advanced"
+        ],
+        [
+          "=",
+          "our agentic"
+        ],
+        [
+          "-",
+          "roadmap, including our April 2026 acquisition of Qualified.com, Inc. (\u201cQualified\u201d), our November 2025 acquisition of Informatica, Inc. (\u201cInformatica\u201d) and our October 2025 acquisition of Regrello Corp. (\u201cRegrello\u201d). These acquisitions bring"
+        ],
+        [
+          "+",
+          "roadmap by bringing"
+        ],
+        [
+          "=",
+          "in key talent and technology to accelerate innovation."
+        ]
+      ],
+      "similarity": 0.64
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance",
+        "margins"
+      ],
+      "key": false,
+      "changed_words": 4,
+      "diff": [
+        [
+          "=",
+          "We are also focused on reducing our operating expenses to improve our operating margin. We have undertaken various restructuring initiatives to improve operating margins and continue advancing our ongoing commitment to profitable growth, which has included a reduction of our workforce, office"
+        ],
+        [
+          "-",
+          "space"
+        ],
+        [
+          "+",
+          "space,"
+        ],
+        [
+          "=",
+          "and data centers within certain markets. We continue to evaluate and operationalize future programs to drive further operational efficiencies, optimize our management"
+        ],
+        [
+          "-",
+          "structure"
+        ],
+        [
+          "+",
+          "structure,"
+        ],
+        [
+          "=",
+          "and increase cost optimization efforts to realize long-term sustainable growth. We expect to continue to experience improvements in our operating expenses as a percentage of revenue, which could include various restructuring initiatives or measured hiring initiatives to drive operational efficiencies."
         ]
       ],
       "similarity": 0.98
@@ -1088,7 +1495,7 @@
       "kind": "figures",
       "topics": [],
       "key": false,
-      "changed_words": 10,
+      "changed_words": 6,
       "diff": [
         [
           "=",
@@ -1096,11 +1503,11 @@
         ],
         [
           "-",
-          "three"
+          "six"
         ],
         [
           "+",
-          "six"
+          "nine"
         ],
         [
           "=",
@@ -1108,54 +1515,127 @@
         ],
         [
           "-",
-          "April 30,"
+          "July"
         ],
         [
           "+",
-          "July 31,"
+          "October"
         ],
         [
           "=",
-          "2026, revenue was"
+          "31, 2026, revenue was"
         ],
         [
           "-",
-          "$11.1"
-        ],
-        [
-          "+",
           "$22.5"
         ],
         [
-          "=",
-          "billion, an increase of"
-        ],
-        [
-          "-",
-          "13"
-        ],
-        [
           "+",
-          "12"
+          "$34.1"
         ],
         [
           "=",
-          "percent year-over-year."
+          "billion, an increase of 12 percent year-over-year."
         ]
       ]
-    },
-    {
-      "kind": "removed",
-      "topics": [],
-      "key": false,
-      "changed_words": 26,
-      "text": "of total revenue, increased to approximately 21 percent for the three months ended April 30, 2026 compared to approximately 20 percent in the prior year period."
     },
     {
       "kind": "figures",
       "topics": [],
       "key": false,
-      "changed_words": 16,
+      "changed_words": 12,
+      "basis": "ytd",
+      "diff": [
+        [
+          "=",
+          "\u2022Income from Operations: For the"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026, income from operations was"
+        ],
+        [
+          "-",
+          "$4.7"
+        ],
+        [
+          "+",
+          "$7.3"
+        ],
+        [
+          "=",
+          "billion as compared to"
+        ],
+        [
+          "-",
+          "$4.3"
+        ],
+        [
+          "+",
+          "$6.5"
+        ],
+        [
+          "=",
+          "billion for the"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2025."
+        ]
+      ]
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 39,
+      "text": "\u2022Net Income per Share: For the nine months ended October 31, 2026, diluted net income per share was $9.15 as compared to diluted net income per share of $5.73 from a year ago. Gains on strategic investments impacted our"
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 18,
       "diff": [
         [
           "=",
@@ -1163,11 +1643,11 @@
         ],
         [
           "-",
-          "three"
+          "six"
         ],
         [
           "+",
-          "six"
+          "nine"
         ],
         [
           "=",
@@ -1175,72 +1655,60 @@
         ],
         [
           "-",
-          "April 30,"
+          "July"
         ],
         [
           "+",
-          "July 31,"
+          "October"
         ],
         [
           "=",
-          "2026 was"
+          "31, 2026 was"
         ],
         [
           "-",
-          "$6.7"
+          "$8.0 billion, an increase of 10 percent year-over-year."
         ],
         [
           "+",
-          "$8.0"
+          "$9.6 billion."
         ],
         [
           "=",
-          "billion, an increase of"
+          "Total cash, cash equivalents and marketable securities as of"
         ],
         [
           "-",
-          "three"
+          "July"
         ],
         [
           "+",
-          "10"
+          "October"
         ],
         [
           "=",
-          "percent year-over-year. Total cash, cash equivalents and marketable securities as of"
+          "31, 2026 was"
         ],
         [
           "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026 was"
-        ],
-        [
-          "-",
-          "$11.8"
-        ],
-        [
-          "+",
           "$11.4"
+        ],
+        [
+          "+",
+          "$7.3"
         ],
         [
           "=",
           "billion."
         ]
       ],
-      "similarity": 0.95
+      "similarity": 0.87
     },
     {
       "kind": "figures",
       "topics": [],
       "key": false,
-      "changed_words": 12,
+      "changed_words": 10,
       "diff": [
         [
           "=",
@@ -1248,47 +1716,59 @@
         ],
         [
           "-",
-          "April 30,"
+          "July"
         ],
         [
           "+",
-          "July 31,"
+          "October"
         ],
         [
           "=",
-          "2026 was approximately"
+          "31, 2026 was approximately"
         ],
         [
           "-",
-          "$67.9"
-        ],
-        [
-          "+",
           "$66.3"
         ],
         [
-          "=",
-          "billion, an increase of 11 percent year-over-year. Current remaining performance obligation as of"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
           "+",
-          "July 31,"
+          "$65.3"
         ],
         [
           "=",
-          "2026 was approximately"
+          "billion, an increase of"
         ],
         [
           "-",
-          "$33.6"
+          "11"
         ],
         [
           "+",
+          "10"
+        ],
+        [
+          "=",
+          "percent year-over-year. Current remaining performance obligation as of"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026 was approximately"
+        ],
+        [
+          "-",
           "$33.5"
+        ],
+        [
+          "+",
+          "$33.6"
         ],
         [
           "=",
@@ -1297,189 +1777,73 @@
       ]
     },
     {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 6,
-      "diff": [
-        [
-          "=",
-          "Our diversified product portfolio and global customer base has provided us with operational resiliency across various geographies, products, and industry segments. During the"
-        ],
-        [
-          "-",
-          "first"
-        ],
-        [
-          "+",
-          "second"
-        ],
-        [
-          "=",
-          "quarter of fiscal 2027, we experienced"
-        ],
-        [
-          "-",
-          "sustained growth"
-        ],
-        [
-          "+",
-          "strong momentum"
-        ],
-        [
-          "=",
-          "in Agentforce Apps and Data 360, bolstered by the acquisition of Informatica."
-        ]
+      "kind": "figures",
+      "topics": [
+        "liquidity"
       ],
-      "similarity": 0.95
-    },
-    {
-      "kind": "revised",
-      "topics": [],
       "key": false,
-      "changed_words": 29,
+      "changed_words": 16,
       "basis": "ytd",
       "diff": [
         [
           "=",
-          "In addition, the expanding global scope of our business and the heightened volatility of global markets expose us to the risk of fluctuations in foreign currency markets. Total revenues in the"
+          "\u2022Dividend Program: For the"
         ],
         [
           "-",
-          "three"
-        ],
-        [
-          "+",
           "six"
         ],
         [
+          "+",
+          "nine"
+        ],
+        [
           "=",
           "months ended"
         ],
         [
           "-",
-          "April 30,"
+          "July"
         ],
         [
           "+",
-          "July 31,"
+          "October"
         ],
         [
           "=",
-          "2026 were positively impacted by approximately"
+          "31, 2026, we paid approximately"
         ],
         [
           "-",
-          "two"
+          "$729 million"
         ],
         [
           "+",
-          "one"
+          "$1.1 billion"
         ],
         [
           "=",
-          "percent"
+          "in dividends and dividend equivalents as compared to"
         ],
         [
           "-",
-          "in"
+          "$801 million"
         ],
         [
           "+",
-          "from"
+          "$1.2 billion"
         ],
         [
           "=",
-          "foreign currency fluctuations compared to the"
+          "for the"
         ],
         [
           "-",
-          "three"
-        ],
-        [
-          "+",
           "six"
         ],
         [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
           "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2025. Relative to"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2025, our current remaining performance obligation growth as of"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026 was"
-        ],
-        [
-          "-",
-          "positively"
-        ],
-        [
-          "+",
-          "minimally"
-        ],
-        [
-          "=",
-          "impacted"
-        ],
-        [
-          "-",
-          "by one percent"
-        ],
-        [
-          "=",
-          "compared to what would have been reported using constant currency rates. The impact of foreign currency fluctuations could impact our near-term results and ability to accurately predict our future results and earnings. The impact of these fluctuations can also be compounded by the seasonality of our business in which our fourth quarter has historically been our strongest quarter for new business and renewals."
-        ]
-      ],
-      "similarity": 0.97
-    },
-    {
-      "kind": "figures",
-      "topics": [],
-      "key": false,
-      "changed_words": 6,
-      "diff": [
-        [
-          "=",
-          "We derive our revenues from two sources: (1) subscription and support revenues and (2) professional services and other revenues. Subscription and support revenues accounted for approximately 95 percent of our total revenues for the"
-        ],
-        [
-          "-",
-          "three"
-        ],
-        [
-          "+",
-          "six"
+          "nine"
         ],
         [
           "=",
@@ -1487,577 +1851,70 @@
         ],
         [
           "-",
-          "April 30,"
+          "July"
         ],
         [
           "+",
-          "July 31,"
+          "October"
         ],
         [
           "=",
-          "2026."
-        ]
-      ]
-    },
-    {
-      "kind": "figures",
-      "topics": [],
-      "key": false,
-      "changed_words": 6,
-      "diff": [
-        [
-          "=",
-          "Subscription and support revenues primarily include subscription fees from customers accessing our enterprise cloud computing services (collectively, \u201cCloud Services\u201d), software license revenues from the sales of term software licenses, and support revenues from the sale of support and updates beyond the basic subscription fees or related to the sales of software licenses. Our Cloud Services allow customers to use our multi-tenant software without taking possession of the software. Revenue is generally recognized ratably over the contract term. Subscription and support revenues also include revenues associated with term software licenses that provide the customer with a right to use the software as it exists when made available. Revenues from term software licenses are generally recognized at the point in time when the software is made available to the customer. Revenue from support and updates is recognized as such support and updates are provided, which is generally ratably over the contract term. Changes in contract duration for multi-year term software licenses can impact the amount of revenues recognized upfront. Revenues from term software licenses represent less than ten percent of total subscription and support revenue for the three"
-        ],
-        [
-          "+",
-          "and six"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026."
-        ]
-      ],
-      "similarity": 0.99
-    },
-    {
-      "kind": "figures",
-      "topics": [],
-      "key": false,
-      "changed_words": 4,
-      "diff": [
-        [
-          "=",
-          "Our growth in revenues is also impacted by attrition. Attrition represents the reduction or loss of the annualized value of our contracts with customers. We calculate our attrition rate at a point in time on a trailing twelve-month basis as of the end of each month. In general, we exclude service offerings from acquisitions from our attrition calculation until they are fully integrated into our customer success organization. As of"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026, our attrition rate, excluding Slack self-service, Informatica, and current year acquisitions, was approximately eight percent."
+          "31, 2025."
         ]
       ]
     },
     {
       "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 5,
-      "diff": [
-        [
-          "=",
-          "The following tables set forth selected data for each of the periods indicated (in"
-        ],
-        [
-          "-",
-          "millions):"
-        ],
-        [
-          "+",
-          "millions, except percentage data):"
-        ]
-      ],
-      "similarity": 0.85
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 20,
-      "text": "2026 % of Total Revenues 2025 % of Total Revenues 2026 % of Total Revenues 2025 % of Total Revenues"
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 20,
-      "text": "2026 % of Total Revenues 2025 % of Total Revenues 2026 % of Total Revenues 2025 % of Total Revenues"
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 20,
-      "text": "2026 % of Total Revenues 2025 % of Total Revenues 2026 % of Total Revenues 2025 % of Total Revenues"
-    },
-    {
-      "kind": "figures",
       "topics": [],
       "key": false,
       "changed_words": 12,
-      "basis": "ytd",
       "diff": [
         [
           "=",
-          "The comparability of our operating results in the three"
-        ],
-        [
-          "+",
-          "and six"
-        ],
-        [
-          "=",
-          "months ended"
+          "Our diversified product portfolio and global customer base"
         ],
         [
           "-",
-          "April 30,"
+          "has"
         ],
         [
           "+",
-          "July 31,"
+          "have"
         ],
         [
           "=",
-          "2026 compared to the same period in fiscal 2026 was impacted by our recent acquisitions, including the acquisition of Informatica in November 2025. In our discussion of changes in our results of operations for the three"
-        ],
-        [
-          "+",
-          "and six"
-        ],
-        [
-          "=",
-          "months ended"
+          "provided us with operational resiliency across various geographies, products, and industry segments. During the"
         ],
         [
           "-",
-          "April 30,"
+          "second"
         ],
         [
           "+",
-          "July 31,"
+          "third"
         ],
         [
           "=",
-          "2026, compared to the same period in fiscal 2026, we may quantitatively disclose the impact of our acquired products and services for the one-year period subsequent to the acquisition date to the growth in certain of our revenues where such discussions would be meaningful. Expense contributions from our recent acquisitions for each of the respective period comparisons generally were not separately identifiable due to the integration of these businesses into our existing operations or were insignificant to our results of operations during the periods presented."
+          "quarter of fiscal 2027, we experienced strong momentum in"
+        ],
+        [
+          "-",
+          "Agentforce"
+        ],
+        [
+          "=",
+          "Apps and Data 360, bolstered by"
+        ],
+        [
+          "-",
+          "the acquisition of Informatica."
+        ],
+        [
+          "+",
+          "our recent acquisitions."
         ]
       ],
-      "similarity": 0.98
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 58,
-      "basis": "ytd",
-      "diff": [
-        [
-          "=",
-          "The increase in subscription and support revenues for the three"
-        ],
-        [
-          "+",
-          "and six"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026 was primarily caused by volume-driven increases from new business, which includes new customers,"
-        ],
-        [
-          "-",
-          "upgrades"
-        ],
-        [
-          "+",
-          "upgrades,"
-        ],
-        [
-          "=",
-          "and additional subscriptions from existing customers. Pricing was not a significant driver of the increase in revenues for"
-        ],
-        [
-          "-",
-          "the"
-        ],
-        [
-          "+",
-          "either"
-        ],
-        [
-          "=",
-          "period. Revenues from term software licenses, which are recognized at a point in time, represented approximately"
-        ],
-        [
-          "+",
-          "four percent and five percent of total subscription and support revenues for the three and six months ended July 31, 2026, respectively, and"
-        ],
-        [
-          "=",
-          "six percent of total subscription and support revenues for the three"
-        ],
-        [
-          "+",
-          "and six"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April 30, 2026 and"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2025. Subscription and support revenues accounted for approximately 95 percent of our total revenues for the three"
-        ],
-        [
-          "+",
-          "and six"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026 and"
-        ],
-        [
-          "+",
-          "95 percent for the three and six months ended July 31,"
-        ],
-        [
-          "=",
-          "2025."
-        ]
-      ],
-      "similarity": 0.82
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 16,
-      "diff": [
-        [
-          "=",
-          "The acquisition of Informatica in November 2025 contributed approximately"
-        ],
-        [
-          "-",
-          "$444"
-        ],
-        [
-          "+",
-          "$456 million and $900"
-        ],
-        [
-          "=",
-          "million of total revenues"
-        ],
-        [
-          "-",
-          "in"
-        ],
-        [
-          "+",
-          "for"
-        ],
-        [
-          "=",
-          "the three"
-        ],
-        [
-          "+",
-          "and six"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April 30, 2026."
-        ],
-        [
-          "+",
-          "July 31, 2026, respectively."
-        ]
-      ],
-      "similarity": 0.8
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 22,
-      "text": "2026 As a % of Total Subscription and Support Revenues 2025 As a % of Total Subscription and Support Revenues Growth Rate"
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 18,
-      "text": "(in millions) 2026 As a % of Total Revenues 2025 As a % of Total Revenues Growth Rate"
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 65,
-      "diff": [
-        [
-          "=",
-          "Revenues by geography are determined based on the region of the Salesforce contracting entity, which may be different than the region of the customer. The increase in revenues across all regions was primarily due to the continued execution of our business and growth strategy, including increasing our geographic reach primarily through extending our go-to-market capabilities globally."
-        ],
-        [
-          "-",
-          "Foreign currency"
-        ],
-        [
-          "+",
-          "Total revenues were minimally impacted due to fluctuations in foreign currencies during the three months ended July 31, 2026 compared to the three months ended July 31, 2025, and were"
-        ],
-        [
-          "=",
-          "positively impacted"
-        ],
-        [
-          "+",
-          "by one percent from foreign currency fluctuations during"
-        ],
-        [
-          "=",
-          "the"
-        ],
-        [
-          "-",
-          "year over year fluctuations in revenue by approximately two percent."
-        ],
-        [
-          "+",
-          "six months ended July 31, 2026 compared to the six months ended July 31, 2025."
-        ]
-      ],
-      "similarity": 0.69
-    },
-    {
-      "kind": "removed",
-      "topics": [],
-      "key": false,
-      "changed_words": 66,
-      "text": "For the three months ended April 30, 2026, the increase in cost of revenues in absolute dollars was primarily due to an increase in service delivery expenses and amortization of purchased intangibles, primarily associated with our acquisition of Informatica. Total cost of revenues as a percentage of total revenues during the three months ended April 30, 2026 was consistent with the same period a year ago."
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 17,
-      "text": "(in millions) 2026 As a % of Total Revenues 2025 As a % of Total Revenues Dollars"
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 17,
-      "text": "(in millions) 2026 As a % of Total Revenues 2025 As a % of Total Revenues Dollars"
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 66,
-      "text": "Cost of revenues increased in absolute dollars, and by one percent as a percentage of total revenues, for the three and six months ended July 31, 2026 compared to the same period a year ago, primarily as a result of an increase in service delivery expenses, including spend on hosting services and generative AI technologies, as well as amortization of intangible assets acquired through business combinations."
-    },
-    {
-      "kind": "removed",
-      "topics": [],
-      "key": false,
-      "changed_words": 73,
-      "text": "For the three months ended April 30, 2026, the increase in research and development expenses in absolute dollars was primarily due to an increase in employee-related costs, including stock-based compensation expense. Research and development expenses as a percentage of total revenues during the three months ended April 30, 2026 decreased by one percent from the same period a year ago due to our total revenues growth outpacing our research and development expenses growth."
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 17,
-      "text": "(in millions) 2026 As a % of Total Revenues 2025 As a % of Total Revenues Dollars"
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 17,
-      "text": "(in millions) 2026 As a % of Total Revenues 2025 As a % of Total Revenues Dollars"
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 103,
-      "text": "Research and development expenses as a percentage of total revenues during the three months ended July 31, 2026 increased by approximately one percent compared to the same period a year ago due to increased employee-related costs, as well as spend on hosting services and generative AI technologies. Research and development expenses as a percentage of total revenues during the six months ended July 31, 2026 were consistent compared to the same period a year ago. For the three and six months ended July 31, 2026, the increase in research and development expenses in absolute dollars was primarily attributable to these same cost drivers."
-    },
-    {
-      "kind": "removed",
-      "topics": [],
-      "key": false,
-      "changed_words": 86,
-      "text": "For the three months ended April 30, 2026, the increase in sales and marketing expenses in absolute dollars was primarily due to an increase in employee-related costs, including stock-based compensation expense, and increased amortization of purchased intangibles, primarily associated with our acquisition of Informatica. Sales and marketing expenses as a percentage of total revenues during the three months ended April 30, 2026 decreased by one percent from the same period a year ago due to our total revenues growth outpacing our sales and marketing expenses growth."
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 72,
-      "text": "Sales and marketing expenses as a percentage of total revenues during the three and six months ended July 31, 2026 were consistent compared to the same periods a year ago. For the three and six months ended July 31, 2026, the increase in sales and marketing expenses in absolute dollars was primarily due to an increase in employee-related costs, including stock-based compensation expense, and amortization of intangible assets acquired through business combinations."
-    },
-    {
-      "kind": "removed",
-      "topics": [],
-      "key": false,
-      "changed_words": 58,
-      "text": "For the three months ended April 30, 2026, the increase in general and administrative expenses in absolute dollars was primarily due to an increase in employee-related costs, including stock-based compensation expense. General and administrative expenses as a percentage of total revenues during the three months ended April 30, 2026 was consistent with the same period a year ago."
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 72,
-      "text": "General and administrative expenses as a percentage of total revenues during the three and six months ended July 31, 2026 decreased by approximately one percent compared to the same periods a year ago due to revenue growth outpacing our general and administrative expenses growth. For the three and six months ended July 31, 2026, general and administrative expenses were relatively flat in absolute dollars compared to the same period a year ago."
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 140,
-      "diff": [
-        [
-          "=",
-          "Gains (losses) on strategic investments, net consists primarily of mark-to-market adjustments related to observable price adjustments related to our privately held equity securities, our publicly held equity securities and other adjustments, including impairments. Our strategic investment portfolio continues to be affected by market conditions for companies in which we hold private securities, including the pace of technological change driven by AI and volatility in public equity markets. For the three months ended"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026,"
-        ],
-        [
-          "-",
-          "the net gain on"
-        ],
-        [
-          "=",
-          "our strategic investment portfolio"
-        ],
-        [
-          "-",
-          "was"
-        ],
-        [
-          "+",
-          "gains were"
-        ],
-        [
-          "=",
-          "primarily driven by"
-        ],
-        [
-          "-",
-          "realized gains on privately held equity investments of $350 million and"
-        ],
-        [
-          "=",
-          "unrealized gains on privately held equity investments of"
-        ],
-        [
-          "-",
-          "$328"
-        ],
-        [
-          "+",
-          "$2.9 billion, partially offset by impairments on privately held investments of $285 million. For the six months ended July 31, 2026, our strategic investment portfolio gains were primarily driven by unrealized gains on privately held equity investments of $3.2 billion and realized gains on sales of securities of $354"
-        ],
-        [
-          "=",
-          "million, partially offset by impairments on privately held investments of"
-        ],
-        [
-          "-",
-          "$119"
-        ],
-        [
-          "+",
-          "$404"
-        ],
-        [
-          "=",
-          "million."
-        ],
-        [
-          "-",
-          "The realized gains in the period were primarily comprised of a $268 million gain resulting from the exit of a privately held equity investment."
-        ],
-        [
-          "=",
-          "The unrealized gains"
-        ],
-        [
-          "+",
-          "for the three and six months ended July 31, 2026 include gains of $2.7 billion and $3.0 billion, respectively, related to the Company\u2019s investment"
-        ],
-        [
-          "=",
-          "in"
-        ],
-        [
-          "-",
-          "the period were primarily comprised of a $268 million mark-to-market gain from one privately held equity investment."
-        ],
-        [
-          "+",
-          "Anthropic."
-        ]
-      ],
-      "similarity": 0.67
+      "similarity": 0.88
     },
     {
       "kind": "revised",
@@ -2067,23 +1924,1025 @@
       "basis": "ytd",
       "diff": [
         [
+          "-",
+          "In addition, the expanding"
+        ],
+        [
+          "+",
+          "The"
+        ],
+        [
           "=",
-          "Other income primarily consists of"
+          "global scope of our business and the"
         ],
         [
           "-",
-          "interest"
-        ],
-        [
-          "+",
-          "investment"
+          "heightened"
         ],
         [
           "=",
-          "income on our marketable securities portfolio. Other income decreased during the three"
+          "volatility of global markets expose us to the risk of fluctuations in foreign"
+        ],
+        [
+          "-",
+          "currency markets."
         ],
         [
           "+",
+          "currencies."
+        ],
+        [
+          "=",
+          "Total revenues in the"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026 were positively impacted by approximately one percent from foreign currency fluctuations compared to the"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2025. Relative to"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2025, our current remaining performance obligation growth as of"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026 was minimally impacted compared to what would have been reported using constant currency rates. The impact of foreign currency fluctuations could impact our near-term results and ability to accurately predict our future results and earnings. The impact of these fluctuations can also be compounded by the seasonality of our business in which our fourth quarter has historically been our strongest quarter for new business and renewals."
+        ]
+      ],
+      "similarity": 0.97
+    },
+    {
+      "kind": "figures",
+      "topics": [],
+      "key": false,
+      "changed_words": 4,
+      "diff": [
+        [
+          "=",
+          "We derive our revenues from two sources: (1) subscription and support revenues and (2) professional services and other revenues. Subscription and support revenues accounted for approximately 95 percent of our total revenues for the"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026."
+        ]
+      ]
+    },
+    {
+      "kind": "figures",
+      "topics": [],
+      "key": false,
+      "changed_words": 4,
+      "diff": [
+        [
+          "=",
+          "Subscription and support revenues primarily include subscription fees from customers accessing our enterprise cloud computing services (collectively, \u201cCloud Services\u201d), software license revenues from the sales of term software licenses, and support revenues from the sale of support and updates beyond the basic subscription fees or related to the sales of software licenses. Our Cloud Services allow customers to use our multi-tenant software without taking possession of the software. Revenue is generally recognized ratably over the contract term. Subscription and support revenues also include revenues associated with term software licenses that provide the customer with a right to use the software as it exists when made available. Revenues from term software licenses are generally recognized at the point in time when the software is made available to the customer. Revenue from support and updates is recognized as such support and updates are provided, which is generally ratably over the contract term. Changes in contract duration for multi-year term software licenses can impact the amount of revenues recognized upfront. Revenues from term software licenses represent less than ten percent of total subscription and support revenue for the three and"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026."
+        ]
+      ]
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 31,
+      "text": "service offering may satisfy the customer\u2019s current and future needs. We record revenue based on the individual products ordered by a customer, not according to the customer\u2019s business requirements and usage."
+    },
+    {
+      "kind": "figures",
+      "topics": [],
+      "key": false,
+      "changed_words": 2,
+      "diff": [
+        [
+          "=",
+          "Our growth in revenues is also impacted by attrition. Attrition represents the reduction or loss of the annualized value of our contracts with customers. We calculate our attrition rate at a point in time on a trailing twelve-month basis as of the end of each month. In general, we exclude service offerings from acquisitions from our attrition calculation until they are fully integrated into our customer success organization. As of"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026, our attrition rate, excluding Slack self-service, Informatica, and current year acquisitions, was approximately eight percent."
+        ]
+      ]
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "liquidity"
+      ],
+      "key": false,
+      "changed_words": 2,
+      "diff": [
+        [
+          "=",
+          "Seasonal Nature of Unearned Revenue, Accounts"
+        ],
+        [
+          "-",
+          "Receivable"
+        ],
+        [
+          "+",
+          "Receivable,"
+        ],
+        [
+          "=",
+          "and Operating Cash Flow"
+        ]
+      ],
+      "similarity": 0.91
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "liquidity"
+      ],
+      "key": false,
+      "changed_words": 4,
+      "diff": [
+        [
+          "=",
+          "Unearned revenue primarily consists of billings to customers for our subscription service. Over 90 percent of the value of our billings to customers is for our subscription and support service. We generally invoice our customers in advance, in annual installments, and typical payment terms provide that our customers pay us within 30 days of invoice. Amounts that have been invoiced are recorded in accounts receivable and in unearned revenue or in revenue depending on whether transfer of control to customers has occurred. In general, we collect our billings in advance of the subscription service period. We typically issue renewal invoices in advance of the renewal service period, and depending on timing, the initial invoice for the subscription and services contract and the subsequent renewal invoice may occur in different quarters. There is a disproportionate weighting toward annual billings in the fourth quarter, primarily as a result of large enterprise account buying patterns. Our fourth quarter has historically been our strongest quarter for new business and renewals. The year-on-year compounding effect of this seasonality in both billing patterns and overall new and renewal business causes the value of invoices that we generate in the fourth quarter for both new business and renewals to increase as a proportion of our total annual billings. Accordingly, because of this billing activity, our first quarter is typically our largest collections and operating cash flow quarter. Generally, our second or third quarter has historically been our smallest operating cash flow quarter. Unearned revenues, accounts"
+        ],
+        [
+          "-",
+          "receivable"
+        ],
+        [
+          "+",
+          "receivable,"
+        ],
+        [
+          "=",
+          "and operating cash flow may also be impacted by acquisitions. For example, operating cash flows may be adversely impacted by acquisitions due to transaction costs, financing costs such as interest"
+        ],
+        [
+          "-",
+          "expense"
+        ],
+        [
+          "+",
+          "expense,"
+        ],
+        [
+          "=",
+          "and lower operating cash flows from the acquired entity."
+        ]
+      ],
+      "similarity": 0.99
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 13,
+      "diff": [
+        [
+          "-",
+          "Remaining"
+        ],
+        [
+          "+",
+          "The total remaining"
+        ],
+        [
+          "=",
+          "performance obligation is not necessarily indicative of future revenue growth and is influenced by several factors, including seasonality, the timing of renewals, average contract terms, foreign currency exchange"
+        ],
+        [
+          "-",
+          "rates"
+        ],
+        [
+          "+",
+          "rates,"
+        ],
+        [
+          "=",
+          "and fluctuations in new business growth."
+        ],
+        [
+          "-",
+          "Remaining"
+        ],
+        [
+          "+",
+          "The total remaining"
+        ],
+        [
+          "=",
+          "performance obligation is also impacted by acquisitions. Unbilled portions of the"
+        ],
+        [
+          "+",
+          "total"
+        ],
+        [
+          "=",
+          "remaining performance obligation denominated in foreign currencies are revalued each period based on the period end exchange rates. For multi-year subscription agreements billed annually, the associated unbilled balance and corresponding remaining performance obligation are typically high at the beginning of the contract period, zero just prior to renewal, and increase if the agreement is renewed. Low remaining performance obligation attributable to a particular subscription agreement is often associated with an impending renewal but may not be an indicator of the likelihood of renewal or future revenue from such customer. Changes in contract duration or the timing of delivery of professional services can impact remaining performance obligation as well as the allocation between current and"
+        ],
+        [
+          "-",
+          "non-current"
+        ],
+        [
+          "+",
+          "noncurrent"
+        ],
+        [
+          "=",
+          "remaining performance obligation."
+        ]
+      ],
+      "similarity": 0.97
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 9,
+      "diff": [
+        [
+          "=",
+          "We allocate overhead such as information technology infrastructure, rent, occupancy"
+        ],
+        [
+          "-",
+          "charges"
+        ],
+        [
+          "+",
+          "charges,"
+        ],
+        [
+          "=",
+          "and certain employee benefits based on headcount. As such, these types of expenses are reflected in each cost of revenue and operating expense"
+        ],
+        [
+          "-",
+          "category."
+        ],
+        [
+          "+",
+          "category, with the exception of restructuring."
+        ]
+      ],
+      "similarity": 0.88
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 19,
+      "diff": [
+        [
+          "=",
+          "Cost of professional services and other revenues consists primarily of employee-related costs associated with these services, the cost of subcontractors, certain third-party fees and allocated overhead. We believe that our professional services organization facilitates the adoption of our service offerings, helps us to secure larger subscription revenue contracts and"
+        ],
+        [
+          "+",
+          "supports our customers\u2019 success. The cost of professional services may exceed revenues from professional services in future fiscal periods."
+        ]
+      ],
+      "similarity": 0.84
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 19,
+      "text": "supports our customers\u2019 success. The cost of professional services may exceed revenues from professional services in future fiscal periods."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 14,
+      "diff": [
+        [
+          "=",
+          "Sales and marketing expenses"
+        ],
+        [
+          "-",
+          "make up the majority of our operating expenses and"
+        ],
+        [
+          "=",
+          "consist primarily of employee-related costs and commissions for our sales and marketing staff, as well as payments to partners, marketing programs and allocated overhead. Marketing"
+        ],
+        [
+          "-",
+          "programs"
+        ],
+        [
+          "+",
+          "program costs"
+        ],
+        [
+          "=",
+          "consist of advertising, events, corporate communications, brand"
+        ],
+        [
+          "-",
+          "building"
+        ],
+        [
+          "+",
+          "building,"
+        ],
+        [
+          "=",
+          "and product marketing activities. We capitalize certain costs to obtain customer contracts, such as commissions, and amortize these costs on a straight-line basis. As such, the timing of expense recognition for these commissions is not consistent with the timing of the associated cash payment."
+        ]
+      ],
+      "similarity": 0.92
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 18,
+      "diff": [
+        [
+          "=",
+          "Our sales and marketing expenses"
+        ],
+        [
+          "+",
+          "also"
+        ],
+        [
+          "=",
+          "include amortization of certain acquisition-related intangible assets, such as"
+        ],
+        [
+          "-",
+          "the amortization of the cost associated with"
+        ],
+        [
+          "=",
+          "an acquired company\u2019s"
+        ],
+        [
+          "+",
+          "customer relationships and"
+        ],
+        [
+          "=",
+          "trade"
+        ],
+        [
+          "-",
+          "names, customer lists and customer relationships."
+        ],
+        [
+          "+",
+          "names."
+        ]
+      ],
+      "similarity": 0.7
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 2,
+      "diff": [
+        [
+          "=",
+          "General and administrative expenses consist primarily of employee-related costs for finance and accounting, legal, internal audit, human"
+        ],
+        [
+          "-",
+          "resources"
+        ],
+        [
+          "+",
+          "resources,"
+        ],
+        [
+          "=",
+          "and management information systems personnel, as well as professional services fees and allocated overhead."
+        ]
+      ],
+      "similarity": 0.97
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 6,
+      "diff": [
+        [
+          "=",
+          "Restructuring consists of charges related to employee transition, severance payments, employee"
+        ],
+        [
+          "-",
+          "benefits"
+        ],
+        [
+          "+",
+          "benefits,"
+        ],
+        [
+          "=",
+          "and stock-based compensation, as well as impairment charges associated with data center exits and office space reductions."
+        ],
+        [
+          "-",
+          "Restructuring excludes allocated overhead."
+        ]
+      ],
+      "similarity": 0.87
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 1,
+      "diff": [
+        [
+          "=",
+          "\u2022the standalone selling price"
+        ],
+        [
+          "-",
+          "(\u201cSSP\u201d)"
+        ],
+        [
+          "=",
+          "of performance obligations for revenue contracts with multiple performance obligations;"
+        ]
+      ],
+      "similarity": 0.97
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 142,
+      "text": "The comparability of our operating results in the three and six months ended July 31, 2026 compared to the same period in fiscal 2026 was impacted by our recent acquisitions, including the acquisition of Informatica in November 2025. In our discussion of changes in our results of operations for the three and six months ended July 31, 2026, compared to the same period in fiscal 2026, we may quantitatively disclose the impact of our acquired products and services for the one-year period subsequent to the acquisition date to the growth in certain of our revenues where such discussions would be meaningful. Expense contributions from our recent acquisitions for each of the respective period comparisons generally were not separately identifiable due to the integration of these businesses into our existing operations or were insignificant to our results of operations during the periods presented."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 125,
+      "text": "In our discussion below of changes in our results of operations, we may quantitatively disclose the impacts of acquired companies on our operating results for the one-year period after the acquisition date where such discussions would be meaningful. Our operating results for the three and nine months ended October 31, 2026 compared to the same period in fiscal 2026 were impacted by our recent acquisitions, including the acquisition of Informatica in November 2025. Informatica\u2019s contribution to total revenues for the three and nine months ended October 31, 2026 is discussed below. Expense contributions from our recent acquisitions generally were not separately identifiable due to the integration of these businesses into our existing operations, or were insignificant to our results of operations during the periods presented."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 32,
+      "diff": [
+        [
+          "=",
+          "The increase in subscription and support revenues for the three and"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026 was primarily caused by volume-driven increases from new business, which includes new customers, upgrades, and additional subscriptions from existing customers. Pricing was not a significant driver of the increase in revenues for either period. Revenues from term software licenses, which are recognized at a point in time, represented approximately four percent and five percent of total subscription and support revenues for the three and"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026, respectively,"
+        ],
+        [
+          "+",
+          "and four"
+        ],
+        [
+          "=",
+          "and six percent of total subscription and support revenues for the three and"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31,"
+        ],
+        [
+          "-",
+          "2025."
+        ],
+        [
+          "+",
+          "2025, respectively."
+        ],
+        [
+          "=",
+          "Subscription and support revenues accounted for approximately 95 percent of our total revenues for the three and"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026 and"
+        ],
+        [
+          "-",
+          "95 percent for the three and six months ended July 31,"
+        ],
+        [
+          "=",
+          "2025."
+        ]
+      ],
+      "similarity": 0.95
+    },
+    {
+      "kind": "figures",
+      "topics": [
+        "demand"
+      ],
+      "key": false,
+      "changed_words": 4,
+      "diff": [
+        [
+          "=",
+          "The decrease in professional services and other revenues for the three and"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026 was primarily due to less demand for larger, multi-year transformation engagements, which may continue in the near term."
+        ]
+      ]
+    },
+    {
+      "kind": "figures",
+      "topics": [],
+      "key": false,
+      "changed_words": 10,
+      "diff": [
+        [
+          "=",
+          "The acquisition of Informatica in November 2025 contributed approximately"
+        ],
+        [
+          "-",
+          "$456"
+        ],
+        [
+          "+",
+          "$470"
+        ],
+        [
+          "=",
+          "million and"
+        ],
+        [
+          "-",
+          "$900 million"
+        ],
+        [
+          "+",
+          "$1.4 billion"
+        ],
+        [
+          "=",
+          "of total revenues for the three and"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026, respectively."
+        ]
+      ]
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 46,
+      "diff": [
+        [
+          "=",
+          "Effective as of the first quarter of fiscal year 2027, we have revised the presentation of our disaggregated revenue disclosures to reflect the evolution of our product architecture to deliver the Agentic Enterprise. Consistent with how management evaluates the performance of our business and how we develop, sell, serve, and engage customers, subscription and support revenue is now reported across two primary categories:"
+        ],
+        [
+          "-",
+          "Agentforce"
+        ],
+        [
+          "+",
+          "(i)"
+        ],
+        [
+          "=",
+          "Apps and"
+        ],
+        [
+          "+",
+          "(ii)"
+        ],
+        [
+          "=",
+          "Data 360,"
+        ],
+        [
+          "-",
+          "Headless"
+        ],
+        [
+          "=",
+          "Platform, and Other."
+        ],
+        [
+          "-",
+          "Agentforce"
+        ],
+        [
+          "=",
+          "Apps"
+        ],
+        [
+          "-",
+          "groups our applications with Agentforce, reflecting how Agentforce is embedded in every app, and"
+        ],
+        [
+          "=",
+          "is comprised of"
+        ],
+        [
+          "-",
+          "Agentforce Sales, Agentforce Service, Agentforce Marketing, Agentforce Commerce, Agentforce"
+        ],
+        [
+          "+",
+          "Sales Cloud, Service Cloud, Marketing Cloud, Commerce Cloud,"
+        ],
+        [
+          "=",
+          "Apps Flex Credits and Slack. Data 360,"
+        ],
+        [
+          "-",
+          "Headless"
+        ],
+        [
+          "=",
+          "Platform, and Other groups our data context layer and unified platform, to reflect the foundation powering"
+        ],
+        [
+          "-",
+          "Agentforce Apps,"
+        ],
+        [
+          "+",
+          "the Apps service offering,"
+        ],
+        [
+          "=",
+          "and is comprised of Data 360, Data 360 and Platform Flex Credits,"
+        ],
+        [
+          "-",
+          "Headless"
+        ],
+        [
+          "=",
+          "Platform, Informatica,"
+        ],
+        [
+          "-",
+          "Agentforce"
+        ],
+        [
+          "=",
+          "Mulesoft,"
+        ],
+        [
+          "-",
+          "Agentforce"
+        ],
+        [
+          "=",
+          "Tableau and Other."
+        ]
+      ],
+      "similarity": 0.81
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 25,
+      "text": "In the third quarter of fiscal 2027, we renamed our disaggregated revenue categories. No revenues were reclassified between categories as a result of this change."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 25,
+      "diff": [
+        [
+          "=",
+          "Revenues by geography are determined based on the region of the Salesforce contracting entity, which may be different than the region of the customer. The increase in revenues across all regions was primarily due to the continued execution of our business and growth strategy, including increasing our geographic reach primarily through extending our go-to-market capabilities globally. Total revenues were minimally impacted due to fluctuations in foreign currencies during the three months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026 compared to the three months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2025, and were positively impacted by one percent"
+        ],
+        [
+          "-",
+          "from foreign currency fluctuations during the six months ended July 31, 2026 compared to the six months ended July 31, 2025."
+        ]
+      ],
+      "similarity": 0.91
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 21,
+      "text": "from foreign currency fluctuations during the nine months ended October 31, 2026 compared to the nine months ended October 31, 2025."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 81,
+      "diff": [
+        [
+          "-",
+          "Cost"
+        ],
+        [
+          "+",
+          "Total cost"
+        ],
+        [
+          "=",
+          "of revenues"
+        ],
+        [
+          "-",
+          "increased in absolute dollars, and by one percent"
+        ],
+        [
+          "=",
+          "as a percentage of total"
+        ],
+        [
+          "-",
+          "revenues, for"
+        ],
+        [
+          "+",
+          "revenues during"
+        ],
+        [
+          "=",
+          "the three"
+        ],
+        [
+          "-",
           "and six"
         ],
         [
@@ -2092,24 +2951,651 @@
         ],
         [
           "-",
-          "April 30, 2026,"
+          "July"
         ],
         [
           "+",
-          "July 31, 2026 compared to the three and six months ended July 31, 2025,"
+          "October"
         ],
         [
           "=",
-          "primarily due to a decrease in investment income from lower interest rates."
+          "31, 2026"
+        ],
+        [
+          "+",
+          "were consistent"
+        ],
+        [
+          "=",
+          "compared to the same period a year ago,"
+        ],
+        [
+          "-",
+          "primarily as a result of"
+        ],
+        [
+          "+",
+          "but increased in absolute dollars due to"
+        ],
+        [
+          "=",
+          "an increase in service delivery expenses, including spend on hosting services and generative AI technologies, as well as"
+        ],
+        [
+          "+",
+          "increased employee-related costs. Total cost of revenues as a percentage of total revenues during the nine months ended October 31, 2026 increased by approximately one percent, and in absolute dollars, compared to the same period a year ago due to these same cost drivers, as well as increased"
+        ],
+        [
+          "=",
+          "amortization of intangible assets acquired through business combinations."
         ]
       ],
-      "similarity": 0.84
+      "similarity": 0.54
     },
     {
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 45,
+      "changed_words": 38,
+      "basis": "ytd",
+      "diff": [
+        [
+          "=",
+          "Research and development expenses as a percentage of total revenues during the three"
+        ],
+        [
+          "+",
+          "and nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026 increased by approximately one percent compared to the same"
+        ],
+        [
+          "-",
+          "period"
+        ],
+        [
+          "+",
+          "periods"
+        ],
+        [
+          "=",
+          "a year ago due to increased employee-related costs, as well as spend on hosting services and generative AI technologies."
+        ],
+        [
+          "-",
+          "Research and development expenses as a percentage of total revenues during the six months ended July 31, 2026 were consistent compared to the same period a year ago."
+        ],
+        [
+          "=",
+          "For the three and"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026, the increase in research and development expenses in absolute dollars was primarily attributable to these same cost drivers."
+        ]
+      ],
+      "similarity": 0.82
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 36,
+      "basis": "ytd",
+      "diff": [
+        [
+          "=",
+          "Sales and marketing expenses as a percentage of total revenues during the three and"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026"
+        ],
+        [
+          "-",
+          "were consistent"
+        ],
+        [
+          "+",
+          "decreased by approximately one percent"
+        ],
+        [
+          "=",
+          "compared to the same"
+        ],
+        [
+          "-",
+          "periods"
+        ],
+        [
+          "+",
+          "period"
+        ],
+        [
+          "=",
+          "a year"
+        ],
+        [
+          "-",
+          "ago."
+        ],
+        [
+          "+",
+          "ago due to revenue growth outpacing our sales and marketing expenses growth."
+        ],
+        [
+          "=",
+          "For the three and"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026, the increase in sales and marketing expenses in absolute dollars was primarily due to an increase in employee-related"
+        ],
+        [
+          "-",
+          "costs, including stock-based compensation expense,"
+        ],
+        [
+          "+",
+          "costs"
+        ],
+        [
+          "=",
+          "and amortization of intangible assets acquired through business combinations."
+        ]
+      ],
+      "similarity": 0.8
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 59,
+      "diff": [
+        [
+          "=",
+          "General and administrative expenses as a percentage of total revenues during the three"
+        ],
+        [
+          "-",
+          "and six"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October 31, 2026 were consistent compared to the same period a year ago. General and administrative expenses as a percentage of total revenues during the nine months ended October"
+        ],
+        [
+          "=",
+          "31, 2026 decreased by approximately one percent compared to the same"
+        ],
+        [
+          "-",
+          "periods"
+        ],
+        [
+          "+",
+          "period"
+        ],
+        [
+          "=",
+          "a year ago due to revenue growth outpacing our general and administrative expenses growth. For the three and"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026,"
+        ],
+        [
+          "+",
+          "the increase in"
+        ],
+        [
+          "=",
+          "general and administrative expenses"
+        ],
+        [
+          "-",
+          "were relatively flat"
+        ],
+        [
+          "=",
+          "in absolute dollars"
+        ],
+        [
+          "-",
+          "compared"
+        ],
+        [
+          "+",
+          "was primarily attributable"
+        ],
+        [
+          "=",
+          "to"
+        ],
+        [
+          "-",
+          "the same period a year ago."
+        ],
+        [
+          "+",
+          "an increase in employee-related costs."
+        ]
+      ],
+      "similarity": 0.68
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance"
+      ],
+      "key": false,
+      "changed_words": 3,
+      "diff": [
+        [
+          "=",
+          "We expect that general and administrative expenses may decrease as a percentage of revenues over time as we continue to invest in process efficiency initiatives,"
+        ],
+        [
+          "-",
+          "which includes"
+        ],
+        [
+          "+",
+          "including"
+        ],
+        [
+          "=",
+          "the use of AI and agents."
+        ]
+      ],
+      "similarity": 0.95
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 37,
+      "diff": [
+        [
+          "=",
+          "Gains"
+        ],
+        [
+          "-",
+          "(losses)"
+        ],
+        [
+          "=",
+          "on strategic investments, net consists primarily of mark-to-market adjustments related to observable price adjustments related to our privately held equity securities, our publicly held equity securities and other adjustments, including impairments. Our strategic investment portfolio continues to be affected by market conditions for companies in which we hold private securities, including the pace of technological change driven by AI and volatility in public equity markets. For the three months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026, our strategic investment portfolio gains were primarily driven by"
+        ],
+        [
+          "+",
+          "net"
+        ],
+        [
+          "=",
+          "unrealized gains on privately held equity investments of"
+        ],
+        [
+          "-",
+          "$2.9 billion,"
+        ],
+        [
+          "+",
+          "$529 million,"
+        ],
+        [
+          "=",
+          "partially offset by impairments on privately held investments of"
+        ],
+        [
+          "-",
+          "$285"
+        ],
+        [
+          "+",
+          "$96"
+        ],
+        [
+          "=",
+          "million. For the"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026, our strategic investment portfolio gains were primarily driven by"
+        ],
+        [
+          "+",
+          "net"
+        ],
+        [
+          "=",
+          "unrealized gains on privately held equity investments of"
+        ],
+        [
+          "-",
+          "$3.2"
+        ],
+        [
+          "+",
+          "$3.8"
+        ],
+        [
+          "=",
+          "billion and realized gains on sales of securities of"
+        ],
+        [
+          "-",
+          "$354"
+        ],
+        [
+          "+",
+          "$404"
+        ],
+        [
+          "=",
+          "million, partially offset by impairments on privately held investments of"
+        ],
+        [
+          "-",
+          "$404"
+        ],
+        [
+          "+",
+          "$500"
+        ],
+        [
+          "=",
+          "million. The unrealized gains for the"
+        ],
+        [
+          "-",
+          "three and six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026 include gains of"
+        ],
+        [
+          "-",
+          "$2.7"
+        ],
+        [
+          "+",
+          "$3.0"
+        ],
+        [
+          "=",
+          "billion"
+        ],
+        [
+          "-",
+          "and $3.0 billion, respectively,"
+        ],
+        [
+          "=",
+          "related to the Company\u2019s investment in"
+        ],
+        [
+          "-",
+          "Anthropic."
+        ],
+        [
+          "+",
+          "Anthropic, PBC (\u201cAnthropic\u201d)."
+        ]
+      ],
+      "similarity": 0.96
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 24,
+      "basis": "ytd",
+      "diff": [
+        [
+          "=",
+          "Other"
+        ],
+        [
+          "-",
+          "income"
+        ],
+        [
+          "+",
+          "income, net"
+        ],
+        [
+          "=",
+          "primarily consists of investment income on our marketable securities portfolio. Other"
+        ],
+        [
+          "-",
+          "income"
+        ],
+        [
+          "+",
+          "income, net"
+        ],
+        [
+          "=",
+          "decreased during the three and"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026 compared to the three and"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2025, primarily due to a decrease in investment income from lower interest"
+        ],
+        [
+          "-",
+          "rates."
+        ],
+        [
+          "+",
+          "rates, as well as a lower marketable securities balance."
+        ]
+      ],
+      "similarity": 0.83
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 27,
       "basis": "ytd",
       "diff": [
         [
@@ -2118,58 +3604,114 @@
         ],
         [
           "-",
-          "$614"
+          "$1.0 billion"
         ],
         [
           "+",
-          "$1.0 billion and $519"
+          "$683 million"
         ],
         [
           "=",
-          "million"
+          "and"
         ],
         [
           "-",
-          "on pretax income of $2.7 billion"
-        ],
-        [
-          "=",
-          "for the three months ended"
-        ],
-        [
-          "-",
-          "April 30, 2026."
+          "$519"
         ],
         [
           "+",
-          "July 31, 2026 and 2025, respectively, and a tax provision of approximately $1.6 billion and $952 million for the six months ended July 31, 2026 and 2025, respectively."
+          "$426"
         ],
         [
           "=",
-          "Our effective tax"
+          "million for the three months ended"
         ],
         [
           "-",
-          "rate"
+          "July"
         ],
         [
           "+",
-          "rates"
+          "October"
         ],
         [
           "=",
-          "increased from a year ago primarily due to stock-based compensation. Our effective tax rate may fluctuate due to changes in our domestic and foreign earnings,"
+          "31, 2026 and 2025, respectively, and a tax provision of approximately"
         ],
         [
           "-",
-          "or"
+          "$1.6"
+        ],
+        [
+          "+",
+          "$2.3"
         ],
         [
           "=",
-          "material discrete tax items, or a combination of these factors resulting from transactions or events, including acquisitions, changes to our operating structure and other macroeconomic factors."
+          "billion and"
+        ],
+        [
+          "-",
+          "$952 million"
+        ],
+        [
+          "+",
+          "$1.4 billion"
+        ],
+        [
+          "=",
+          "for the"
+        ],
+        [
+          "-",
+          "six"
+        ],
+        [
+          "+",
+          "nine"
+        ],
+        [
+          "=",
+          "months ended"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026 and 2025, respectively. Our effective tax rates increased from a year ago primarily due to stock-based"
+        ],
+        [
+          "-",
+          "compensation."
+        ],
+        [
+          "+",
+          "compensation and research and development credits."
+        ],
+        [
+          "=",
+          "Our effective tax rate may fluctuate due to changes in our domestic and foreign earnings, material discrete tax items, or a combination of these factors resulting from transactions or events, including acquisitions, changes to our operating"
+        ],
+        [
+          "-",
+          "structure"
+        ],
+        [
+          "+",
+          "structure,"
+        ],
+        [
+          "=",
+          "and other macroeconomic factors."
         ]
       ],
-      "similarity": 0.83
+      "similarity": 0.95
     },
     {
       "kind": "figures",
@@ -2177,114 +3719,66 @@
         "liquidity"
       ],
       "key": false,
-      "changed_words": 12,
+      "changed_words": 4,
       "diff": [
         [
           "=",
-          "As of"
+          "For the three and"
         ],
         [
           "-",
-          "April 30,"
+          "six"
         ],
         [
           "+",
-          "July 31,"
+          "nine"
         ],
         [
           "=",
-          "2026, our principal sources of liquidity were cash, cash equivalents and marketable securities totaling"
+          "months ended"
         ],
         [
           "-",
-          "$11.8"
+          "July"
         ],
         [
           "+",
-          "$11.4"
+          "October"
         ],
         [
           "=",
-          "billion and accounts receivable of"
-        ],
-        [
-          "-",
-          "$5.1"
-        ],
-        [
-          "+",
-          "$6.3"
-        ],
-        [
-          "=",
-          "billion. Our cash equivalents and marketable securities are comprised primarily of corporate notes and obligations, U.S. treasury securities, U.S. agency obligations, asset-backed securities, foreign government obligations, mortgage-backed obligations, covered bonds, time deposits, money market mutual funds and municipal securities. Our Revolving Loan Credit Agreement (as defined below), which provides the ability to borrow up to $5.0 billion in unsecured financing (the \u201cCredit Facility\u201d) as of"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026, also serves as a source of liquidity."
+          "31, 2026 and 2025, our cash flows were as follows (in millions):"
         ]
       ]
     },
     {
-      "kind": "figures",
-      "topics": [
-        "liquidity"
-      ],
-      "key": false,
-      "changed_words": 6,
-      "diff": [
-        [
-          "=",
-          "For the three"
-        ],
-        [
-          "+",
-          "and six"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026 and 2025, our cash flows were as follows (in millions):"
-        ]
-      ],
-      "similarity": 0.93
-    },
-    {
-      "kind": "figures",
+      "kind": "added",
       "topics": [],
       "key": false,
-      "changed_words": 28,
+      "changed_words": 75,
+      "text": "The net cash provided by operating activities during the nine months ended October 31, 2025 was primarily comprised of net income of $5.5 billion, adjusted for non-cash items, including $2.5 billion of depreciation and amortization and $2.4 billion of stock-based compensation expense. Net cash provided by operating activities can be significantly impacted by factors such as growth in new business, timing of cash receipts from customers, vendor payment terms and timing of payments to vendors."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 50,
       "diff": [
         [
+          "-",
+          "The net cash provided by operating activities during the six months ended July 31, 2025 was primarily comprised of net income of $3.4 billion, adjusted for non-cash items, including $1.7 billion of depreciation and amortization and $1.6 billion of stock-based compensation expense."
+        ],
+        [
           "=",
-          "The net cash provided by operating activities during the"
+          "Net cash provided by operating activities during the"
         ],
         [
           "-",
-          "three"
+          "six"
         ],
         [
           "+",
-          "six"
+          "nine"
         ],
         [
           "=",
@@ -2292,83 +3786,23 @@
         ],
         [
           "-",
-          "April 30,"
+          "July"
         ],
         [
           "+",
-          "July 31,"
+          "October"
         ],
         [
           "=",
-          "2025 was primarily comprised of net income of"
+          "31, 2025 was further benefited by the changes in accounts receivable, net of"
         ],
         [
           "-",
-          "$1.5"
-        ],
-        [
-          "+",
-          "$3.4"
-        ],
-        [
-          "=",
-          "billion, adjusted for non-cash items, including"
-        ],
-        [
-          "-",
-          "$843 million"
-        ],
-        [
-          "+",
-          "$1.7 billion"
-        ],
-        [
-          "=",
-          "of depreciation and amortization and"
-        ],
-        [
-          "-",
-          "$814 million"
-        ],
-        [
-          "+",
-          "$1.6 billion"
-        ],
-        [
-          "=",
-          "of stock-based compensation expense. Net cash provided by operating activities during the"
-        ],
-        [
-          "-",
-          "three"
-        ],
-        [
-          "+",
-          "six"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2025 was further benefited by the changes in accounts receivable, net of"
-        ],
-        [
-          "-",
-          "$7.6"
-        ],
-        [
-          "+",
           "$6.3"
+        ],
+        [
+          "+",
+          "$6.5"
         ],
         [
           "=",
@@ -2376,29 +3810,18 @@
         ],
         [
           "-",
-          "$2.9"
-        ],
-        [
-          "+",
           "$4.2"
         ],
         [
-          "=",
-          "billion and the change in accounts payable and accrued expenses and other liabilities of"
-        ],
-        [
-          "-",
-          "$1.0"
-        ],
-        [
           "+",
-          "$1.2"
+          "$5.7"
         ],
         [
           "=",
-          "billion."
+          "billion and the change in accounts payable and accrued expenses and other liabilities of $1.2 billion."
         ]
-      ]
+      ],
+      "similarity": 0.72
     },
     {
       "kind": "figures",
@@ -2414,11 +3837,11 @@
         ],
         [
           "-",
-          "three"
+          "six"
         ],
         [
           "+",
-          "six"
+          "nine"
         ],
         [
           "=",
@@ -2426,23 +3849,23 @@
         ],
         [
           "-",
-          "April 30,"
+          "July"
         ],
         [
           "+",
-          "July 31,"
+          "October"
         ],
         [
           "=",
-          "2025 was primarily related to"
+          "31, 2025 was primarily related to"
         ],
         [
           "-",
-          "$2.6"
+          "$4.9"
         ],
         [
           "+",
-          "$4.9"
+          "$8.7"
         ],
         [
           "=",
@@ -2450,23 +3873,23 @@
         ],
         [
           "-",
-          "$402"
+          "$801 million"
         ],
         [
           "+",
-          "$801"
+          "$1.2 billion"
         ],
         [
           "=",
-          "million related to payments of dividends, partially offset by"
+          "related to payments of dividends, partially offset by"
         ],
         [
           "-",
-          "$294"
+          "$526"
         ],
         [
           "+",
-          "$526"
+          "$765"
         ],
         [
           "=",
@@ -2484,46 +3907,33 @@
       "diff": [
         [
           "=",
-          "In October 2024, we entered into a credit agreement with the lenders and issuing lenders party thereto, and Bank of America, N.A., as administrative agent (the \u201cRevolving Loan Credit Agreement\u201d). The Revolving Loan Credit Agreement provides for a $5.0 billion Credit Facility and matures in October 2029. We may use the proceeds of future borrowings under the Credit Facility for general corporate purposes. There were no outstanding borrowings under the Credit Facility as of"
+          "As of"
         ],
         [
           "-",
-          "April 30,"
+          "July"
         ],
         [
           "+",
-          "July 31,"
+          "October"
         ],
         [
           "=",
-          "2026."
+          "31, 2026, we had senior unsecured notes outstanding, with maturities starting in March 2028 and extending through March 2066, with a total carrying value of $33.3 billion. We were in compliance with all debt covenants as of"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026."
         ]
       ]
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 5,
-      "diff": [
-        [
-          "=",
-          "Excluding the repurchases made under the ASR"
-        ],
-        [
-          "-",
-          "Agreements,"
-        ],
-        [
-          "+",
-          "Agreements in March 2026,"
-        ],
-        [
-          "=",
-          "we additionally repurchased the following shares of our common stock in the open market, (in millions, except average price per share):"
-        ]
-      ],
-      "similarity": 0.9
     },
     {
       "kind": "figures",
@@ -2531,37 +3941,159 @@
         "liquidity"
       ],
       "key": false,
-      "changed_words": 8,
+      "changed_words": 2,
       "diff": [
         [
           "=",
-          "As of"
+          "In October 2024, we entered into a credit agreement with the lenders and issuing lenders party thereto, and Bank of America, N.A., as administrative agent (the \u201cRevolving Loan Credit Agreement\u201d). The Revolving Loan Credit Agreement provides for a $5.0 billion Credit Facility and matures in October 2029. We may use the proceeds of future borrowings under the Credit Facility for general corporate purposes. There were no outstanding borrowings under the Credit Facility as of"
         ],
         [
           "-",
-          "April 30,"
+          "July"
         ],
         [
           "+",
-          "July 31,"
+          "October"
         ],
         [
           "=",
-          "2026, we were authorized to purchase a remaining $22.9 billion of the Company\u2019s common stock under the Share Repurchase Program. Subsequent to"
-        ],
-        [
-          "-",
-          "April 30,"
-        ],
-        [
-          "+",
-          "July 31,"
-        ],
-        [
-          "=",
-          "2026, we have not completed any additional share repurchases under the Share Repurchase Program."
+          "31, 2026."
         ]
       ]
+    },
+    {
+      "kind": "figures",
+      "topics": [
+        "liquidity"
+      ],
+      "key": false,
+      "changed_words": 2,
+      "diff": [
+        [
+          "=",
+          "In March 2026, we entered into a $6.0 billion five-year senior unsecured term loan credit agreement (the \u201c2026 Term Loan Credit Agreement\u201d) with the lenders party thereto and JPMorgan Chase Bank, N.A., as administrative agent. The 2026 Term Loan Credit Agreement matures in March 2031. We used the full proceeds of the 2026 Term Loan Credit Agreement to settle all of the outstanding borrowings under our $4.0 billion 364-day Credit Agreement and our $2.0 billion Three-year Credit Agreement, which were originally entered into in June 2025 to finance the acquisition of Informatica. As of"
+        ],
+        [
+          "-",
+          "July"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          "31, 2026, the full $6.0 billion was outstanding under the 2026 Term Loan Credit Agreement."
+        ]
+      ]
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 7,
+      "diff": [
+        [
+          "=",
+          "Excluding the repurchases made under the ASR"
+        ],
+        [
+          "-",
+          "Agreements in March 2026,"
+        ],
+        [
+          "+",
+          "Agreements,"
+        ],
+        [
+          "=",
+          "we additionally repurchased the following shares of our common stock in the open"
+        ],
+        [
+          "-",
+          "market,"
+        ],
+        [
+          "+",
+          "market"
+        ],
+        [
+          "=",
+          "(in millions, except average price per share):"
+        ]
+      ],
+      "similarity": 0.87
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "liquidity"
+      ],
+      "key": false,
+      "changed_words": 3,
+      "diff": [
+        [
+          "=",
+          "The declaration and payment of future cash dividends is subject to the Board continuing to determine that the declaration of dividends is in the best interests of"
+        ],
+        [
+          "-",
+          "the Company"
+        ],
+        [
+          "+",
+          "Salesforce"
+        ],
+        [
+          "=",
+          "and our stockholders, after giving consideration to continued capital availability, general economic and market conditions, and applicable laws and agreements."
+        ]
+      ],
+      "similarity": 0.97
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 31,
+      "text": "In November 2026, we acquired all outstanding stock of Merlin AI, Inc. (\u201cListen Labs\u201d), a provider of an AI-powered customer research and human simulation platform, for approximately $1.9 billion in cash."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 4,
+      "diff": [
+        [
+          "=",
+          "We believe that business is the greatest platform for change. Guided by our values, we work to earn the trust of our stakeholders. Transparency is key to trust, which is why we have published an annual Stakeholder Impact Report for over ten years to keep our stakeholders informed and to hold ourselves accountable to our sustainability,"
+        ],
+        [
+          "-",
+          "impact"
+        ],
+        [
+          "+",
+          "impact,"
+        ],
+        [
+          "=",
+          "and equality strategies. Our disclosures in these areas are also informed by topics identified through relevancy assessments and third-party ESG reporting organizations,"
+        ],
+        [
+          "-",
+          "frameworks"
+        ],
+        [
+          "+",
+          "frameworks,"
+        ],
+        [
+          "=",
+          "and standards. Read more about these initiatives and view our Stakeholder Impact Report at https://salesforce.com/stakeholder-impact-report. Website references throughout this document are provided for convenience only, and the content on the referenced websites is not incorporated by reference into this report."
+        ]
+      ],
+      "similarity": 0.98
     }
   ]
 }
