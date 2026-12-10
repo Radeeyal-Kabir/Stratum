@@ -1,94 +1,393 @@
 {
   "ticker": "NVDA",
-  "generated_at": "2026-10-01T17:15:37+00:00",
+  "generated_at": "2026-12-10T03:07:46+00:00",
   "previous": {
-    "accession": "0001045810-26-000052",
-    "form": "10-Q",
-    "filed": "2026-05-20",
-    "period_end": "2026-04-26",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm"
-  },
-  "current": {
     "accession": "0001045810-26-000075",
     "form": "10-Q",
     "filed": "2026-08-26",
     "period_end": "2026-07-26",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
   },
+  "current": {
+    "accession": "0001045810-26-000101",
+    "form": "10-Q",
+    "filed": "2026-12-09",
+    "period_end": "2026-10-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+  },
   "counts": {
-    "unchanged": 18,
+    "unchanged": 22,
     "figures": 3,
-    "revised": 39,
-    "added": 16,
-    "removed": 11,
+    "revised": 44,
+    "added": 18,
+    "removed": 7,
     "boilerplate": 1
   },
   "items": [
     {
-      "kind": "added",
+      "kind": "revised",
       "topics": [
-        "guidance",
         "demand",
         "capacity"
       ],
       "key": true,
-      "changed_words": 104,
-      "text": "costs, and increased warranty costs. We have significantly increased our supply and capacity commitments from $119 billion last quarter to $279 billion as of July 26, 2026 to meet future demand. Refer to Note 10 of the Notes to Condensed Consolidated Financial Statements included in Part 1, Item 1 of this Quarterly Report on Form 10-Q. Customers may postpone purchasing new architectures due to the lack of availability of data center infrastructure to deploy our products, constraints on capital to have sufficient funding to purchase our products, or may adopt new technologies more gradually than anticipated, affecting our revenue timing and supply chain expenses."
+      "changed_words": 81,
+      "diff": [
+        [
+          "-",
+          "Our next-generation Data Center architecture, Vera Rubin, began production shipments in the third quarter of fiscal year 2027."
+        ],
+        [
+          "=",
+          "We"
+        ],
+        [
+          "-",
+          "will be shipping both Blackwell and Rubin systems in the future and are currently experiencing"
+        ],
+        [
+          "+",
+          "continue to experience"
+        ],
+        [
+          "=",
+          "certain supply constraints."
+        ],
+        [
+          "+",
+          "With demand continuing to outpace supply, we are working closely with our partners to accelerate capacity expansion across critical components, including wafers, substrates, and advanced packaging."
+        ],
+        [
+          "=",
+          "Demand estimates for our products can be inaccurate and create volatility in our revenue or supply levels. To secure inventory and capacity to meet demand for the next several years, we have entered into significant commitments and may continue to enter into manufacturing and supply agreements for both current and future products, and we continue to expand our supplier base. The scale and size of our production needs and the complexity of producing our data center systems"
+        ],
+        [
+          "-",
+          "has"
+        ],
+        [
+          "+",
+          "have"
+        ],
+        [
+          "=",
+          "caused and could in the future cause delays in production, challenges in"
+        ],
+        [
+          "-",
+          "managing supply and demand, revenue volatility, quality issues, increased inventory provisions, decreases in product yields, higher material"
+        ]
+      ],
+      "similarity": 0.7
     },
     {
-      "kind": "added",
+      "kind": "revised",
       "topics": [
         "guidance",
         "demand",
         "capacity"
       ],
       "key": true,
-      "changed_words": 278,
-      "text": "The availability of land, power, shell, and capital is crucial to support the buildout of a full data center inclusive of NVIDIA AI infrastructure by our customers and partners, and any shortage of these or other necessary resources could impact our future revenue and financial performance. Expanding land, power, shell, and energy needs to meet demand is a complex, multi-year process that involves significant regulatory, technical, and construction challenges. In addition, access to capital can be particularly constrained for less-capitalized companies, which may face difficulties securing financing for large-scale infrastructure projects. We believe AI clouds and AI model makers have significant demand for training and inference compute and currently lack the ability to secure long-term infrastructure contracts and investment-grade financing capacity to secure the AI infrastructure necessary to grow. These limitations could delay customer and partner deployments or reduce the scale of accelerated computing and AI adoption and may impact the growth of our revenue. We have undertaken initiatives to address these challenges including securing and providing guarantees of land, power, shell, and capacity of select data center infrastructure that customers require to deploy our products. We expect to focus our data center infrastructure initiatives on exceptional sites and apply the same discipline to these initiatives as we do to our supply-chain management by securing critical inputs when we have visibility into customer demand and when doing so enables long-term productive capacity. We expect our large cloud service provider customers and investment grade enterprises to continue to secure land, power, and shell commitments independently. Our land, power, and shell commitments and guarantees may impact our financial results and are dependent on the performance of our customers and partners."
+      "changed_words": 92,
+      "diff": [
+        [
+          "+",
+          "managing supply and demand, revenue volatility, quality issues, increased inventory provisions, decreases in product yields, higher material"
+        ],
+        [
+          "=",
+          "costs, and increased warranty costs. We have significantly increased our supply and capacity commitments"
+        ],
+        [
+          "-",
+          "from $119"
+        ],
+        [
+          "+",
+          "to $390"
+        ],
+        [
+          "=",
+          "billion"
+        ],
+        [
+          "-",
+          "last quarter to $279"
+        ],
+        [
+          "+",
+          "and had $8"
+        ],
+        [
+          "=",
+          "billion"
+        ],
+        [
+          "+",
+          "of prepaid assets with certain suppliers"
+        ],
+        [
+          "=",
+          "as of"
+        ],
+        [
+          "-",
+          "July 26, 2026"
+        ],
+        [
+          "+",
+          "October 25, 2026,"
+        ],
+        [
+          "=",
+          "to meet future demand. Refer to Note 10 of the Notes to Condensed Consolidated Financial Statements"
+        ],
+        [
+          "-",
+          "included"
+        ],
+        [
+          "=",
+          "in Part"
+        ],
+        [
+          "-",
+          "1,"
+        ],
+        [
+          "+",
+          "I,"
+        ],
+        [
+          "=",
+          "Item 1 of this Quarterly Report on Form 10-Q. Customers may"
+        ],
+        [
+          "-",
+          "postpone"
+        ],
+        [
+          "+",
+          "defer"
+        ],
+        [
+          "=",
+          "purchasing new"
+        ],
+        [
+          "+",
+          "and existing"
+        ],
+        [
+          "=",
+          "architectures due to"
+        ],
+        [
+          "+",
+          "constraints on"
+        ],
+        [
+          "=",
+          "the"
+        ],
+        [
+          "-",
+          "lack of"
+        ],
+        [
+          "=",
+          "availability of data center"
+        ],
+        [
+          "-",
+          "infrastructure to deploy our products, constraints on"
+        ],
+        [
+          "+",
+          "infrastructure, and limited"
+        ],
+        [
+          "=",
+          "capital to"
+        ],
+        [
+          "-",
+          "have sufficient funding to purchase our products, or may adopt new technologies more gradually than anticipated, affecting"
+        ],
+        [
+          "+",
+          "fund purchases. These factors could adversely affect the timing of"
+        ],
+        [
+          "=",
+          "our revenue"
+        ],
+        [
+          "-",
+          "timing"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "+",
+          "result in increased"
+        ],
+        [
+          "=",
+          "supply chain expenses."
+        ]
+      ],
+      "similarity": 0.6
     },
     {
-      "kind": "added",
+      "kind": "revised",
       "topics": [
         "guidance",
         "demand",
         "capacity"
       ],
       "key": true,
-      "changed_words": 238,
-      "text": "In the second quarter of fiscal year 2027, we introduced a new business model with certain select AI cloud partners, to enable broader access to our data center infrastructure products to serve AI startups, model builders, enterprises, research organizations, and sovereign customers. We believe these AI cloud partners have strong customer demand and robust sales pipelines but are constrained by the large-scale infrastructure that is required to meet that demand. Through this model, we expect our AI cloud partners will be able to deploy incremental NVIDIA AI infrastructure, enabling them to serve a broader set of customers and address expanding demand for AI compute. Under these agreements, AI clouds procure our data center infrastructure products and we commit to cloud service agreements, which the AI clouds can unilaterally stop providing to us and sell to third-party customers at more advantageous rates. Our commitments, which are typically six years in duration, totaled $36 billion as of July 26, 2026, and decrease as capacity is used by third-party customers or by us for our research and development efforts. If certain criteria are met, we will participate in revenue share generated by the AI clouds from third-party customers, which may contribute to revenue in the future. If market conditions change, it may negatively impact our financial results. Refer to Note 10 of the Notes to Condensed Consolidated Financial Statements in Part 1, Item 1 of this Quarterly Report on Form 10-Q."
+      "changed_words": 211,
+      "diff": [
+        [
+          "=",
+          "The availability of land, power, shell, and capital is crucial to support the buildout of a full data center inclusive of NVIDIA AI infrastructure by our customers and partners, and any shortage of these or other necessary resources could impact our future revenue and financial performance. Expanding land, power,"
+        ],
+        [
+          "-",
+          "shell,"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "energy"
+        ],
+        [
+          "+",
+          "shell"
+        ],
+        [
+          "=",
+          "needs to meet demand is a complex, multi-year process that involves significant regulatory, technical, and construction challenges. In addition, access to capital can be particularly constrained for less-capitalized companies, which may face difficulties securing financing for large-scale infrastructure projects. We believe"
+        ],
+        [
+          "-",
+          "AI clouds"
+        ],
+        [
+          "+",
+          "neoclouds"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "AI model makers"
+        ],
+        [
+          "+",
+          "frontier labs"
+        ],
+        [
+          "=",
+          "have significant demand for training and inference compute and currently lack the ability to secure long-term infrastructure contracts and investment-grade financing capacity to secure the AI infrastructure necessary to grow. These limitations could delay customer and partner deployments or reduce the scale of accelerated computing and AI adoption and may impact the growth of our revenue."
+        ],
+        [
+          "+",
+          "Recently, these challenges have elevated, and neoclouds in particular have experienced, and may continue to experience, delays or changes in planned capital raising and challenges securing land and power or completing data center infrastructure on schedule. If infrastructure buildouts are delayed or ready-for-service conditions are not satisfied, planned capacity may be delayed or unavailable, and we may not realize anticipated benefits."
+        ],
+        [
+          "=",
+          "We have undertaken initiatives to address these"
+        ],
+        [
+          "-",
+          "challenges"
+        ],
+        [
+          "+",
+          "challenges,"
+        ],
+        [
+          "=",
+          "including securing and providing guarantees of land, power, shell, and capacity of select data center infrastructure that customers require to deploy our products. We expect to focus our data center infrastructure initiatives on exceptional sites and apply the same discipline to these initiatives as we do to our"
+        ],
+        [
+          "-",
+          "supply-chain"
+        ],
+        [
+          "+",
+          "supply chain"
+        ],
+        [
+          "=",
+          "management by securing critical inputs when we have visibility into customer demand and when doing so enables long-term productive capacity."
+        ],
+        [
+          "-",
+          "We expect"
+        ],
+        [
+          "+",
+          "In the third quarter of fiscal year 2027, we entered into guarantees of up to $105 billion for approximately 4.25 gigawatts at SB Energy\u2019s PORTS-Pike campus in Ohio, which will exclusively host NVIDIA infrastructure under 20-year OpenAI leases, with"
+        ],
+        [
+          "=",
+          "our"
+        ],
+        [
+          "-",
+          "large cloud service provider customers"
+        ],
+        [
+          "+",
+          "guarantee exposure declining as OpenAI pays rent. Our guarantees take effect as leases commence, which requires the project to be financed by SB Energy"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "investment grade enterprises to continue to secure land, power,"
+        ],
+        [
+          "+",
+          "the building"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "shell commitments independently."
+        ],
+        [
+          "+",
+          "power infrastructure completed and commissioned."
+        ],
+        [
+          "=",
+          "Our land, power, and shell commitments and guarantees may impact our financial results and are dependent on the performance of our customers and partners."
+        ],
+        [
+          "+",
+          "Refer to Note 10 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q. We expect our large cloud service provider customers and investment-grade enterprises to continue to secure land, power, and shell commitments independently."
+        ]
+      ],
+      "similarity": 0.71
     },
     {
       "kind": "removed",
-      "topics": [
-        "demand",
-        "capacity"
-      ],
-      "key": true,
-      "changed_words": 99,
-      "text": "The availability of data centers, energy, and capital to support the buildout of NVIDIA AI infrastructure by our customers and partners is crucial, and any shortage of these or other necessary resources could impact our future revenue and financial performance. Expanding energy capacity to meet demand is a complex, multi-year process that involves significant regulatory, technical, and construction challenges. In addition, access to capital can be particularly constrained for less-capitalized companies, which may face difficulties securing financing for large-scale infrastructure projects. These limitations could delay customer and partner deployments or reduce the scale of accelerated computing and AI adoption."
-    },
-    {
-      "kind": "removed",
-      "topics": [
-        "guidance",
-        "demand"
-      ],
-      "key": true,
-      "changed_words": 94,
-      "text": "We expect our Rubin platform to start shipping in the second half of fiscal year 2027. The complexity of bringing up our product architecture and sophisticated system configurations has caused and may in the future cause delays in production and create challenges in managing supply and demand. This could further result in revenue volatility, quality issues, increased inventory provisions, decreases in product yields and higher material costs, and/or increased warranty costs. Customers may postpone purchasing new architectures or may adopt new technologies more gradually than anticipated, affecting our revenue timing and supply chain expenses."
-    },
-    {
-      "kind": "added",
-      "topics": [
-        "demand",
-        "capacity"
-      ],
-      "key": true,
-      "changed_words": 144,
-      "text": "Our next-generation Data Center architecture, Vera Rubin, began production shipments in the third quarter of fiscal year 2027. We will be shipping both Blackwell and Rubin systems in the future and are currently experiencing certain supply constraints. Demand estimates for our products can be inaccurate and create volatility in our revenue or supply levels. To secure inventory and capacity to meet demand for the next several years, we have entered into significant commitments and may continue to enter into manufacturing and supply agreements for both current and future products, and we continue to expand our supplier base. The scale and size of our production needs and the complexity of producing our data center systems has caused and could in the future cause delays in production, challenges in managing supply and demand, revenue volatility, quality issues, increased inventory provisions, decreases in product yields, higher material"
-    },
-    {
-      "kind": "added",
       "topics": [
         "guidance",
         "capacity"
@@ -98,34 +397,201 @@
       "text": "In August 2026, we entered into guarantees with SB Energy Corp. to provide credit support on the land, power, and shell buildout at SB Energy\u2019s PORTS Technology Campus in Pike County, Ohio, covering leases for approximately 4.25 gigawatts of IT load. The campus will exclusively host our compute under 20-year leases to OpenAI, subject to limited exceptions, with our obligation capped at $105 billion in the aggregate, subject to certain conditions including SB Energy, the lessor, satisfying applicable ready-for-service conditions. Each guarantee generally becomes effective upon commencement of the applicable lease, with corresponding guarantee amounts increasing as each of nine data centers is placed in service, which is expected to begin in fiscal year 2029. Our exposure declines as OpenAI fulfills its lease payments. Our guarantees are limited to defined portions of lease and power payments and not the full cost of the site or all of the tenant\u2019s obligations. The guarantees terminate upon certain events, including OpenAI achieving a satisfactory credit rating or after each respective lease term has completed. We also hold an option, exercisable in our sole discretion, to provide additional credit support in phases for approximately 3.8 additional gigawatts as the site scales. Refer to Note 10 of the Notes to Condensed Consolidated Financial Statements in Part 1, Item 1 of this Quarterly Report on Form 10-Q."
     },
     {
-      "kind": "added",
+      "kind": "revised",
       "topics": [
         "guidance",
         "demand"
       ],
       "key": true,
-      "changed_words": 190,
-      "text": "The U.S. government, or USG, granted licenses that would allow us to ship small amounts of H200 products to specific China-based customers, but such sales were restricted by the PRC government, and we have been unable to sell all the products for which we have licenses. During the first half of fiscal year 2027, we incurred a $0.4 billion charge associated with H200 for excess inventory and purchase obligations, as the demand for H200 products diminished. After incurring that charge, we have made a fraction of the allowed shipments under the USG\u2019s H200 licensing program. Those shipments account for less than 1% of Data Center revenue in our most recent quarter. The licenses require that the H200s go through an inspection process in the United States prior to any shipment to the customer. As a result, any H200s shipped under the new licensing program are subject to a 25% tariff upon importation into the United States. We have been unable to pass along any of the tariff to our customers, and do not anticipate doing so in the event we are able to sell licensed products into the China market."
+      "changed_words": 85,
+      "diff": [
+        [
+          "=",
+          "The U.S. government, or USG, granted licenses that"
+        ],
+        [
+          "-",
+          "would allow"
+        ],
+        [
+          "+",
+          "allowed"
+        ],
+        [
+          "=",
+          "us to ship small amounts of H200 products to specific China-based customers, but such sales were restricted by the PRC government, and we"
+        ],
+        [
+          "-",
+          "have been"
+        ],
+        [
+          "+",
+          "were"
+        ],
+        [
+          "=",
+          "unable to sell all the products for which we have licenses. During the first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2027, we incurred a $0.4 billion charge associated with H200 for excess inventory and purchase obligations, as the demand for H200 products diminished. After incurring that charge, we"
+        ],
+        [
+          "-",
+          "have"
+        ],
+        [
+          "=",
+          "made a fraction of the allowed shipments under the USG\u2019s H200 licensing program."
+        ],
+        [
+          "-",
+          "Those shipments account for less than 1% of"
+        ],
+        [
+          "=",
+          "Data Center"
+        ],
+        [
+          "+",
+          "Hopper products"
+        ],
+        [
+          "=",
+          "revenue"
+        ],
+        [
+          "-",
+          "in our most recent quarter."
+        ],
+        [
+          "+",
+          "to China during the quarter was $2.4 billion."
+        ],
+        [
+          "=",
+          "The licenses"
+        ],
+        [
+          "-",
+          "require"
+        ],
+        [
+          "+",
+          "required"
+        ],
+        [
+          "=",
+          "that the H200s go through an inspection process in the United States prior to any shipment to the customer. As a result, any H200s shipped under the"
+        ],
+        [
+          "-",
+          "new"
+        ],
+        [
+          "=",
+          "licensing program"
+        ],
+        [
+          "-",
+          "are"
+        ],
+        [
+          "+",
+          "were"
+        ],
+        [
+          "=",
+          "subject to a 25% tariff upon importation into the United States. We"
+        ],
+        [
+          "-",
+          "have been"
+        ],
+        [
+          "+",
+          "were"
+        ],
+        [
+          "=",
+          "unable to pass along any of the tariff to our"
+        ],
+        [
+          "-",
+          "customers, and do not anticipate doing so in the event"
+        ],
+        [
+          "+",
+          "customers. In November 2026, we announced that"
+        ],
+        [
+          "=",
+          "we are"
+        ],
+        [
+          "-",
+          "able to sell licensed products"
+        ],
+        [
+          "+",
+          "no longer shipping H200"
+        ],
+        [
+          "=",
+          "into the China market."
+        ],
+        [
+          "+",
+          "At present, we are not pursuing licenses to ship a successor to the H200 into the China market."
+        ]
+      ],
+      "similarity": 0.79
     },
     {
       "kind": "added",
       "topics": [
-        "liquidity",
+        "margins",
         "capacity"
       ],
       "key": true,
-      "changed_words": 72,
-      "text": "For descriptions of our long-term debt and commitments and obligations used to secure supply to produce our products, procure data center infrastructure to support our research and development efforts, and provide certain guarantees to support our customers\u2019 and partners\u2019 buildouts of data center infrastructure, refer to Notes 8, 9, 10, and 14 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q."
+      "changed_words": 256,
+      "text": "The USG issued new export controls addressing remote access to advanced computing products, effective November 19, 2026. The new controls impose additional licensing requirements for certain transactions involving overseas data centers, including those operated by neoclouds, that provide access to significant computing capacity to specified foreign entities. The new export control rules also require a Bureau of Industry and Security, or BIS, license for exports and reexports to, and transfers within, Brazil, Indonesia, Malaysia, Singapore and Thailand of covered advanced computing products regardless of the end-use or end-user, unless a specified exclusion applies. In addition, the new controls may require data center operators to restrict or discontinue covered computing access by specified foreign entities if the required BIS authorization is not obtained. BIS has stated that a data center\u2019s failure to obtain within a specific period such an authorization may result in \u201cfuture export restrictions\u201d being imposed against the data center. The rule also strengthens and creates new due diligence requirements, including the need to obtain sufficient information from foreign data centers about their customer diligence checks for direct or indirect ownership or control by persons in specified restricted jurisdictions. These requirements restrict covered sales and deployments of our products and impose additional compliance obligations. Restrictions on access to our products may accelerate adoption of competing technologies and permanently reduce our market share, even if restrictions are later eased. These and future changes to export controls or their implementation may make certain markets commercially inaccessible and materially adversely affect our competitive position, revenue, profitability and growth."
     },
     {
-      "kind": "added",
+      "kind": "revised",
       "topics": [
-        "liquidity",
-        "capacity"
+        "demand"
       ],
       "key": true,
-      "changed_words": 68,
-      "text": "We have entered and may in the future enter into commitments, guarantees, and other commercial agreements, including long-term capacity purchase obligations, financial guarantees, and other forms of credit support and financing arrangements to support our customers\u2019 and partners\u2019 buildout of data center infrastructure. Financing arrangements with certain investment-grade customers, including extended payment terms under large, multi-quarter agreements, will continue to affect the timing of our operating cash flows."
+      "changed_words": 75,
+      "diff": [
+        [
+          "+",
+          "Open-source foundation models are rapidly growing in popularity with developers worldwide. We believe the demand for open-source foundation models and applications promotes the use of our products worldwide. If these models and"
+        ],
+        [
+          "=",
+          "applications are primarily deployed on competitors\u2019 platforms, they could reduce demand for our offerings."
+        ],
+        [
+          "+",
+          "In September 2026, we entered into an agreement to acquire Hugging Face for $11.9 billion, subject to certain adjustments, pending regulatory approval and certain closing conditions. Hugging Face operates a platform and community for developing, sharing, and deploying open-source models, datasets, and applications."
+        ],
+        [
+          "=",
+          "Any regulatory control or other restriction that limits our ability to provide products and services that support third-party applications and models could have a material impact on our business, operating results, and financial condition."
+        ]
+      ],
+      "similarity": 0.57
     },
     {
       "kind": "removed",
@@ -133,370 +599,86 @@
         "demand"
       ],
       "key": true,
-      "changed_words": 97,
-      "text": "Beginning in February 2026, the U.S. government, or USG, granted licenses that allow us to ship small amounts of H200 products to specific China-based customers. To date, we have not generated any revenue under the H200 licensing program, and do not yet know whether any imports will be allowed into China. The license requires that the H200s go through an inspection process in the United States prior to any shipment to the customer. As a result, any H200 shipped under the new licensing program will be subject to a 25% tariff upon importation into the United States."
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "demand"
-      ],
-      "key": true,
-      "changed_words": 106,
-      "diff": [
-        [
-          "=",
-          "Data Center revenue was"
-        ],
-        [
-          "-",
-          "$75.2"
-        ],
-        [
-          "+",
-          "$89.0"
-        ],
-        [
-          "=",
-          "billion, up"
-        ],
-        [
-          "-",
-          "92%"
-        ],
-        [
-          "+",
-          "117%"
-        ],
-        [
-          "=",
-          "from a year ago and up"
-        ],
-        [
-          "-",
-          "21%"
-        ],
-        [
-          "+",
-          "18%"
-        ],
-        [
-          "=",
-          "sequentially, driven by the ramp of our Blackwell"
-        ],
-        [
-          "-",
-          "300 products"
-        ],
-        [
-          "+",
-          "Ultra infrastructure. Hyperscale revenue more than doubled from a year ago"
-        ],
-        [
-          "=",
-          "and"
-        ],
-        [
-          "-",
-          "demand for our InfiniBand, Spectrum-X Ethernet, and NVLink solutions. Hyperscaler"
-        ],
-        [
-          "+",
-          "increased 13% sequentially on the strength of Blackwell Ultra. ACIE"
-        ],
-        [
-          "=",
-          "revenue increased"
-        ],
-        [
-          "-",
-          "sequentially and remained at approximately 50% of Data Center revenue, while the remaining 50% came"
-        ],
-        [
-          "+",
-          "138%"
-        ],
-        [
-          "=",
-          "from a"
-        ],
-        [
-          "-",
-          "continued diversification of customers, including"
-        ],
-        [
-          "+",
-          "year ago and 25% sequentially driven by end-demand from"
-        ],
-        [
-          "=",
-          "AI"
-        ],
-        [
-          "-",
-          "Clouds, industrial, enterprise,"
-        ],
-        [
-          "+",
-          "natives, enterprises,"
-        ],
-        [
-          "=",
-          "and sovereign"
-        ],
-        [
-          "-",
-          "customers. No shipments"
-        ],
-        [
-          "+",
-          "customers, as well as hyperscalers utilizing AI clouds. Shipments"
-        ],
-        [
-          "=",
-          "of Data Center Hopper products to China"
-        ],
-        [
-          "-",
-          "occurred"
-        ],
-        [
-          "=",
-          "during the"
-        ],
-        [
-          "-",
-          "quarter, compared with $4.6 billion in the first"
-        ],
-        [
-          "+",
-          "second"
-        ],
-        [
-          "=",
-          "quarter of fiscal year"
-        ],
-        [
-          "-",
-          "2026."
-        ],
-        [
-          "+",
-          "2027 were less than 1% of Data Center revenue."
-        ]
-      ],
-      "similarity": 0.51
+      "changed_words": 96,
+      "text": "Data Center revenue was $89.0 billion, up 117% from a year ago and up 18% sequentially, driven by the ramp of our Blackwell Ultra infrastructure. Hyperscale revenue more than doubled from a year ago and increased 13% sequentially on the strength of Blackwell Ultra. ACIE revenue increased 138% from a year ago and 25% sequentially driven by end-demand from AI natives, enterprises, and sovereign customers, as well as hyperscalers utilizing AI clouds. Shipments of Data Center Hopper products to China during the second quarter of fiscal year 2027 were less than 1% of Data Center revenue."
     },
     {
       "kind": "added",
-      "topics": [
-        "margins"
-      ],
-      "key": true,
-      "changed_words": 88,
-      "text": "Provisions for inventory and excess inventory purchase obligations totaled $985 million and $2.1 billion for the second quarter and first half of fiscal year 2027, respectively. Sales of previously reserved inventory and settlements of excess inventory purchase obligations resulted in a provision release of $177 million and $280 million for the second quarter and first half of fiscal year 2027, respectively. The net effect on our gross margin was an unfavorable impact of 0.8% and 1.0% in the second quarter and first half of fiscal year 2027, respectively."
-    },
-    {
-      "kind": "removed",
-      "topics": [
-        "liquidity"
-      ],
-      "key": true,
-      "changed_words": 107,
-      "text": "Except for approximately $1.7 billion of cash, cash equivalents, and marketable debt securities held outside of the U.S., for which we have not accrued any related foreign or state taxes if we repatriate these amounts to the U.S., substantially all of our cash, cash equivalents, and marketable debt securities held outside the U.S. at the end of the first quarter of fiscal year 2027 are available for use in the U.S. without incurring additional U.S. federal income taxes. We made no federal income tax payments in the first quarter of fiscal year 2027, whereas our second quarter of fiscal year 2027 is scheduled to include two payments."
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "liquidity"
-      ],
-      "key": true,
-      "changed_words": 72,
-      "diff": [
-        [
-          "=",
-          "Other than the contractual obligations described in"
-        ],
-        [
-          "+",
-          "Note 10 of the"
-        ],
-        [
-          "=",
-          "Notes"
-        ],
-        [
-          "-",
-          "6 and 10,"
-        ],
-        [
-          "+",
-          "to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q,"
-        ],
-        [
-          "=",
-          "there were no material changes outside the ordinary course of business in our contractual obligations from those disclosed in our Annual Report on Form 10-K for the fiscal year ended January 25, 2026. Refer to Item 7, \u201cManagement\u2019s Discussion and Analysis of Financial Condition and Results of Operations - Liquidity and Capital Resources\u201d in our Annual Report on Form 10-K for the fiscal year ended January 25,"
-        ],
-        [
-          "-",
-          "2026"
-        ],
-        [
-          "+",
-          "2026,"
-        ],
-        [
-          "=",
-          "for a description of our contractual obligations."
-        ],
-        [
-          "-",
-          "For a description of our facility lease guarantees, long-term debt, purchase obligations, and operating lease obligations, refer to Notes 8, 9, 10, and 14 of the Notes to the Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q, respectively."
-        ]
-      ],
-      "similarity": 0.7
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "margins"
-      ],
-      "key": true,
-      "changed_words": 51,
-      "diff": [
-        [
-          "=",
-          "Gross margin increased to"
-        ],
-        [
-          "-",
-          "74.9%"
-        ],
-        [
-          "+",
-          "75.0%"
-        ],
-        [
-          "=",
-          "for the"
-        ],
-        [
-          "-",
-          "first"
-        ],
-        [
-          "+",
-          "second"
-        ],
-        [
-          "=",
-          "quarter of fiscal year 2027 compared to"
-        ],
-        [
-          "-",
-          "60.5%"
-        ],
-        [
-          "+",
-          "72.4%"
-        ],
-        [
-          "=",
-          "for the"
-        ],
-        [
-          "-",
-          "first"
-        ],
-        [
-          "+",
-          "second"
-        ],
-        [
-          "=",
-          "quarter of fiscal year 2026,"
-        ],
-        [
-          "-",
-          "primarily"
-        ],
-        [
-          "+",
-          "and 75.0% for the first half of fiscal year 2027 compared to 66.6% for the first half of fiscal year 2026"
-        ],
-        [
-          "=",
-          "due to"
-        ],
-        [
-          "+",
-          "improved mix from Blackwell Ultra. Gross margin for"
-        ],
-        [
-          "=",
-          "the"
-        ],
-        [
-          "-",
-          "prior year's"
-        ],
-        [
-          "+",
-          "first half of fiscal year 2026 was also impacted by a"
-        ],
-        [
-          "=",
-          "$4.5 billion charge associated with H20 excess inventory and purchase obligations."
-        ]
-      ],
-      "similarity": 0.6
-    },
-    {
-      "kind": "added",
-      "topics": [
-        "demand"
-      ],
-      "key": true,
-      "changed_words": 48,
-      "text": "applications are primarily deployed on competitors\u2019 platforms, they could reduce demand for our offerings. Any regulatory control or other restriction that limits our ability to provide products and services that support third-party applications and models could have a material impact on our business, operating results, and financial condition."
-    },
-    {
-      "kind": "added",
-      "topics": [
-        "liquidity"
-      ],
-      "key": true,
-      "changed_words": 40,
-      "text": "At the end of the first half of fiscal year 2027, substantially all of our cash, cash equivalents, and marketable debt securities held outside the U.S. were available for use in the U.S. without incurring additional U.S. federal income taxes."
-    },
-    {
-      "kind": "removed",
-      "topics": [
-        "demand"
-      ],
-      "key": true,
-      "changed_words": 38,
-      "text": "The recent rise in high-quality, open-source foundation models is making advanced AI capabilities broadly accessible. Open-source AI is dependent on developer adoption, and if deployed on our competitors\u2019 platforms, it could reduce demand for our products and services."
-    },
-    {
-      "kind": "revised",
       "topics": [
         "guidance"
       ],
       "key": true,
-      "changed_words": 38,
+      "changed_words": 92,
+      "text": "In September 2026, we entered into an agreement to acquire Hugging Face for approximately $11.9 billion in cash, subject to certain adjustments, and an equity-based retention program of up to approximately $1.0 billion for Hugging Face employees joining NVIDIA. The transaction is subject to the satisfaction or waiver of closing conditions, including the receipt of required regulatory approvals. We expect to fund the acquisition with cash on hand. Refer to Note 16 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q."
+    },
+    {
+      "kind": "added",
+      "topics": [
+        "demand"
+      ],
+      "key": true,
+      "changed_words": 42,
+      "text": "Edge Computing revenue was $8.2 billion, up 42% from a year ago and up 14% sequentially. Strong Blackwell workstation sales and edge compute for Physical AI applications drove the increases, while higher memory and system prices continue to affect consumer PC demand."
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "demand"
+      ],
+      "key": true,
+      "changed_words": 35,
       "diff": [
         [
           "=",
-          "We have made, and"
+          "Revenue growth in the"
         ],
         [
           "-",
-          "expect"
+          "second"
         ],
         [
           "+",
-          "may continue"
+          "third"
+        ],
+        [
+          "=",
+          "quarter and"
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "=",
+          "first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2027 was driven by data center products for accelerated computing and AI solutions."
+        ],
+        [
+          "+",
+          "Demand for"
+        ],
+        [
+          "=",
+          "Blackwell"
+        ],
+        [
+          "-",
+          "continued"
+        ],
+        [
+          "+",
+          "drove our growth, and, in our third quarter of fiscal year 2027, we commenced production shipments"
         ],
         [
           "=",
@@ -504,46 +686,26 @@
         ],
         [
           "-",
-          "continue making,"
+          "account for the majority"
         ],
         [
           "+",
-          "make,"
+          "customers"
         ],
         [
           "=",
-          "investments"
-        ],
-        [
-          "+",
-          "and commitments"
-        ],
-        [
-          "=",
-          "in our ecosystem to enhance our growth opportunities, cultivate our ecosystem, and strengthen our competitive position."
+          "of our"
         ],
         [
           "-",
-          "In the first quarter"
+          "system shipments."
         ],
         [
           "+",
-          "These include equity investments"
-        ],
-        [
-          "=",
-          "of"
-        ],
-        [
-          "-",
-          "fiscal year 2027, we made the following investments:"
-        ],
-        [
-          "+",
-          "$99 billion and equity investment commitments of $25 billion as of July 26, 2026."
+          "next-generation Rubin systems."
         ]
       ],
-      "similarity": 0.61
+      "similarity": 0.63
     },
     {
       "kind": "revised",
@@ -551,179 +713,117 @@
         "liquidity"
       ],
       "key": true,
-      "changed_words": 37,
+      "changed_words": 32,
       "diff": [
         [
           "-",
-          "For descriptions of our facility lease guarantees, long-term debt, purchase commitments,"
+          "On"
         ],
         [
           "+",
-          "Refer to Notes 5"
+          "In"
         ],
         [
           "=",
-          "and"
+          "May"
         ],
         [
           "-",
-          "operating lease obligations, refer to Note 8, Note 9, Note 10, and Note 14"
+          "18,"
         ],
         [
           "+",
-          "6"
+          "and September"
         ],
         [
           "=",
-          "of the Notes to"
+          "2026, our Board of Directors approved"
         ],
         [
           "-",
-          "the"
+          "an additional"
         ],
         [
           "=",
-          "Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form"
-        ],
-        [
-          "-",
-          "10-Q, respectively."
+          "$80.0 billion"
         ],
         [
           "+",
-          "10-Q for additional information."
+          "and $150.0 billion"
+        ],
+        [
+          "=",
+          "in"
+        ],
+        [
+          "+",
+          "additional"
+        ],
+        [
+          "=",
+          "share repurchase"
+        ],
+        [
+          "-",
+          "authorization,"
+        ],
+        [
+          "+",
+          "authorizations, respectively,"
+        ],
+        [
+          "=",
+          "without expiration. As of"
+        ],
+        [
+          "-",
+          "July 26,"
+        ],
+        [
+          "+",
+          "October 25,"
+        ],
+        [
+          "=",
+          "2026, we"
+        ],
+        [
+          "-",
+          "were authorized,"
+        ],
+        [
+          "+",
+          "had,"
+        ],
+        [
+          "=",
+          "subject to certain specifications,"
+        ],
+        [
+          "-",
+          "to repurchase up to $99.3"
+        ],
+        [
+          "+",
+          "$227.3"
+        ],
+        [
+          "=",
+          "billion of"
+        ],
+        [
+          "+",
+          "share repurchase authorization remaining for"
+        ],
+        [
+          "=",
+          "our common stock."
         ]
       ],
-      "similarity": 0.61
+      "similarity": 0.65
     },
     {
-      "kind": "revised",
-      "topics": [
-        "liquidity"
-      ],
-      "key": true,
-      "changed_words": 37,
-      "diff": [
-        [
-          "=",
-          "We paid cash dividends to our shareholders of"
-        ],
-        [
-          "-",
-          "$243 million"
-        ],
-        [
-          "+",
-          "$6.0 billion and $6.3 billion"
-        ],
-        [
-          "=",
-          "during the"
-        ],
-        [
-          "+",
-          "second quarter and"
-        ],
-        [
-          "=",
-          "first"
-        ],
-        [
-          "-",
-          "quarter"
-        ],
-        [
-          "+",
-          "half"
-        ],
-        [
-          "=",
-          "of fiscal year"
-        ],
-        [
-          "-",
-          "2027."
-        ],
-        [
-          "+",
-          "2027, respectively."
-        ],
-        [
-          "=",
-          "On May 18, 2026, we increased our quarterly cash dividend from $0.01 per share to $0.25 per"
-        ],
-        [
-          "-",
-          "share to all shareholders of record on June 4, 2026. Our quarterly cash dividend will be paid on June 26, 2026."
-        ],
-        [
-          "+",
-          "share."
-        ]
-      ],
-      "similarity": 0.7
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "liquidity"
-      ],
-      "key": true,
-      "changed_words": 33,
-      "diff": [
-        [
-          "=",
-          "Cash used in financing activities"
-        ],
-        [
-          "-",
-          "increased"
-        ],
-        [
-          "+",
-          "was flat"
-        ],
-        [
-          "=",
-          "in the first"
-        ],
-        [
-          "-",
-          "quarter"
-        ],
-        [
-          "+",
-          "half"
-        ],
-        [
-          "=",
-          "of fiscal year 2027 compared to the first"
-        ],
-        [
-          "-",
-          "quarter"
-        ],
-        [
-          "+",
-          "half"
-        ],
-        [
-          "=",
-          "of fiscal year 2026, mainly due to higher share"
-        ],
-        [
-          "-",
-          "repurchases."
-        ],
-        [
-          "+",
-          "repurchases, dividends, and a payment related to Groq, Inc. in the first half of fiscal year 2027, offset by higher cash proceeds from debt issuance."
-        ]
-      ],
-      "similarity": 0.55
-    },
-    {
-      "kind": "added",
+      "kind": "removed",
       "topics": [
         "demand"
       ],
@@ -737,485 +837,220 @@
         "demand"
       ],
       "key": true,
-      "changed_words": 25,
+      "changed_words": 20,
       "diff": [
         [
           "=",
           "Compute & Networking revenue \u2013 The year-over-year increase in the"
         ],
         [
+          "-",
+          "second"
+        ],
+        [
           "+",
-          "second quarter and"
+          "third"
         ],
         [
           "=",
-          "first"
+          "quarter and first"
         ],
         [
           "-",
-          "quarter"
-        ],
-        [
-          "+",
           "half"
         ],
         [
-          "=",
-          "of fiscal year 2027 was"
-        ],
-        [
-          "-",
-          "due to growth in Data Center products,"
+          "+",
+          "nine months"
         ],
         [
           "=",
-          "driven by the ramp of our Blackwell"
+          "of fiscal year 2027 was driven by"
         ],
         [
           "-",
-          "systems and demand for our InfiniBand, Spectrum-X Ethernet, and NVLink solutions."
+          "the ramp of"
         ],
         [
           "+",
-          "Ultra infrastructure."
+          "demand for"
+        ],
+        [
+          "=",
+          "our Blackwell Ultra"
+        ],
+        [
+          "-",
+          "infrastructure."
+        ],
+        [
+          "+",
+          "infrastructure and the introduction of our next-generation Rubin systems."
         ]
       ],
-      "similarity": 0.66
+      "similarity": 0.75
     },
     {
       "kind": "revised",
       "topics": [
-        "demand"
+        "guidance",
+        "demand",
+        "capacity"
       ],
       "key": true,
-      "changed_words": 21,
+      "changed_words": 72,
       "diff": [
         [
           "=",
-          "Edge Computing revenue"
+          "In the second quarter of fiscal year 2027, we introduced a new business model with certain select"
         ],
         [
           "-",
-          "for the first quarter"
+          "AI cloud partners,"
+        ],
+        [
+          "+",
+          "neocloud partners"
         ],
         [
           "=",
-          "was"
+          "to enable broader access to our data center infrastructure products to serve AI startups,"
         ],
         [
           "-",
-          "$6.4"
+          "model builders,"
         ],
         [
           "+",
-          "$7.2"
+          "frontier labs,"
         ],
         [
           "=",
-          "billion, up"
+          "enterprises, research organizations, and sovereign customers. We believe these"
         ],
         [
           "-",
-          "29%"
+          "AI cloud"
         ],
         [
           "+",
-          "27%"
+          "neocloud"
         ],
         [
           "=",
-          "from a year ago and up"
+          "partners have strong customer demand and robust sales pipelines but are constrained by the large-scale infrastructure that is required to meet that demand. Through this model, we expect our"
         ],
         [
           "-",
-          "10%"
+          "AI cloud"
         ],
         [
           "+",
-          "13%"
+          "neocloud"
         ],
         [
           "=",
-          "sequentially. The increases were driven by"
+          "partners will be able to deploy incremental NVIDIA AI infrastructure, enabling them to serve a broader set of customers and address expanding demand for AI compute. Under these agreements,"
         ],
         [
           "-",
-          "robust"
+          "AI clouds"
         ],
         [
           "+",
-          "strong sales of"
+          "neoclouds"
         ],
         [
           "=",
-          "Blackwell"
+          "procure our data center infrastructure"
         ],
         [
           "-",
-          "workstation demand,"
+          "products"
         ],
         [
           "+",
-          "workstations,"
+          "products,"
         ],
         [
           "=",
-          "partially offset by slower consumer PC"
+          "and we commit to cloud service agreements, which the"
         ],
         [
           "-",
-          "demand"
+          "AI clouds"
         ],
         [
           "+",
-          "sales"
+          "neoclouds"
         ],
         [
           "=",
-          "that"
+          "can unilaterally stop providing to us and sell to third-party customers at more advantageous rates. Our commitments, which are typically six years in duration, totaled"
         ],
         [
           "-",
-          "was"
+          "$36"
         ],
         [
           "+",
-          "were"
+          "$32"
         ],
         [
           "=",
-          "tempered by elevated memory and systems prices."
-        ]
-      ],
-      "similarity": 0.83
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "margins"
-      ],
-      "key": true,
-      "changed_words": 60,
-      "diff": [
-        [
-          "=",
-          "Provisions for inventory and excess inventory purchase obligations totaled"
+          "billion as of"
         ],
         [
           "-",
-          "$1.1"
+          "July 26,"
         ],
         [
           "+",
-          "$1.0"
+          "October 25,"
         ],
         [
           "=",
-          "billion and"
+          "2026, and decrease as capacity is used by third-party customers or by us for our research and development efforts."
+        ],
+        [
+          "+",
+          "Our commitments are subject to certain contingencies, including the completion of neocloud infrastructure builds and satisfaction of applicable ready-for-service conditions, which may affect commitment timing and could result in the reduction or elimination of certain committed amounts."
+        ],
+        [
+          "=",
+          "If certain criteria are met, we will participate in"
+        ],
+        [
+          "+",
+          "a"
+        ],
+        [
+          "=",
+          "revenue share generated by the"
         ],
         [
           "-",
-          "$5.3"
+          "AI clouds"
         ],
         [
           "+",
-          "$6.3"
+          "neoclouds"
         ],
         [
           "=",
-          "billion for the"
-        ],
-        [
-          "+",
-          "second quarter and"
-        ],
-        [
-          "=",
-          "first"
+          "from third-party customers, which may contribute to revenue in the future. If market conditions change, it may negatively impact our financial results. Refer to Note 10 of the Notes to Condensed Consolidated Financial Statements in Part"
         ],
         [
           "-",
-          "quarter of fiscal years 2027 and 2026, respectively. The first quarter"
+          "1,"
         ],
         [
           "+",
-          "half"
+          "I,"
         ],
         [
           "=",
-          "of fiscal year"
-        ],
-        [
-          "-",
-          "2026 includes"
-        ],
-        [
-          "+",
-          "2026, respectively, including"
-        ],
-        [
-          "=",
-          "$4.5 billion associated with H20 excess inventory and purchase"
-        ],
-        [
-          "-",
-          "obligations."
-        ],
-        [
-          "+",
-          "obligations for the first quarter of fiscal year 2026."
-        ],
-        [
-          "=",
-          "Sales of previously reserved inventory and settlements of excess inventory purchase obligations resulted in a provision release of"
-        ],
-        [
-          "-",
-          "$103"
-        ],
-        [
-          "+",
-          "$501"
-        ],
-        [
-          "=",
-          "million and"
-        ],
-        [
-          "-",
-          "$436"
-        ],
-        [
-          "+",
-          "$937"
-        ],
-        [
-          "=",
-          "million for the"
-        ],
-        [
-          "+",
-          "second quarter and"
-        ],
-        [
-          "=",
-          "first"
-        ],
-        [
-          "-",
-          "quarter"
-        ],
-        [
-          "+",
-          "half"
-        ],
-        [
-          "=",
-          "of fiscal"
-        ],
-        [
-          "-",
-          "years 2027 and"
-        ],
-        [
-          "+",
-          "year"
-        ],
-        [
-          "=",
-          "2026, respectively. The net effect on our gross margin was an unfavorable impact of"
-        ],
-        [
-          "-",
-          "1.2%"
-        ],
-        [
-          "+",
-          "1.1%"
-        ],
-        [
-          "=",
-          "and"
-        ],
-        [
-          "-",
-          "11.0%"
-        ],
-        [
-          "+",
-          "5.9%"
-        ],
-        [
-          "=",
-          "in the"
-        ],
-        [
-          "+",
-          "second quarter and"
-        ],
-        [
-          "=",
-          "first"
-        ],
-        [
-          "-",
-          "quarter"
-        ],
-        [
-          "+",
-          "half"
-        ],
-        [
-          "=",
-          "of fiscal"
-        ],
-        [
-          "-",
-          "years 2027 and"
-        ],
-        [
-          "+",
-          "year"
-        ],
-        [
-          "=",
-          "2026, respectively."
-        ]
-      ],
-      "similarity": 0.81
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "liquidity"
-      ],
-      "key": true,
-      "changed_words": 30,
-      "diff": [
-        [
-          "=",
-          "Our marketable securities"
-        ],
-        [
-          "+",
-          "as of July 26, 2026,"
-        ],
-        [
-          "=",
-          "consist of publicly-held equity"
-        ],
-        [
-          "-",
-          "securities,"
-        ],
-        [
-          "+",
-          "securities and"
-        ],
-        [
-          "=",
-          "debt securities issued by the U.S. government and its"
-        ],
-        [
-          "-",
-          "agencies, highly-rated corporations and financial institutions, and foreign government entities, as well as certificates of deposit issued by highly-rated financial institutions."
-        ],
-        [
-          "+",
-          "agencies."
-        ],
-        [
-          "=",
-          "These marketable securities are primarily denominated in U.S. dollars. Refer to Note 5 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q for additional information."
-        ]
-      ],
-      "similarity": 0.77
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "margins"
-      ],
-      "key": true,
-      "changed_words": 26,
-      "diff": [
-        [
-          "=",
-          "Gross margin increased from a year ago on"
-        ],
-        [
-          "-",
-          "lower inventory provisions, primarily due to the prior year's $4.5 billion charge associated with H20 excess inventory and purchase obligations."
-        ],
-        [
-          "+",
-          "improved mix from Blackwell Ultra."
-        ],
-        [
-          "=",
-          "Gross margin was approximately flat sequentially as our Blackwell architecture remains the"
-        ],
-        [
-          "+",
-          "vast"
-        ],
-        [
-          "=",
-          "majority of our revenue."
-        ]
-      ],
-      "similarity": 0.67
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "liquidity"
-      ],
-      "key": true,
-      "changed_words": 22,
-      "diff": [
-        [
-          "=",
-          "On May 18, 2026, our Board of Directors approved an additional $80.0 billion in share repurchase authorization, without expiration."
-        ],
-        [
-          "+",
-          "As of July 26, 2026, we were authorized, subject to certain specifications, to repurchase up to $99.3 billion of our common stock."
-        ]
-      ],
-      "similarity": 0.59
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "demand"
-      ],
-      "key": true,
-      "changed_words": 10,
-      "diff": [
-        [
-          "=",
-          "Revenue growth in the"
-        ],
-        [
-          "+",
-          "second quarter and the"
-        ],
-        [
-          "=",
-          "first"
-        ],
-        [
-          "-",
-          "quarter"
-        ],
-        [
-          "+",
-          "half of fiscal year 2027"
-        ],
-        [
-          "=",
-          "was driven by data center products for accelerated computing and AI solutions. Blackwell continued to account for the majority of our system shipments."
+          "Item 1 of this Quarterly Report on Form 10-Q."
         ]
       ],
       "similarity": 0.86
@@ -1223,33 +1058,822 @@
     {
       "kind": "revised",
       "topics": [
-        "guidance"
+        "liquidity"
       ],
       "key": true,
-      "changed_words": 6,
+      "changed_words": 36,
       "diff": [
         [
+          "-",
+          "At the end"
+        ],
+        [
+          "+",
+          "As"
+        ],
+        [
           "=",
-          "We expect to continue investing in our ecosystem. Refer to Note 6"
+          "of"
         ],
         [
           "-",
-          "and Item 1A. Risk Factors"
+          "the first half of fiscal year 2027,"
+        ],
+        [
+          "+",
+          "October 25, 2026,"
+        ],
+        [
+          "=",
+          "substantially all of our cash, cash equivalents, and marketable debt securities held outside the U.S. were available for use in the U.S. without incurring additional U.S. federal income taxes."
+        ],
+        [
+          "+",
+          "The exception is approximately $1.7 billion, for which we have not accrued the related foreign or state taxes that repatriation would trigger."
+        ]
+      ],
+      "similarity": 0.63
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance"
+      ],
+      "key": true,
+      "changed_words": 34,
+      "diff": [
+        [
+          "=",
+          "We expect to continue investing in our ecosystem. Refer to"
+        ],
+        [
+          "-",
+          "Note 6"
+        ],
+        [
+          "+",
+          "Notes 5, 6, and 10 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q"
         ],
         [
           "=",
           "for additional information regarding our"
         ],
         [
+          "-",
+          "non-marketable investments."
+        ],
+        [
           "+",
-          "non-marketable"
+          "investments and related investment commitments."
+        ]
+      ],
+      "similarity": 0.51
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "margins"
+      ],
+      "key": true,
+      "changed_words": 31,
+      "diff": [
+        [
+          "=",
+          "Provisions for inventory and excess inventory purchase obligations totaled"
+        ],
+        [
+          "-",
+          "$1.0 billion"
+        ],
+        [
+          "+",
+          "$410 million"
         ],
         [
           "=",
-          "investments."
+          "and"
+        ],
+        [
+          "-",
+          "$6.3"
+        ],
+        [
+          "+",
+          "$6.7"
+        ],
+        [
+          "=",
+          "billion for the"
+        ],
+        [
+          "-",
+          "second"
+        ],
+        [
+          "+",
+          "third"
+        ],
+        [
+          "=",
+          "quarter and first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2026, respectively, including $4.5 billion associated with H20 excess inventory and purchase obligations for the first quarter of fiscal year 2026. Sales of previously reserved inventory and settlements of excess inventory purchase obligations resulted in a provision release of"
+        ],
+        [
+          "-",
+          "$501"
+        ],
+        [
+          "+",
+          "$366"
+        ],
+        [
+          "=",
+          "million and"
+        ],
+        [
+          "-",
+          "$937 million"
+        ],
+        [
+          "+",
+          "$1.3 billion"
+        ],
+        [
+          "=",
+          "for the"
+        ],
+        [
+          "-",
+          "second"
+        ],
+        [
+          "+",
+          "third"
+        ],
+        [
+          "=",
+          "quarter and first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2026, respectively. The net effect on our gross margin was an unfavorable impact of"
+        ],
+        [
+          "-",
+          "1.1%"
+        ],
+        [
+          "+",
+          "0.1%"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "5.9%"
+        ],
+        [
+          "+",
+          "3.7%"
+        ],
+        [
+          "=",
+          "in the"
+        ],
+        [
+          "-",
+          "second"
+        ],
+        [
+          "+",
+          "third"
+        ],
+        [
+          "=",
+          "quarter and first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2026, respectively."
         ]
       ],
-      "similarity": 0.8
+      "similarity": 0.97
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "margins"
+      ],
+      "key": true,
+      "changed_words": 27,
+      "diff": [
+        [
+          "=",
+          "Provisions for inventory and excess inventory purchase obligations totaled"
+        ],
+        [
+          "-",
+          "$985"
+        ],
+        [
+          "+",
+          "$794"
+        ],
+        [
+          "=",
+          "million and"
+        ],
+        [
+          "-",
+          "$2.1"
+        ],
+        [
+          "+",
+          "$2.9"
+        ],
+        [
+          "=",
+          "billion for the"
+        ],
+        [
+          "-",
+          "second"
+        ],
+        [
+          "+",
+          "third"
+        ],
+        [
+          "=",
+          "quarter and first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2027, respectively. Sales of previously reserved inventory and settlements of excess inventory purchase obligations resulted in a provision release of"
+        ],
+        [
+          "-",
+          "$177"
+        ],
+        [
+          "+",
+          "$633"
+        ],
+        [
+          "=",
+          "million and"
+        ],
+        [
+          "-",
+          "$280"
+        ],
+        [
+          "+",
+          "$913"
+        ],
+        [
+          "=",
+          "million for the"
+        ],
+        [
+          "-",
+          "second"
+        ],
+        [
+          "+",
+          "third"
+        ],
+        [
+          "=",
+          "quarter and first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2027, respectively. The net effect on our gross margin was an unfavorable impact of"
+        ],
+        [
+          "-",
+          "0.8%"
+        ],
+        [
+          "+",
+          "0.1%"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "1.0%"
+        ],
+        [
+          "+",
+          "0.7%"
+        ],
+        [
+          "=",
+          "in the"
+        ],
+        [
+          "-",
+          "second"
+        ],
+        [
+          "+",
+          "third"
+        ],
+        [
+          "=",
+          "quarter and first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2027, respectively."
+        ]
+      ],
+      "similarity": 0.96
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "margins"
+      ],
+      "key": true,
+      "changed_words": 23,
+      "diff": [
+        [
+          "=",
+          "Gross margin increased to"
+        ],
+        [
+          "-",
+          "75.0%"
+        ],
+        [
+          "+",
+          "74.8%"
+        ],
+        [
+          "=",
+          "for the"
+        ],
+        [
+          "-",
+          "second"
+        ],
+        [
+          "+",
+          "third"
+        ],
+        [
+          "=",
+          "quarter of fiscal year 2027 compared to"
+        ],
+        [
+          "-",
+          "72.4%"
+        ],
+        [
+          "+",
+          "73.4%"
+        ],
+        [
+          "=",
+          "for the"
+        ],
+        [
+          "-",
+          "second"
+        ],
+        [
+          "+",
+          "third"
+        ],
+        [
+          "=",
+          "quarter of fiscal year 2026, and"
+        ],
+        [
+          "-",
+          "75.0%"
+        ],
+        [
+          "+",
+          "74.9%"
+        ],
+        [
+          "=",
+          "for the first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2027 compared to"
+        ],
+        [
+          "-",
+          "66.6%"
+        ],
+        [
+          "+",
+          "69.3%"
+        ],
+        [
+          "=",
+          "for the first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year"
+        ],
+        [
+          "-",
+          "2026"
+        ],
+        [
+          "+",
+          "2026,"
+        ],
+        [
+          "=",
+          "due to improved mix from Blackwell Ultra. Gross margin for the first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2026 was also impacted by a $4.5 billion charge associated with H20 excess inventory and purchase obligations."
+        ]
+      ],
+      "similarity": 0.96
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "margins"
+      ],
+      "key": true,
+      "changed_words": 21,
+      "diff": [
+        [
+          "=",
+          "Gross margin increased from a year ago on improved mix from Blackwell Ultra. Gross margin"
+        ],
+        [
+          "-",
+          "was approximately flat sequentially as our Blackwell architecture remains"
+        ],
+        [
+          "+",
+          "decreased slightly sequentially, reflecting"
+        ],
+        [
+          "=",
+          "the"
+        ],
+        [
+          "-",
+          "vast majority of our revenue."
+        ],
+        [
+          "+",
+          "initial Rubin ramp."
+        ]
+      ],
+      "similarity": 0.6
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 17,
+      "basis": "ytd",
+      "diff": [
+        [
+          "=",
+          "Cash used in financing activities"
+        ],
+        [
+          "-",
+          "was flat"
+        ],
+        [
+          "+",
+          "increased"
+        ],
+        [
+          "=",
+          "in the first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2027 compared to the first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2026, mainly due to higher share"
+        ],
+        [
+          "-",
+          "repurchases,"
+        ],
+        [
+          "+",
+          "repurchases and"
+        ],
+        [
+          "=",
+          "dividends, and a payment related to Groq, Inc. in the first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2027,"
+        ],
+        [
+          "+",
+          "partially"
+        ],
+        [
+          "=",
+          "offset by"
+        ],
+        [
+          "-",
+          "higher"
+        ],
+        [
+          "=",
+          "cash proceeds from debt issuance."
+        ]
+      ],
+      "similarity": 0.84
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 13,
+      "diff": [
+        [
+          "=",
+          "We paid cash dividends"
+        ],
+        [
+          "-",
+          "to our shareholders"
+        ],
+        [
+          "=",
+          "of $6.0 billion and"
+        ],
+        [
+          "-",
+          "$6.3"
+        ],
+        [
+          "+",
+          "$12.3"
+        ],
+        [
+          "=",
+          "billion"
+        ],
+        [
+          "+",
+          "to our shareholders"
+        ],
+        [
+          "=",
+          "during the"
+        ],
+        [
+          "-",
+          "second"
+        ],
+        [
+          "+",
+          "third"
+        ],
+        [
+          "=",
+          "quarter and first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2027, respectively. On May 18, 2026, we increased our quarterly cash dividend from $0.01 per share to $0.25 per share."
+        ]
+      ],
+      "similarity": 0.89
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 10,
+      "diff": [
+        [
+          "=",
+          "Our marketable securities as of"
+        ],
+        [
+          "-",
+          "July 26,"
+        ],
+        [
+          "+",
+          "October 25,"
+        ],
+        [
+          "=",
+          "2026,"
+        ],
+        [
+          "-",
+          "consist"
+        ],
+        [
+          "+",
+          "consisted primarily"
+        ],
+        [
+          "=",
+          "of"
+        ],
+        [
+          "-",
+          "publicly-held"
+        ],
+        [
+          "+",
+          "publicly held"
+        ],
+        [
+          "=",
+          "equity securities and debt securities issued by the U.S. government and its agencies. These marketable securities are primarily denominated in U.S. dollars. Refer to Note 5 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q for additional information."
+        ]
+      ],
+      "similarity": 0.95
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "liquidity",
+        "capacity"
+      ],
+      "key": true,
+      "changed_words": 8,
+      "diff": [
+        [
+          "=",
+          "We have entered and may in the future enter into commitments, guarantees, and other commercial agreements, including long-term capacity purchase obligations, financial guarantees, and other forms of credit support and financing arrangements to support our customers\u2019 and partners\u2019 buildout of data center infrastructure."
+        ],
+        [
+          "-",
+          "Financing arrangements"
+        ],
+        [
+          "+",
+          "Arrangements"
+        ],
+        [
+          "=",
+          "with certain investment-grade customers, including extended payment terms"
+        ],
+        [
+          "+",
+          "or other arrangements"
+        ],
+        [
+          "=",
+          "under large,"
+        ],
+        [
+          "-",
+          "multi-quarter"
+        ],
+        [
+          "+",
+          "multi-year"
+        ],
+        [
+          "=",
+          "agreements, will continue to affect the timing of our operating cash flows."
+        ]
+      ],
+      "similarity": 0.96
     },
     {
       "kind": "revised",
@@ -1264,203 +1888,336 @@
           "The U.S. Inflation Reduction Act of 2022 requires a 1% excise tax on certain share repurchases in excess of shares issued for employee compensation made after December 31, 2022. The excise tax is included in our share repurchase cost and was not significant for the"
         ],
         [
+          "-",
+          "second"
+        ],
+        [
           "+",
-          "second quarter and"
+          "third"
         ],
         [
           "=",
-          "first"
+          "quarter and first"
         ],
         [
           "-",
-          "quarter"
+          "half"
         ],
         [
           "+",
-          "half"
+          "nine months"
         ],
         [
           "=",
           "of fiscal year 2027."
         ]
       ],
-      "similarity": 0.97
-    },
-    {
-      "kind": "boilerplate",
-      "topics": [],
-      "key": false,
-      "changed_words": 5,
-      "diff": [
-        [
-          "=",
-          "The following discussion and analysis of our financial condition and results of operations should be read in conjunction with the risk factors set forth in Item 1A. \u201cRisk Factors\u201d of our Annual Report on Form 10-K for the fiscal year ended January 25, 2026 and Part II, Item 1A. \u201cRisk Factors\u201d of this Quarterly Report on Form 10-Q and our Condensed Consolidated Financial Statements and related Notes thereto, as well as other cautionary statements and risks described elsewhere in this Quarterly Report on Form 10-Q and our other filings with the SEC, before deciding to purchase, hold, or sell"
-        ],
-        [
-          "-",
-          "shares of"
-        ],
-        [
-          "=",
-          "our"
-        ],
-        [
-          "-",
-          "common stock."
-        ],
-        [
-          "+",
-          "securities."
-        ]
-      ],
       "similarity": 0.98
-    },
-    {
-      "kind": "removed",
-      "topics": [],
-      "key": false,
-      "changed_words": 27,
-      "text": "\u2022$18.6 billion in private companies and infrastructure funds. Some of these investments include AI model makers that may indirectly purchase or use our products in the cloud."
-    },
-    {
-      "kind": "removed",
-      "topics": [],
-      "key": false,
-      "changed_words": 20,
-      "text": "\u2022We made investments in publicly-held equity securities where the value may fluctuate significantly and could adversely affect our financial results."
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 103,
-      "text": "In August 2026, we entered into memorandums of understanding with several large capital providers to establish independent financing platforms designed to mobilize more than $500 billion of third-party capital over time to support the deployment of AI infrastructure. These and other preliminary arrangements may not lead to definitive agreements. These arrangements are designed for our ecosystem partners and customers to build and gain access to AI infrastructure with the corresponding funding structures independently underwritten and provided by the capital providers. At our option, we may provide limited residual-value support for a portion of specific projects, subject to disciplined risk management and project-by-project evaluation."
     },
     {
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 9,
+      "changed_words": 80,
       "diff": [
         [
           "=",
-          "Our global supply chain for"
+          "We have made, and may continue to make, investments and commitments in our ecosystem to enhance our growth opportunities, cultivate our ecosystem, and strengthen our competitive"
         ],
         [
           "-",
-          "our"
-        ],
-        [
-          "=",
-          "networking products, including our Israel"
-        ],
-        [
-          "-",
-          "operations of"
+          "position."
         ],
         [
           "+",
-          "operations, with"
+          "position in frontier labs, infrastructure financiers, and other private companies."
         ],
         [
           "=",
-          "approximately"
+          "These include equity investments of"
         ],
         [
           "-",
-          "5,900 employees"
+          "$99"
         ],
         [
           "+",
+          "$114"
+        ],
+        [
+          "=",
+          "billion and equity investment commitments of"
+        ],
+        [
+          "-",
+          "$25"
+        ],
+        [
+          "+",
+          "$20"
+        ],
+        [
+          "=",
+          "billion as of"
+        ],
+        [
+          "-",
+          "July 26,"
+        ],
+        [
+          "+",
+          "October 25,"
+        ],
+        [
+          "=",
+          "2026."
+        ],
+        [
+          "+",
+          "The funding, amount, and timing of certain of these equity investment commitments remain subject to specified contingencies, which could result in a reduction or elimination of a portion of the committed amounts. Subsequent to the end of the third quarter of fiscal year 2027 through December 7, 2026, $11 billion of new marketable and non-marketable investments were purchased or committed to."
+        ]
+      ],
+      "similarity": 0.54
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 24,
+      "diff": [
+        [
+          "=",
+          "In August 2026, we entered into memorandums of understanding with several large capital providers to establish independent financing platforms designed to mobilize more than $500 billion of third-party capital over time to support the deployment of AI infrastructure. These and other preliminary arrangements may not lead to definitive agreements. These arrangements are designed for our ecosystem partners and customers to build and gain access to AI infrastructure with the corresponding funding structures independently underwritten and provided by the capital"
+        ],
+        [
+          "-",
+          "providers. At our option, we may provide limited residual-value support for a portion of specific projects, subject to disciplined risk management and project-by-project evaluation."
+        ]
+      ],
+      "similarity": 0.87
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 24,
+      "text": "providers. At our option, we may provide limited residual-value support for a portion of specific projects, subject to disciplined risk management and project-by-project evaluation."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 32,
+      "text": "In September 2026, we joined other technology companies in signing the voluntary White House Accord relating to internal controls, assessments, and oversight with respect to the training and deployment of frontier models."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 4,
+      "diff": [
+        [
+          "=",
+          "Our global supply chain for networking products, including our Israel operations, with approximately"
+        ],
+        [
+          "-",
           "6,200 employees,"
+        ],
+        [
+          "+",
+          "6,600 employees"
         ],
         [
           "=",
           "supporting research and development, operations, and sales and marketing, has not been significantly impacted by the conflict in the Middle East. If the conflict escalates or extends, it could affect future product development, supply chain, and revenue, and create business uncertainty."
         ]
       ],
+      "similarity": 0.98
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 2,
+      "diff": [
+        [
+          "=",
+          "Refer to Part II, Item 1A, \u201cRisk"
+        ],
+        [
+          "-",
+          "Factors\u201d"
+        ],
+        [
+          "+",
+          "Factors,\u201d"
+        ],
+        [
+          "=",
+          "for a discussion of these factors and other risks."
+        ]
+      ],
       "similarity": 0.94
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "demand"
-      ],
-      "key": false,
-      "changed_words": 1,
-      "diff": [
-        [
-          "=",
-          "Macroeconomic factors, including tariffs, inflation, interest"
-        ],
-        [
-          "+",
-          "rate"
-        ],
-        [
-          "=",
-          "changes, capital market volatility, global supply chain constraints, and global economic and geopolitical developments and conflicts, have direct and indirect impacts on our results of operations, particularly demand for our products. While difficult to isolate and quantify, these macroeconomic factors impact our supply chain and manufacturing costs, employee wages, costs for capital equipment, the value of our investments, revenue, and competitive position. Our product and solution pricing generally does not fluctuate with short-term changes in our costs. Within our supply chain, we continuously manage product availability and costs with our vendors."
-        ]
-      ],
-      "similarity": 0.99
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 15,
-      "diff": [
-        [
-          "=",
-          "We specialize in markets where our computing platforms can provide tremendous acceleration for applications. These platforms incorporate processors, interconnects, software, algorithms, systems, and services to deliver unique value."
-        ],
-        [
-          "+",
-          "Our platforms address large markets where our expertise is critical: Data Center and Edge Computing."
-        ]
-      ],
-      "similarity": 0.76
-    },
-    {
-      "kind": "removed",
-      "topics": [],
-      "key": false,
-      "changed_words": 24,
-      "text": "Following the rapid evolution in our businesses, we are transitioning to a new reporting framework that better reflects our current and future growth drivers."
-    },
-    {
-      "kind": "removed",
-      "topics": [],
-      "key": false,
-      "changed_words": 33,
-      "text": "Within Data Center, we will report two sub-markets, Hyperscale and ACIE which incorporates AI Clouds, Industrial, and Enterprise. Hyperscale will include revenue from the public clouds and the world\u2019s largest consumer internet companies,"
-    },
-    {
-      "kind": "removed",
-      "topics": [],
-      "key": false,
-      "changed_words": 19,
-      "text": "while ACIE addresses our growth opportunity in diverse AI purpose-built data centers and AI factories across industries and countries."
-    },
-    {
-      "kind": "removed",
-      "topics": [],
-      "key": false,
-      "changed_words": 20,
-      "text": "Edge Computing highlights devices for agentic and physical AI including PCs, game consoles, workstations, AI-RAN base stations, robotics and automotive."
     },
     {
       "kind": "added",
       "topics": [],
       "key": false,
-      "changed_words": 35,
-      "text": "(2) During the second quarter of fiscal year 2027, we reclassified a company from ACIE to Hyperscale due to a change in their business model and recast the prior period revenue associated with this company."
+      "changed_words": 12,
+      "text": "CEO Resignation and Reinstatement, Independent Investigation and Related Governance and Legal Matters"
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 106,
+      "text": "On November 8, 2026, our Board of Directors commenced an independent investigation of Jen-Hsun Huang, our President and Chief Executive Officer\u2019s relationship with a former executive of Megaspeed International Pte. Ltd. and whether such relationship resulted in any violation of U.S. law or our policies, including our Code of Conduct and Conflict of Interest Policy. The independent members of our Board of Directors have retained outside counsel to conduct the investigation under their oversight. The investigation, which is ongoing, also includes matters related to violations of our policies by Mr. Huang related to relationships with NVIDIA employees, and by Ajay K. Puri, our former Executive Vice"
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 33,
+      "text": "President, Worldwide Field Operations, related to a relationship with a former sales leader at Super Micro Computer, Inc. In addition, the investigation is reviewing whether there have been violations of export control rules."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 99,
+      "text": "On November 11, 2026, our Board of Directors received and, after considering Mr. Huang\u2019s lack of candor with respect to the above relationships, accepted Mr. Huang\u2019s resignation. Colette Kress, our Executive Vice President, Chief Financial Officer, was appointed to serve as Interim Chief Executive Officer, and Harvey C. Jones was appointed Chair of our Board of Directors. On November 17, 2026, we announced that our Board of Directors had established the National Security and Export Control Oversight Committee, a new standing committee responsible for board-level oversight of our national security policies, export control compliance and global trade risk management."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 170,
+      "text": "On November 22, 2026, following a series of discussions and meetings with Mr. Huang, after which the Board of Directors was satisfied with respect to his candor and his ability to lead NVIDIA, our Board of Directors reinstated Mr. Huang as President, Chief Executive Officer and a member of our Board of Directors, effective immediately. In reaching its decision, the Board of Directors determined that Mr. Huang\u2019s prior lack of candor with respect to his relationships did not extend to any other aspect of his performance as our Chief Executive Officer. In addition, the Board of Directors received, through outside legal counsel, assurances from senior White House staff, that the USG had no evidence that Mr. Huang had violated any laws and that the USG would not have any national security concerns if Mr. Huang was reinstated to his prior positions with NVIDIA. Ms. Kress continues to serve as our Executive Vice President and Chief Financial Officer, and Mr. Jones continues to serve as Chair of our Board of Directors."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 41,
+      "text": "On November 30, 2026, we announced an expansion of our national security and export control compliance programs to strengthen oversight of how our technology is sold, deployed and accessed worldwide, including the creation of new compliance and security senior leadership roles."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 84,
+      "text": "In November and December 2026, multiple securities class action and derivative lawsuits were filed concerning Megaspeed, Mr. Huang and our public disclosures. In addition, government entities, including the SEC, the U.S. Departments of Justice and Commerce, and multiple state authorities, are investigating matters related to Megaspeed, or other former or current NVIDIA customers, export control compliance, Mr. Huang\u2019s relationships, decisions, and actions, our internal controls, our Board of Directors\u2019 decisions with regard to Mr. Huang and its oversight of NVIDIA, and/or our public disclosures."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 123,
+      "text": "On December 1 and 2, 2026, respectively, Mr. Huang and Timothy Teter, our Executive Vice President, General Counsel and Secretary, sat for transcribed interviews in closed-door sessions before Congressional leaders of the U.S. House Foreign Affairs Committee and the U.S. House Select Committee on China on matters related to national security and our compliance with U.S. export rules and regulations. On December 3, 2026, Mr. Huang testified at a public hearing conducted by the U.S. Senate Committee on Banking, Housing, and Urban Affairs on these matters and on December 10, 2026, Mr. Huang will be providing further testimony before the U.S. House Select Committee on Intelligence on these matters, and there may be additional government hearings, inquiries, or similar proceedings in the future."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 127,
+      "text": "Refer to Part II, Item 1A, \u201cRisk Factors\u2014Our business exposes us to the burdens and risks associated with litigation, as well as government and regulatory inquiries, investigations, proceedings and actions, any of which could divert management\u2019s time and attention and adversely affect our business, financial condition, reputation and stock price.\u201d and \u201c\u2014Our continued success depends significantly on the talents and efforts of our employees, executives and senior leadership team. If we are unable to continue to attract, retain and motivate these individuals, our business may be harmed\u201d as well as to Note 10 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q for a discussion of significant developments in our legal proceedings since January 25, 2026."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 112,
+      "text": "We continue to review certain Taiwan deliveries of controlled products involving one customer to ensure compliance with U.S. export rules and regulations. If we have violated applicable export control rules and regulations with respect to these deliveries, we will self-report and could be subject to fines and penalties. We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material. We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties. Refer to Note 10 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 34,
+      "text": "Refer to Part II, Item 1A, \u201cRisk Factors\u2014We are subject to complex laws, rules, regulations, and political and other actions, including restrictions on the export of our products, which may adversely impact our business.\u201d"
     },
     {
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 31,
+      "changed_words": 5,
+      "diff": [
+        [
+          "=",
+          "(1) In the first quarter of fiscal year 2027, we changed our presentation of revenue by market"
+        ],
+        [
+          "-",
+          "platform"
+        ],
+        [
+          "+",
+          "platform,"
+        ],
+        [
+          "=",
+          "and the comparable periods"
+        ],
+        [
+          "-",
+          "have been"
+        ],
+        [
+          "+",
+          "were"
+        ],
+        [
+          "=",
+          "recast."
+        ]
+      ],
+      "similarity": 0.88
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 2,
+      "diff": [
+        [
+          "=",
+          "(2) During the second quarter of fiscal year 2027, we reclassified a company from ACIE to Hyperscale due to a change in"
+        ],
+        [
+          "-",
+          "their"
+        ],
+        [
+          "+",
+          "its"
+        ],
+        [
+          "=",
+          "business model and recast the prior period revenue associated with this company."
+        ]
+      ],
+      "similarity": 0.97
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 42,
+      "text": "Edge Computing revenue was $7.2 billion, up 27% from a year ago and up 13% sequentially. The increases were driven by strong sales of Blackwell workstations, partially offset by slower consumer PC sales that were tempered by elevated memory and systems prices."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 67,
+      "text": "Data Center revenue was $107.6 billion, up 110% from a year ago and up 21% sequentially. Our Hyperscale and AI Clouds, Industrial, & Enterprise revenue by market platforms both grew substantially, driven by the introduction of our Rubin infrastructure, our fastest architecture ramp ever, standalone Vera CPUs, and the continued growth of Blackwell Ultra. Data Center Hopper products revenue to China during the quarter were $2.4 billion."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 5,
       "diff": [
         [
           "=",
@@ -1468,11 +2225,11 @@
         ],
         [
           "-",
-          "52%"
+          "55%"
         ],
         [
           "+",
-          "55%"
+          "57%"
         ],
         [
           "=",
@@ -1480,95 +2237,59 @@
         ],
         [
           "-",
-          "12%"
-        ],
-        [
-          "+",
           "10%"
         ],
         [
-          "=",
-          "sequentially."
+          "+",
+          "9%"
         ],
         [
-          "-",
-          "The"
+          "=",
+          "sequentially. These increases were driven by higher compute infrastructure and"
         ],
         [
           "+",
-          "These"
+          "employee"
         ],
         [
           "=",
-          "increases were"
-        ],
-        [
-          "-",
-          "primarily"
-        ],
-        [
-          "=",
-          "driven by higher"
-        ],
-        [
-          "+",
-          "compute infrastructure and"
-        ],
-        [
-          "=",
-          "compensation and benefits"
-        ],
-        [
-          "-",
-          "expense due to employee growth and compensation increases, compute and infrastructure costs, and engineering development materials for new product developments."
-        ],
-        [
-          "+",
-          "costs."
+          "compensation and benefits costs."
         ]
       ],
-      "similarity": 0.61
+      "similarity": 0.98
     },
     {
-      "kind": "revised",
+      "kind": "boilerplate",
       "topics": [],
       "key": false,
-      "changed_words": 15,
+      "changed_words": 27,
       "diff": [
         [
           "=",
-          "Refer to Note 13 of the Notes to"
+          "Refer to Part II, Item 7, \u201cCritical Accounting"
         ],
         [
           "-",
-          "the"
-        ],
-        [
-          "=",
-          "Condensed Consolidated Financial Statements"
+          "Policies and Estimates\u201d"
         ],
         [
           "+",
-          "in Part I, Item 1 of this Quarterly Report on Form 10-Q"
+          "Estimates,\u201d"
         ],
         [
           "=",
-          "for"
+          "of our Annual Report on Form 10-K for the fiscal year ended January 25, 2026. There have been no material changes to our"
         ],
         [
           "-",
-          "disclosure"
+          "Critical Accounting Policies and Estimates."
         ],
         [
           "+",
-          "disclosures"
-        ],
-        [
-          "=",
-          "regarding segment information."
+          "critical accounting estimates from our Annual Report on Form 10-K for the fiscal year ended January 25, 2026."
         ]
       ],
-      "similarity": 0.68
+      "similarity": 0.76
     },
     {
       "kind": "revised",
@@ -1581,118 +2302,187 @@
           "Graphics revenue \u2013 The year-over-year increase in the"
         ],
         [
+          "-",
+          "second"
+        ],
+        [
           "+",
-          "second quarter and"
+          "third"
         ],
         [
           "=",
-          "first"
+          "quarter and first"
         ],
         [
           "-",
-          "quarter"
+          "half"
         ],
         [
           "+",
-          "half"
+          "nine months"
         ],
         [
           "=",
           "of fiscal year 2027 was driven by sales of our Blackwell architecture."
         ]
       ],
-      "similarity": 0.93
+      "similarity": 0.96
     },
     {
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 32,
+      "changed_words": 10,
       "diff": [
         [
           "=",
           "Reportable segment operating income \u2013 The year-over-year increase in Compute & Networking segment operating income in the"
         ],
         [
+          "-",
+          "second"
+        ],
+        [
           "+",
-          "second quarter of fiscal year 2027 was driven by the growth in revenue. The year-over-year increase in Compute & Networking segment operating income in the"
+          "third"
         ],
         [
           "=",
-          "first"
+          "quarter of fiscal year 2027 was driven by the growth in revenue. The year-over-year increase in Compute & Networking segment operating income in the first"
         ],
         [
           "-",
-          "quarter"
+          "half"
         ],
         [
           "+",
-          "half"
+          "nine months"
         ],
         [
           "=",
           "of fiscal year 2027 was driven by the growth in revenue and the non-recurrence of a $4.5 billion charge associated with H20 excess inventory and purchase obligations in the first quarter of fiscal year 2026. The year-over-year increase in Graphics segment operating income in the"
         ],
         [
+          "-",
+          "second"
+        ],
+        [
           "+",
-          "second quarter and"
+          "third"
         ],
         [
           "=",
-          "first"
+          "quarter and first"
         ],
         [
           "-",
-          "quarter"
+          "half"
         ],
         [
           "+",
-          "half"
+          "nine months"
         ],
         [
           "=",
           "of fiscal year 2027 was driven by the growth in revenue."
         ]
       ],
-      "similarity": 0.84
+      "similarity": 0.98
     },
     {
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 34,
+      "changed_words": 15,
       "diff": [
         [
           "=",
-          "Direct Customers \u2013 For the"
-        ],
-        [
-          "+",
-          "second quarter of fiscal year 2027, one direct customer represented 16% of total revenue, which was primarily attributable to the Compute & Networking segment. For the"
-        ],
-        [
-          "=",
-          "first"
+          "We refer to customers who purchase products directly from NVIDIA as direct customers, such as AIBs, distributors, ODMs, OEMs, CSPs,"
         ],
         [
           "-",
-          "quarter"
+          "AI model makers,"
         ],
         [
           "+",
-          "half"
+          "frontier labs,"
         ],
         [
           "=",
-          "of fiscal year 2027, three direct customers represented"
+          "and system integrators. Certain direct customers may use either internal resources or third-party system integrators to complete their build. We refer to indirect customers as those who purchase products through our direct customers; indirect customers include CSPs,"
         ],
         [
           "-",
-          "21%, 17%,"
+          "AI clouds, AI model makers,"
         ],
         [
           "+",
-          "16%, 15%,"
+          "neoclouds, frontier labs,"
+        ],
+        [
+          "=",
+          "enterprises, and public sector entities. Our revenue is concentrated among a limited number of direct and indirect"
+        ],
+        [
+          "-",
+          "customers"
+        ],
+        [
+          "+",
+          "customers,"
+        ],
+        [
+          "=",
+          "and this trend may continue."
+        ]
+      ],
+      "similarity": 0.91
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 31,
+      "diff": [
+        [
+          "+",
+          "Direct Customers \u2013"
+        ],
+        [
+          "=",
+          "For the"
+        ],
+        [
+          "-",
+          "second"
+        ],
+        [
+          "+",
+          "third"
+        ],
+        [
+          "=",
+          "quarter of fiscal year"
+        ],
+        [
+          "-",
+          "2026, two"
+        ],
+        [
+          "+",
+          "2027, three"
+        ],
+        [
+          "=",
+          "direct customers represented"
+        ],
+        [
+          "-",
+          "23%"
+        ],
+        [
+          "+",
+          "14%, 11%,"
         ],
         [
           "=",
@@ -1704,56 +2494,144 @@
         ],
         [
           "+",
-          "13%"
+          "11%"
         ],
         [
           "=",
-          "of total revenue, all of which was primarily attributable to the Compute & Networking segment."
+          "of total revenue, all of which"
+        ],
+        [
+          "-",
+          "was"
+        ],
+        [
+          "+",
+          "were"
+        ],
+        [
+          "=",
+          "primarily attributable to the Compute & Networking segment. For the first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year"
+        ],
+        [
+          "-",
+          "2026, two"
+        ],
+        [
+          "+",
+          "2027, four"
+        ],
+        [
+          "=",
+          "direct customers represented"
+        ],
+        [
+          "-",
+          "20%"
+        ],
+        [
+          "+",
+          "13%, 12%, 12%,"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "15%"
+        ],
+        [
+          "+",
+          "11%"
+        ],
+        [
+          "=",
+          "of total revenue, all of which"
+        ],
+        [
+          "-",
+          "was"
+        ],
+        [
+          "+",
+          "were"
+        ],
+        [
+          "=",
+          "primarily attributable to the Compute & Networking segment."
         ]
       ],
-      "similarity": 0.72
+      "similarity": 0.83
     },
     {
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 43,
+      "changed_words": 35,
       "diff": [
+        [
+          "-",
+          "Direct Customers \u2013"
+        ],
         [
           "=",
           "For the"
         ],
         [
           "-",
-          "first"
-        ],
-        [
-          "+",
           "second"
         ],
         [
+          "+",
+          "third"
+        ],
+        [
           "=",
-          "quarter of fiscal year 2026,"
+          "quarter of fiscal year"
         ],
         [
           "-",
-          "sales to"
-        ],
-        [
-          "=",
-          "two direct customers represented"
+          "2027, one"
         ],
         [
           "+",
-          "23% and"
+          "2026, four"
         ],
         [
           "=",
-          "16%"
+          "direct"
         ],
         [
           "-",
-          "and 14%"
+          "customer"
+        ],
+        [
+          "+",
+          "customers"
+        ],
+        [
+          "=",
+          "represented"
+        ],
+        [
+          "-",
+          "16%"
+        ],
+        [
+          "+",
+          "22%, 15%, 13%, and 11%"
         ],
         [
           "=",
@@ -1769,22 +2647,78 @@
         ],
         [
           "-",
+          "was"
+        ],
+        [
+          "+",
           "were"
         ],
         [
+          "=",
+          "primarily attributable to the Compute & Networking segment. For the first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
           "+",
-          "was primarily"
+          "nine months"
         ],
         [
           "=",
-          "attributable to the Compute & Networking segment."
+          "of fiscal year"
+        ],
+        [
+          "-",
+          "2027, three"
         ],
         [
           "+",
-          "For the first half of fiscal year 2026, two direct customers represented 20% and 15% of total revenue, all of which was primarily attributable to the Compute & Networking segment."
+          "2026, two"
+        ],
+        [
+          "=",
+          "direct customers represented"
+        ],
+        [
+          "-",
+          "16%, 15%,"
+        ],
+        [
+          "+",
+          "21%"
+        ],
+        [
+          "=",
+          "and 13% of total revenue,"
+        ],
+        [
+          "-",
+          "all"
+        ],
+        [
+          "+",
+          "both"
+        ],
+        [
+          "=",
+          "of which"
+        ],
+        [
+          "-",
+          "was"
+        ],
+        [
+          "+",
+          "were"
+        ],
+        [
+          "=",
+          "primarily attributable to the Compute & Networking segment."
         ]
       ],
-      "similarity": 0.55
+      "similarity": 0.78
     },
     {
       "kind": "revised",
@@ -1794,18 +2728,10 @@
       "diff": [
         [
           "=",
-          "We generate a significant amount of our revenue from a limited number of indirect customers, some individually representing 10% or more of our revenue. Certain companies purchase cloud and related services through various direct and indirect customers. We estimate that one AI research and deployment company contributed"
+          "We generate a significant amount of our revenue from a limited number of indirect customers, some individually representing 10% or more of our revenue. Certain companies purchase cloud and related services through various direct and indirect customers. We estimate that one AI research and deployment company contributed a meaningful amount of our revenue by purchasing cloud services from our customers in the"
         ],
         [
           "-",
-          "to"
-        ],
-        [
-          "=",
-          "a meaningful amount of our revenue by purchasing cloud services from our customers in the"
-        ],
-        [
-          "+",
           "second quarter and"
         ],
         [
@@ -1814,11 +2740,11 @@
         ],
         [
           "-",
-          "quarter"
+          "half"
         ],
         [
           "+",
-          "half"
+          "nine months"
         ],
         [
           "=",
@@ -1831,63 +2757,19 @@
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 27,
+      "changed_words": 18,
       "diff": [
         [
           "=",
-          "Revenue by geographic region is designated based on the location of the headquarters of direct customers. The end customer and shipping location may be different from our"
+          "Revenue by geographic region is designated based on the location of the headquarters of direct customers. The end customer and shipping location may be different from our direct customers\u2019 headquarters location. Revenue from sales to customers headquartered outside of the United States accounted for"
         ],
         [
           "-",
-          "customers'"
+          "38%"
         ],
         [
           "+",
-          "direct customers\u2019"
-        ],
-        [
-          "=",
-          "headquarters location. Revenue from sales to customers headquartered outside of the United States accounted for"
-        ],
-        [
-          "-",
-          "22%"
-        ],
-        [
-          "+",
-          "38% and 30%"
-        ],
-        [
-          "=",
-          "of total revenue for the"
-        ],
-        [
-          "+",
-          "second quarter and"
-        ],
-        [
-          "=",
-          "first"
-        ],
-        [
-          "-",
-          "quarter"
-        ],
-        [
-          "+",
-          "half"
-        ],
-        [
-          "=",
-          "of fiscal year"
-        ],
-        [
-          "-",
-          "2027"
-        ],
-        [
-          "+",
-          "2027, respectively,"
+          "37%"
         ],
         [
           "=",
@@ -1895,358 +2777,90 @@
         ],
         [
           "-",
-          "42%"
-        ],
-        [
-          "+",
-          "30% and 35%"
-        ],
-        [
-          "=",
-          "of total revenue for the"
-        ],
-        [
-          "+",
-          "second quarter and"
-        ],
-        [
-          "=",
-          "first"
-        ],
-        [
-          "-",
-          "quarter"
-        ],
-        [
-          "+",
-          "half"
-        ],
-        [
-          "=",
-          "of fiscal year"
-        ],
-        [
-          "-",
-          "2026."
-        ],
-        [
-          "+",
-          "2026, respectively."
-        ]
-      ],
-      "similarity": 0.77
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 14,
-      "diff": [
-        [
-          "=",
-          "Gross profit consists of total net revenue less cost of revenue. Cost of revenue consists primarily of the cost of"
-        ],
-        [
-          "-",
-          "semiconductors, including"
-        ],
-        [
-          "+",
-          "semiconductors (including"
-        ],
-        [
-          "=",
-          "wafer fabrication, assembly,"
-        ],
-        [
-          "-",
-          "testing"
-        ],
-        [
-          "+",
-          "testing,"
-        ],
-        [
-          "=",
-          "and"
-        ],
-        [
-          "-",
-          "packaging,"
-        ],
-        [
-          "+",
-          "packaging),"
-        ],
-        [
-          "=",
-          "board and device costs, manufacturing support"
-        ],
-        [
-          "-",
-          "costs, including"
-        ],
-        [
-          "+",
-          "costs (including"
-        ],
-        [
-          "=",
-          "labor and overhead associated with such"
-        ],
-        [
-          "-",
-          "purchases,"
-        ],
-        [
-          "+",
-          "purchases),"
-        ],
-        [
-          "=",
-          "final test yield fallout, inventory and warranty provisions, memory and component costs, tariffs, and shipping costs. Cost of revenue also includes acquisition-related intangible amortization expense, IP-related costs, and stock-based compensation related to personnel associated with manufacturing operations."
-        ]
-      ],
-      "similarity": 0.91
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 38,
-      "diff": [
-        [
-          "=",
-          "The"
-        ],
-        [
-          "-",
-          "increase"
-        ],
-        [
-          "+",
-          "increases"
-        ],
-        [
-          "=",
-          "in research and development expenses for the"
-        ],
-        [
-          "+",
-          "second quarter and"
-        ],
-        [
-          "=",
-          "first"
-        ],
-        [
-          "-",
-          "quarter"
-        ],
-        [
-          "+",
-          "half"
-        ],
-        [
-          "=",
-          "of fiscal year 2027"
-        ],
-        [
-          "-",
-          "was"
-        ],
-        [
-          "+",
-          "were"
-        ],
-        [
-          "=",
-          "primarily driven by a"
-        ],
-        [
-          "-",
-          "112%"
-        ],
-        [
-          "+",
-          "127% and 120%"
-        ],
-        [
-          "=",
-          "increase in compute"
-        ],
-        [
-          "+",
-          "infrastructure, respectively,"
-        ],
-        [
-          "=",
-          "and"
-        ],
-        [
-          "-",
-          "infrastructure,"
-        ],
-        [
-          "=",
-          "a"
-        ],
-        [
-          "-",
-          "31%"
-        ],
-        [
-          "+",
           "30%"
         ],
         [
-          "=",
-          "increase"
-        ],
-        [
           "+",
-          "in each fiscal year 2027 period"
+          "33%"
         ],
         [
           "=",
-          "in compensation and benefits, including stock-based compensation, reflecting employee growth and compensation"
+          "of total revenue for the"
         ],
         [
           "-",
-          "increases, and a 204% increase in engineering development materials for new product introductions."
+          "second"
         ],
         [
           "+",
-          "increases."
-        ]
-      ],
-      "similarity": 0.7
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 9,
-      "diff": [
+          "third"
+        ],
         [
           "=",
-          "The"
+          "quarter and first"
         ],
         [
           "-",
-          "increase"
-        ],
-        [
-          "+",
-          "increases"
-        ],
-        [
-          "=",
-          "in sales, general and administrative expenses for the"
-        ],
-        [
-          "+",
-          "second quarter and"
-        ],
-        [
-          "=",
-          "first"
-        ],
-        [
-          "-",
-          "quarter"
-        ],
-        [
-          "+",
           "half"
         ],
         [
+          "+",
+          "nine months"
+        ],
+        [
           "=",
-          "of fiscal year 2027"
+          "of fiscal year 2027, respectively, and"
         ],
         [
           "-",
-          "was"
+          "30%"
         ],
         [
           "+",
-          "were"
+          "31%"
         ],
         [
           "=",
-          "primarily driven by compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases."
+          "and"
+        ],
+        [
+          "-",
+          "35%"
+        ],
+        [
+          "+",
+          "34%"
+        ],
+        [
+          "=",
+          "of total revenue for the"
+        ],
+        [
+          "-",
+          "second"
+        ],
+        [
+          "+",
+          "third"
+        ],
+        [
+          "=",
+          "quarter and first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2026, respectively."
         ]
       ],
-      "similarity": 0.89
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 43,
-      "diff": [
-        [
-          "-",
-          "Total other"
-        ],
-        [
-          "+",
-          "Other"
-        ],
-        [
-          "=",
-          "income,"
-        ],
-        [
-          "-",
-          "net"
-        ],
-        [
-          "+",
-          "net,"
-        ],
-        [
-          "=",
-          "primarily consists of realized or unrealized gains and losses from investments in non-marketable securities and publicly-held equity securities."
-        ],
-        [
-          "-",
-          "The change in Other income (expense), net compared to the first quarter of fiscal year 2026, was"
-        ],
-        [
-          "+",
-          "Gains from equity securities, net, were"
-        ],
-        [
-          "=",
-          "primarily driven by unrealized gains"
-        ],
-        [
-          "-",
-          "on investments"
-        ],
-        [
-          "=",
-          "in"
-        ],
-        [
-          "-",
-          "publicly-held"
-        ],
-        [
-          "=",
-          "equity"
-        ],
-        [
-          "-",
-          "securities of $13.4 billion and non-marketable equity securities of $2.6 billion."
-        ],
-        [
-          "+",
-          "securities."
-        ]
-      ],
-      "similarity": 0.62
+      "similarity": 0.97
     },
     {
       "kind": "revised",
@@ -2256,51 +2870,39 @@
       "diff": [
         [
           "=",
-          "Income tax expense was"
+          "The increases in research and development expenses for the"
         ],
         [
           "-",
-          "$11.6"
+          "second"
         ],
         [
           "+",
-          "$11.8"
+          "third"
         ],
         [
           "=",
-          "billion and"
+          "quarter and first"
         ],
         [
           "-",
-          "$3.1"
+          "half"
         ],
         [
           "+",
-          "$4.8 billion for the second quarter, and $23.4 billion and $7.9"
+          "nine months"
         ],
         [
           "=",
-          "billion for the first"
+          "of fiscal year 2027 were primarily driven by"
         ],
         [
           "-",
-          "quarter"
+          "a 127%"
         ],
         [
           "+",
-          "half,"
-        ],
-        [
-          "=",
-          "of fiscal years 2027 and 2026, respectively. Income tax as a percentage of income before income tax was"
-        ],
-        [
-          "-",
-          "16.6%"
-        ],
-        [
-          "+",
-          "16.5%"
+          "increases of 124%"
         ],
         [
           "=",
@@ -2308,61 +2910,219 @@
         ],
         [
           "-",
-          "14.3%"
+          "120% increase"
         ],
         [
           "+",
-          "15.3% for the second quarter, and 16.5% and 14.9%"
+          "121%, respectively,"
         ],
         [
           "=",
-          "for the first"
-        ],
-        [
-          "-",
-          "quarter"
+          "in compute infrastructure,"
         ],
         [
           "+",
+          "and increases of 29% and 30%,"
+        ],
+        [
+          "=",
+          "respectively,"
+        ],
+        [
+          "-",
+          "and a 30% increase in each fiscal year 2027 period"
+        ],
+        [
+          "=",
+          "in compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases."
+        ]
+      ],
+      "similarity": 0.76
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 5,
+      "diff": [
+        [
+          "=",
+          "The increases in sales, general and administrative expenses for the"
+        ],
+        [
+          "-",
+          "second"
+        ],
+        [
+          "+",
+          "third"
+        ],
+        [
+          "=",
+          "quarter and first"
+        ],
+        [
+          "-",
+          "half"
+        ],
+        [
+          "+",
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2027 were primarily driven by compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases."
+        ]
+      ],
+      "similarity": 0.97
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 35,
+      "text": "Other income, net, primarily consists of realized or unrealized gains and losses from investments in non-marketable securities and publicly-held equity securities. Gains from equity securities, net, were primarily driven by unrealized gains in equity securities."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 113,
+      "text": "Other income, net, primarily consists of realized and unrealized gains and losses from investments in non-marketable securities and publicly held equity securities. Gains from equity securities, net, for the third quarter of fiscal year 2027 were $1.8 billion, comprised of net gains of $2.8 billion from our publicly held equity securities and net losses of $1.0 billion from our non-marketable equity securities, including impairment of $1.8 billion. Gains from equity securities, net, for the first nine months of fiscal year 2027 were $25.5 billion, comprised of net gains of $19.2 billion from our publicly held equity securities and net gains of $6.3 billion from our non-marketable equity securities, including impairment of $2.0 billion."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 79,
+      "diff": [
+        [
+          "=",
+          "Income tax expense was"
+        ],
+        [
+          "-",
+          "$11.8"
+        ],
+        [
+          "+",
+          "$13.7"
+        ],
+        [
+          "=",
+          "billion and"
+        ],
+        [
+          "-",
+          "$4.8"
+        ],
+        [
+          "+",
+          "$6.0"
+        ],
+        [
+          "=",
+          "billion for the"
+        ],
+        [
+          "-",
+          "second"
+        ],
+        [
+          "+",
+          "third"
+        ],
+        [
+          "=",
+          "quarter, and"
+        ],
+        [
+          "-",
+          "$23.4"
+        ],
+        [
+          "+",
+          "$37.1"
+        ],
+        [
+          "=",
+          "billion and"
+        ],
+        [
+          "-",
+          "$7.9"
+        ],
+        [
+          "+",
+          "$13.9"
+        ],
+        [
+          "=",
+          "billion for the first"
+        ],
+        [
+          "-",
           "half,"
+        ],
+        [
+          "+",
+          "nine months,"
+        ],
+        [
+          "=",
+          "of fiscal years 2027 and 2026, respectively. Income tax as a percentage of income before income tax was"
+        ],
+        [
+          "-",
+          "16.5%"
+        ],
+        [
+          "+",
+          "17.4% and 15.9% for the third quarter, and 16.8%"
+        ],
+        [
+          "=",
+          "and 15.3% for the"
+        ],
+        [
+          "-",
+          "second quarter, and 16.5% and 14.9% for the"
+        ],
+        [
+          "=",
+          "first"
+        ],
+        [
+          "-",
+          "half,"
+        ],
+        [
+          "+",
+          "nine months,"
         ],
         [
           "=",
           "of fiscal years 2027 and 2026, respectively."
-        ]
-      ],
-      "similarity": 0.82
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 13,
-      "diff": [
-        [
-          "=",
-          "The effective tax rate increased primarily due to a lower percentage of tax benefits from stock-based"
-        ],
-        [
-          "-",
-          "compensation"
         ],
         [
           "+",
-          "compensation, foreign-derived deduction eligible income, and the U.S. federal research tax credit"
-        ],
-        [
-          "=",
-          "relative to the increase in income before income tax."
+          "The effective tax rates increased in the third quarter and first nine months of fiscal year 2027 primarily due to a lower percentage of tax benefits from stock-based compensation and the U.S. federal research tax credit, relative to the increase in income before income tax."
         ]
       ],
-      "similarity": 0.79
+      "similarity": 0.68
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 37,
+      "text": "The effective tax rate increased primarily due to a lower percentage of tax benefits from stock-based compensation, foreign-derived deduction eligible income, and the U.S. federal research tax credit relative to the increase in income before income tax."
     },
     {
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 2,
+      "changed_words": 12,
       "diff": [
         [
           "=",
@@ -2370,40 +3130,35 @@
         ],
         [
           "-",
-          "quarter"
-        ],
-        [
-          "+",
           "half"
         ],
         [
-          "=",
-          "of fiscal years 2027 and 2026 were lower than the U.S. federal statutory rate of 21% primarily due to tax benefits from foreign-derived deduction eligible income, income earned in jurisdictions that were subject to taxes at rates lower than the U.S. federal statutory tax rate, stock-based compensation, and the U.S. federal research tax credit."
-        ]
-      ],
-      "similarity": 0.97
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 3,
-      "diff": [
-        [
-          "=",
-          "Our"
+          "+",
+          "nine months"
         ],
         [
-          "-",
-          "fixed income"
+          "=",
+          "of fiscal years 2027 and 2026 were lower than the U.S. federal statutory"
         ],
         [
           "+",
-          "fixed-income"
+          "tax"
         ],
         [
           "=",
-          "security investments include highly rated, diversified investment types and credit exposures with shorter maturities."
+          "rate of 21% primarily due to tax benefits from foreign-derived deduction eligible income, income earned in jurisdictions"
+        ],
+        [
+          "-",
+          "that were subject to taxes at"
+        ],
+        [
+          "+",
+          "with tax"
+        ],
+        [
+          "=",
+          "rates lower than the U.S. federal statutory tax rate, stock-based compensation, and the U.S. federal research tax credit."
         ]
       ],
       "similarity": 0.91
@@ -2412,7 +3167,8 @@
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 27,
+      "changed_words": 6,
+      "basis": "ytd",
       "diff": [
         [
           "=",
@@ -2420,11 +3176,11 @@
         ],
         [
           "-",
-          "quarter"
+          "half"
         ],
         [
           "+",
-          "half"
+          "nine months"
         ],
         [
           "=",
@@ -2432,32 +3188,25 @@
         ],
         [
           "-",
-          "quarter"
-        ],
-        [
-          "+",
           "half"
         ],
         [
-          "=",
-          "of fiscal year 2026 due to higher"
-        ],
-        [
-          "-",
-          "revenue."
-        ],
-        [
           "+",
-          "revenue, partially offset by an increase in accounts receivable due to extended payment terms on large multi-quarter agreements with certain investment-grade customers."
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2026 due to higher revenue, partially offset by an increase in accounts receivable due to extended payment terms on large multi-quarter agreements with certain investment-grade customers."
         ]
       ],
-      "similarity": 0.58
+      "similarity": 0.96
     },
     {
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 15,
+      "changed_words": 6,
+      "basis": "ytd",
       "diff": [
         [
           "=",
@@ -2465,11 +3214,11 @@
         ],
         [
           "-",
-          "quarter"
+          "half"
         ],
         [
           "+",
-          "half"
+          "nine months"
         ],
         [
           "=",
@@ -2477,34 +3226,18 @@
         ],
         [
           "-",
-          "quarter"
-        ],
-        [
-          "+",
           "half"
         ],
         [
-          "=",
-          "of fiscal year 2026, primarily driven by higher"
-        ],
-        [
-          "-",
-          "purchases of equity"
-        ],
-        [
-          "=",
-          "investment"
-        ],
-        [
-          "-",
-          "securities."
-        ],
-        [
           "+",
-          "purchases, partially offset by sales and maturities."
+          "nine months"
+        ],
+        [
+          "=",
+          "of fiscal year 2026, primarily driven by higher investment purchases, partially offset by sales and maturities."
         ]
       ],
-      "similarity": 0.72
+      "similarity": 0.94
     },
     {
       "kind": "figures",
@@ -2512,7 +3245,8 @@
         "liquidity"
       ],
       "key": false,
-      "changed_words": 6,
+      "changed_words": 8,
+      "basis": "ytd",
       "diff": [
         [
           "=",
@@ -2520,23 +3254,23 @@
         ],
         [
           "-",
-          "April"
+          "July 26,"
         ],
         [
           "+",
-          "July"
+          "October 25,"
         ],
         [
           "=",
-          "26, 2026, we had"
+          "2026, we had"
         ],
         [
           "-",
-          "$50.3"
+          "$56.6"
         ],
         [
           "+",
-          "$56.6"
+          "$53.5"
         ],
         [
           "=",
@@ -2544,11 +3278,11 @@
         ],
         [
           "-",
-          "$30.2"
+          "$42.8"
         ],
         [
           "+",
-          "$42.8"
+          "$44.2"
         ],
         [
           "=",
@@ -2557,7 +3291,7 @@
       ]
     },
     {
-      "kind": "added",
+      "kind": "removed",
       "topics": [],
       "key": false,
       "changed_words": 52,
@@ -2567,27 +3301,31 @@
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 38,
+      "changed_words": 13,
       "diff": [
         [
           "=",
           "In the"
         ],
         [
+          "-",
+          "second"
+        ],
+        [
           "+",
-          "second quarter and"
+          "third"
         ],
         [
           "=",
-          "first"
+          "quarter and first"
         ],
         [
           "-",
-          "quarter"
+          "half"
         ],
         [
           "+",
-          "half"
+          "nine months"
         ],
         [
           "=",
@@ -2595,11 +3333,23 @@
         ],
         [
           "-",
-          "108"
+          "94"
         ],
         [
           "+",
-          "94 million and 203"
+          "100"
+        ],
+        [
+          "=",
+          "million and"
+        ],
+        [
+          "-",
+          "203"
+        ],
+        [
+          "+",
+          "303"
         ],
         [
           "=",
@@ -2607,33 +3357,57 @@
         ],
         [
           "-",
-          "$20.2 billion. As of April 26, 2026, we were authorized, subject to certain specifications, to repurchase up to $38.5"
-        ],
-        [
-          "+",
           "$19.7"
         ],
         [
+          "+",
+          "$22.2"
+        ],
+        [
           "=",
-          "billion"
+          "billion and"
         ],
         [
           "-",
-          "of our common stock."
+          "$39.8"
         ],
         [
           "+",
-          "and $39.8 billion, respectively."
+          "$62.1"
+        ],
+        [
+          "=",
+          "billion, respectively."
         ]
       ],
-      "similarity": 0.54
+      "similarity": 0.96
     },
     {
-      "kind": "added",
-      "topics": [],
+      "kind": "revised",
+      "topics": [
+        "liquidity"
+      ],
       "key": false,
-      "changed_words": 21,
-      "text": "In June 2026, we issued an aggregate of $25.0 billion of senior unsecured notes across seven tranches for general corporate purposes."
+      "changed_words": 3,
+      "diff": [
+        [
+          "=",
+          "We may execute repurchases from time to time, subject to market conditions, operating requirements and other investment opportunities, in the open market, in"
+        ],
+        [
+          "-",
+          "privately-negotiated"
+        ],
+        [
+          "+",
+          "privately negotiated"
+        ],
+        [
+          "=",
+          "transactions, pursuant to a Rule 10b5-1 trading plan or in structured share repurchase agreements in compliance with Rule 10b-18 of the Exchange Act. Our share repurchase program may be suspended at any time at our discretion."
+        ]
+      ],
+      "similarity": 0.97
     },
     {
       "kind": "figures",
@@ -2641,7 +3415,7 @@
         "liquidity"
       ],
       "key": false,
-      "changed_words": 2,
+      "changed_words": 4,
       "diff": [
         [
           "=",
@@ -2649,15 +3423,15 @@
         ],
         [
           "-",
-          "April"
+          "July 26,"
         ],
         [
           "+",
-          "July"
+          "October 25,"
         ],
         [
           "=",
-          "26, 2026, by year payable, were as follows:"
+          "2026, by year payable, were as follows:"
         ]
       ]
     },
@@ -2667,7 +3441,7 @@
         "liquidity"
       ],
       "key": false,
-      "changed_words": 2,
+      "changed_words": 4,
       "diff": [
         [
           "=",
@@ -2675,15 +3449,15 @@
         ],
         [
           "-",
-          "April"
+          "July 26,"
         ],
         [
           "+",
-          "July"
+          "October 25,"
         ],
         [
           "=",
-          "26, 2026, no commercial paper was outstanding."
+          "2026, no commercial paper was outstanding."
         ]
       ]
     },
@@ -2691,7 +3465,7 @@
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 10,
+      "changed_words": 23,
       "diff": [
         [
           "=",
@@ -2699,63 +3473,94 @@
         ],
         [
           "-",
-          "$4.5"
-        ],
-        [
-          "+",
           "$5.0"
         ],
         [
-          "=",
-          "billion, which"
-        ],
-        [
-          "-",
-          "includes"
-        ],
-        [
           "+",
-          "included"
+          "$5.6"
         ],
         [
           "=",
-          "related interest and penalties of"
+          "billion, which included related interest and penalties of"
         ],
         [
           "-",
-          "$439"
-        ],
-        [
-          "+",
           "$503"
         ],
         [
+          "+",
+          "$572"
+        ],
+        [
           "=",
-          "million, and were"
+          "million, and were recognized in"
         ],
         [
           "-",
-          "recorded"
+          "non-current income tax payable"
         ],
         [
           "+",
-          "recognized"
+          "Other long-term liabilities"
         ],
         [
           "=",
-          "in non-current income tax payable as of"
+          "as of"
         ],
         [
           "-",
-          "April"
+          "July 26,"
         ],
         [
           "+",
-          "July"
+          "October 25,"
         ],
         [
           "=",
-          "26, 2026. We are unable to estimate the timing of any potential tax liability, interest payments, or penalties in individual years due to uncertainties in the underlying income tax positions and the timing of the effective settlement of such tax positions. We are currently under examination by the Internal Revenue Service for our fiscal years 2023 and 2024. Refer to Note 11 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q."
+          "2026. We are unable to estimate the timing of any potential tax liability, interest payments, or penalties in individual years due to uncertainties in the underlying income tax positions and the timing of the effective settlement of such tax positions. We are currently under examination by the Internal Revenue Service for our fiscal years 2023 and 2024. Refer to Note 11 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form"
+        ],
+        [
+          "-",
+          "10-Q."
+        ],
+        [
+          "+",
+          "10-Q for further information on income taxes."
+        ]
+      ],
+      "similarity": 0.94
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "liquidity"
+      ],
+      "key": false,
+      "changed_words": 4,
+      "diff": [
+        [
+          "=",
+          "Other than the contractual obligations described in Note 10 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q, there were no material changes outside the ordinary course of business in our contractual obligations from those disclosed in our Annual Report on Form 10-K for the fiscal year ended January 25, 2026. Refer to"
+        ],
+        [
+          "+",
+          "Part II,"
+        ],
+        [
+          "=",
+          "Item 7, \u201cManagement\u2019s Discussion and Analysis of Financial Condition and Results of Operations - Liquidity and Capital"
+        ],
+        [
+          "-",
+          "Resources\u201d"
+        ],
+        [
+          "+",
+          "Resources,\u201d"
+        ],
+        [
+          "=",
+          "in our Annual Report on Form 10-K for the fiscal year ended January 25, 2026, for a description of our contractual obligations."
         ]
       ],
       "similarity": 0.98

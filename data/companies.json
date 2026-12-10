@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T11:20:22+00:00",
+  "as_of": "2026-12-10T03:07:49+00:00",
   "companies": [
     {
       "ticker": "NVDA",
@@ -8,16 +8,6 @@
       "cik": "0001045810",
       "fundamentals": {
         "quarters": [
-          {
-            "end": "2024-10-27",
-            "revenue": 35082000000.0,
-            "net_income": 19309000000.0,
-            "net_margin": 0.5504,
-            "revenue_yoy": 0.9361,
-            "debt_to_equity": 0.1284,
-            "current_ratio": 4.1046,
-            "negative_equity": false
-          },
           {
             "end": "2025-01-26",
             "revenue": 39331000000.0,
@@ -87,19 +77,29 @@
             "debt_to_equity": 0.1457,
             "current_ratio": 4.5889,
             "negative_equity": false
+          },
+          {
+            "end": "2026-10-25",
+            "revenue": 115844000000.0,
+            "net_income": 65287000000.0,
+            "net_margin": 0.5636,
+            "revenue_yoy": 1.0321,
+            "debt_to_equity": 0.1214,
+            "current_ratio": 4.0837,
+            "negative_equity": false
           }
         ],
         "latest": {
-          "period_end": "2026-07-26",
-          "revenue_yoy": 1.0585,
-          "net_margin": 0.6203,
-          "debt_to_equity": 0.1457,
-          "current_ratio": 4.5889
+          "period_end": "2026-10-25",
+          "revenue_yoy": 1.0321,
+          "net_margin": 0.5636,
+          "debt_to_equity": 0.1214,
+          "current_ratio": 4.0837
         },
         "trend": {
-          "revenue_yoy_slope": 0.1421,
-          "net_margin_change_yoy": 0.055,
-          "debt_to_equity_change_yoy": 0.0612
+          "revenue_yoy_slope": 0.1106,
+          "net_margin_change_yoy": 0.0038,
+          "debt_to_equity_change_yoy": 0.0502
         },
         "concepts_used": {
           "revenue": "Revenues",
@@ -112,20 +112,20 @@
           "debt_current": "LongTermDebtCurrent"
         },
         "cash_flow": {
-          "period_end": "2026-07-26",
-          "revenue_ttm": 302969000000.0,
-          "operating_cash_flow_ttm": 134360000000.0,
-          "capex_ttm": 7354000000.0,
-          "fcf_ttm": 127006000000.0,
-          "sbc_ttm": 7241000000.0,
-          "fcf_margin": 0.4192,
-          "sbc_pct_revenue": 0.0239,
-          "fcf_less_sbc_margin": 0.3953,
-          "cash": 22443000000.0,
-          "short_term_investments": 34143000000.0,
-          "debt": 33366000000.0,
-          "shares_outstanding": 24100000000.0,
-          "shares_as_of": "2026-08-21",
+          "period_end": "2026-10-25",
+          "revenue_ttm": 361807000000.0,
+          "operating_cash_flow_ttm": 158863000000.0,
+          "capex_ttm": 10140000000.0,
+          "fcf_ttm": 148723000000.0,
+          "sbc_ttm": 7675000000.0,
+          "fcf_margin": 0.4111,
+          "sbc_pct_revenue": 0.0212,
+          "fcf_less_sbc_margin": 0.3898,
+          "cash": 29089000000.0,
+          "short_term_investments": 24423000000.0,
+          "debt": 32371000000.0,
+          "shares_outstanding": 24000000000.0,
+          "shares_as_of": "2026-12-07",
           "concepts": {
             "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
             "capex": "PaymentsToAcquireProductiveAssets",
@@ -134,47 +134,9 @@
         },
         "warnings": []
       },
-      "fundamentals_as_of": "2026-10-01T05:13:26+00:00",
+      "fundamentals_as_of": "2026-12-10T03:01:15+00:00",
       "qualitative": {
         "filings": [
-          {
-            "accession": "0001045810-24-000316",
-            "form": "10-Q",
-            "filed": "2024-11-20",
-            "period_end": "2024-10-27",
-            "analyzed_at": "2026-10-01T04:23:39+00:00",
-            "model": "llama3.2:3b",
-            "prompt_version": "v2",
-            "status": "ok",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/nvda-20241027.htm",
-            "mda_chars": 35429,
-            "chars_analyzed": 24052,
-            "tone": "bullish",
-            "tone_score": 0.49,
-            "tone_rationale": "Management expects strong demand for accelerated computing and AI solutions, driven by sustained demand for exceptional 3D graphics and the scale of the gaming market.",
-            "red_flags": [
-              {
-                "category": "competition",
-                "summary": "Competitive position harmed",
-                "quote": "Our competitive position has been harmed, and our competitive position and future results may be further harmed in the long term, if there are further changes in the USG\u2019s export controls."
-              },
-              {
-                "category": "demand_weakness",
-                "summary": "Reported revenue decline",
-                "quote": "Though networking revenue was sequentially down 15%, networking demand is strong and growing.",
-                "source": "pattern"
-              },
-              {
-                "category": "margin_pressure",
-                "summary": "Reported gross margin decline",
-                "quote": "Sequentially, gross margin decreased primarily driven by a mix shift from H100 systems to more complex and higher cost systems within Data Center.",
-                "source": "pattern"
-              }
-            ],
-            "unverified_flags_dropped": 0,
-            "non_flags_dropped": 11,
-            "pattern_flags": 2
-          },
           {
             "accession": "0001045810-25-000023",
             "form": "10-K",
@@ -401,11 +363,54 @@
             "unverified_flags_dropped": 1,
             "non_flags_dropped": 10,
             "pattern_flags": 0
+          },
+          {
+            "accession": "0001045810-26-000101",
+            "form": "10-Q",
+            "filed": "2026-12-09",
+            "period_end": "2026-10-25",
+            "analyzed_at": "2026-12-10T03:01:15+00:00",
+            "model": "llama3.2:3b",
+            "prompt_version": "v2",
+            "status": "ok",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+            "mda_chars": 48115,
+            "chars_analyzed": 24020,
+            "tone": "neutral",
+            "tone_score": 0.03,
+            "tone_rationale": "Driven by data center products for accelerated computing and AI solutions, revenue growth in the third quarter and first nine months of fiscal year 2027 was strong.",
+            "red_flags": [
+              {
+                "category": "margin_pressure",
+                "summary": "Reported gross margin decline",
+                "quote": "Gross margin decreased slightly sequentially, reflecting the initial Rubin ramp.",
+                "source": "pattern"
+              }
+            ],
+            "unverified_flags_dropped": 0,
+            "non_flags_dropped": 18,
+            "pattern_flags": 1
           }
         ]
       },
-      "qualitative_as_of": "2026-10-01T05:13:31+00:00",
+      "qualitative_as_of": "2026-12-10T03:07:44+00:00",
       "recent_filings": [
+        {
+          "form": "10-Q",
+          "filed": "2026-12-09",
+          "accession": "0001045810-26-000101",
+          "items": [],
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "form": "8-K",
+          "filed": "2026-12-09",
+          "accession": "0001045810-26-000100",
+          "items": [
+            "Officer or director change"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+        },
         {
           "form": "8-K",
           "filed": "2026-11-23",
@@ -477,55 +482,37 @@
             "Officer or director change"
           ],
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000060/nvda-20260628.htm"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-06-30",
-          "accession": "0001045810-26-000056",
-          "items": [
-            "Shareholder vote"
-          ],
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000056/nvda-20260624.htm"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-06-18",
-          "accession": "0001193125-26-275783",
-          "items": [
-            "Other events"
-          ],
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312526275783/d48176d8k.htm"
         }
       ],
       "score": {
-        "composite": 91.8,
+        "composite": 83.1,
         "rating": "Buy",
-        "rationale": "Buy \u2014 strong liquidity.",
+        "rationale": "Buy \u2014 strong liquidity, though tone turned neutral.",
         "quant": {
-          "score": 95.8,
-          "raw": 95.81687999999998,
+          "score": 91.9,
+          "raw": 91.86095999999998,
           "parts": {
             "revenue_growth": 100.0,
-            "net_margin": 100.0,
+            "net_margin": 86.1,
             "liquidity": 100.0,
-            "leverage": 79.1
+            "leverage": 80.1
           },
           "missing": [],
           "negative_equity": false
         },
         "qualitative": {
-          "score": 82.5,
-          "raw": 82.5,
+          "score": 62.5,
+          "raw": 62.5,
           "parts": {
-            "tone": 75.0,
+            "tone": 35.0,
             "red_flags": 90.0
           },
-          "tone": "bullish",
-          "tone_shift": 0,
+          "tone": "neutral",
+          "tone_shift": -1,
           "consecutive_bearish": 0,
           "flags": [
             {
-              "category": "demand_weakness",
+              "category": "margin_pressure",
               "consecutive_filings": 1
             }
           ]
@@ -534,11 +521,11 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
-          "filing": "0001045810-26-000075",
-          "analyzed_at": "2026-10-01T04:41:32+00:00",
-          "fundamentals_as_of": "2026-10-01T05:13:26+00:00"
+          "filing": "0001045810-26-000101",
+          "analyzed_at": "2026-12-10T03:01:15+00:00",
+          "fundamentals_as_of": "2026-12-10T03:01:15+00:00"
         }
       },
       "rating_history": [
@@ -880,6 +867,16 @@
       "recent_filings": [
         {
           "form": "8-K",
+          "filed": "2026-12-09",
+          "accession": "0001730168-26-000089",
+          "items": [
+            "Results of operations",
+            "Other events"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+        },
+        {
+          "form": "8-K",
           "filed": "2026-10-27",
           "accession": "0001193125-26-434271",
           "items": [
@@ -956,15 +953,6 @@
             "Shareholder vote"
           ],
           "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000039/avgo-20260420.htm"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-04-06",
-          "accession": "0001193125-26-144028",
-          "items": [
-            "Other events"
-          ],
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526144028/d87999d8k.htm"
         }
       ],
       "score": {
@@ -999,7 +987,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0001730168-26-000080",
           "analyzed_at": "2026-10-01T04:51:22+00:00",
@@ -1543,7 +1531,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0000002488-26-000191",
           "analyzed_at": "2026-11-04T19:45:52+00:00",
@@ -2069,7 +2057,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0000804328-26-000128",
           "analyzed_at": "2026-11-05T06:46:45+00:00",
@@ -2578,7 +2566,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0000097476-26-000169",
           "analyzed_at": "2026-10-23T18:51:35+00:00",
@@ -3123,7 +3111,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0001628280-26-058235",
           "analyzed_at": "2026-10-01T05:01:34+00:00",
@@ -3605,7 +3593,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0000707549-26-000054",
           "analyzed_at": "2026-10-23T00:58:42+00:00",
@@ -4132,7 +4120,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0000723125-26-000023",
           "analyzed_at": "2026-10-09T12:36:19+00:00",
@@ -4569,6 +4557,15 @@
       "recent_filings": [
         {
           "form": "8-K",
+          "filed": "2026-12-09",
+          "accession": "0001193125-26-492053",
+          "items": [
+            "Shareholder vote"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm"
+        },
+        {
+          "form": "8-K",
           "filed": "2026-11-05",
           "accession": "0001193125-26-448357",
           "items": [
@@ -4643,15 +4640,6 @@
             "Officer or director change"
           ],
           "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526258667/d26760d8k.htm"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-05-14",
-          "accession": "0001193125-26-224155",
-          "items": [
-            "Officer or director change"
-          ],
-          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526224155/d125909d8k.htm"
         }
       ],
       "score": {
@@ -4699,7 +4687,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0001193125-26-436133",
           "analyzed_at": "2026-10-28T22:35:49+00:00",
@@ -5215,7 +5203,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0001193125-26-389274",
           "analyzed_at": "2026-10-01T05:03:21+00:00",
@@ -5689,7 +5677,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0001108524-26-000260",
           "analyzed_at": "2026-12-04T07:56:20+00:00",
@@ -6083,6 +6071,15 @@
       "qualitative_as_of": "2026-10-01T05:13:31+00:00",
       "recent_filings": [
         {
+          "form": "8-K",
+          "filed": "2026-12-09",
+          "accession": "0000796343-26-000177",
+          "items": [
+            "Results of operations"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbe-20261209.htm"
+        },
+        {
           "form": "10-Q",
           "filed": "2026-09-22",
           "accession": "0000796343-26-000156",
@@ -6162,15 +6159,6 @@
             "Regulation FD disclosure"
           ],
           "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000048/adbe-20260309.htm"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-01-27",
-          "accession": "0000796343-26-000019",
-          "items": [
-            "Officer or director change"
-          ],
-          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000019/adbe-20260126.htm"
         }
       ],
       "score": {
@@ -6210,7 +6198,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0000796343-26-000156",
           "analyzed_at": "2026-10-01T05:03:04+00:00",
@@ -6666,7 +6654,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0000896878-26-000045",
           "analyzed_at": "2026-11-20T07:15:58+00:00",
@@ -7196,7 +7184,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0001373715-26-000096",
           "analyzed_at": "2026-10-28T22:38:31+00:00",
@@ -7700,7 +7688,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0001327567-26-000033",
           "analyzed_at": "2026-11-19T20:37:24+00:00",
@@ -8222,7 +8210,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0000320193-26-000026",
           "analyzed_at": "2026-11-03T14:14:22+00:00",
@@ -8776,7 +8764,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0000858877-26-000185",
           "analyzed_at": "2026-11-18T07:28:58+00:00",
@@ -9323,7 +9311,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0000051143-26-000095",
           "analyzed_at": "2026-10-22T12:54:33+00:00",
@@ -9898,7 +9886,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0001467373-26-000049",
           "analyzed_at": "2026-10-16T12:54:29+00:00",
@@ -10506,7 +10494,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-09T11:20:22+00:00",
+        "scored_at": "2026-12-10T03:07:49+00:00",
         "basis": {
           "filing": "0001645590-26-000080",
           "analyzed_at": "2026-10-01T05:05:17+00:00",
