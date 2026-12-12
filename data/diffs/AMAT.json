@@ -1,535 +1,195 @@
 {
   "ticker": "AMAT",
-  "generated_at": "2026-10-01T17:15:41+00:00",
+  "generated_at": "2026-12-12T09:39:48+00:00",
   "previous": {
-    "accession": "0001628280-26-037227",
-    "form": "10-Q",
-    "filed": "2026-05-21",
-    "period_end": "2026-04-26",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026037227/amat-20260426.htm"
+    "accession": "0001628280-25-056742",
+    "form": "10-K",
+    "filed": "2025-12-12",
+    "period_end": "2025-10-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm"
   },
   "current": {
-    "accession": "0001628280-26-058235",
-    "form": "10-Q",
-    "filed": "2026-08-20",
-    "period_end": "2026-07-26",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm"
+    "accession": "0001628280-26-078645",
+    "form": "10-K",
+    "filed": "2026-12-11",
+    "period_end": "2026-10-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm"
   },
   "counts": {
-    "unchanged": 33,
-    "figures": 14,
-    "revised": 13,
-    "added": 0,
-    "removed": 0,
-    "boilerplate": 4
+    "unchanged": 15,
+    "figures": 7,
+    "revised": 35,
+    "added": 7,
+    "removed": 9,
+    "boilerplate": 6
   },
   "items": [
     {
-      "kind": "revised",
+      "kind": "removed",
       "topics": [
-        "margins"
+        "guidance",
+        "demand",
+        "capacity"
       ],
       "key": true,
-      "changed_words": 41,
-      "basis": "ytd",
-      "diff": [
-        [
-          "=",
-          "Revenue in the three and"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26, 2026 increased compared to the same periods in the prior year. Gross margin in the three and"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26, 2026 increased compared to the same periods in the prior year primarily driven by higher"
-        ],
-        [
-          "-",
-          "revenue and"
-        ],
-        [
-          "+",
-          "revenue,"
-        ],
-        [
-          "=",
-          "increases in average selling"
-        ],
-        [
-          "-",
-          "prices."
-        ],
-        [
-          "+",
-          "prices, and lower material and manufacturing costs. The increase in gross margin in the three months ended July 26, 2026 was also driven by favorable changes in product mix."
-        ]
-      ],
-      "similarity": 0.75
+      "changed_words": 115,
+      "text": "Semiconductor Systems net revenue increased in fiscal 2025 as compared to the prior year as customers continued to make strategic investments in new capacity and new technology transitions. Foundry and logic customers\u2019 spending in fiscal 2025 increased driven primarily by higher customer investments in leading-edge manufacturing technologies. Memory customers\u2019 spending in fiscal 2025 was higher due to increased customer investments in NAND fabrication equipment upgrades. Investments by semiconductor equipment customers are expected to remain strong with growth in the adoption of high-bandwidth memory and other forms of advanced packaging, continued demand for AI and data center computing, and for non-leading edge nodes. The Semiconductor Systems segment continued to represent the largest contributor of net revenue."
     },
     {
-      "kind": "revised",
+      "kind": "removed",
+      "topics": [
+        "guidance",
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 89,
+      "text": "In September 2025, we issued $550 million in aggregate principal amount of 4.000% senior unsecured notes due 2031 and $450 million in aggregate principal amount of 4.600% senior unsecured notes due 2036, in a registered public offering. In October 2025, we used a portion of the net proceeds from the offering to repay the outstanding $700 million in aggregate principal amount of our 3.900% senior unsecured notes due October 1, 2025. The remaining net proceeds from the issuance of the senior unsecured notes are intended for general corporate purposes."
+    },
+    {
+      "kind": "removed",
+      "topics": [
+        "guidance",
+        "demand"
+      ],
+      "key": true,
+      "changed_words": 56,
+      "text": "Our AGS net revenue in fiscal 2025 increased compared to the prior year primarily due to higher customer spending on long-term service agreements and spares, partially offset by lower customer spending on 200mm equipment. Demand for services is expected to grow as our installed base of systems and chambers increases and customers renew long-term service agreements."
+    },
+    {
+      "kind": "added",
       "topics": [
         "demand"
       ],
       "key": true,
-      "changed_words": 85,
-      "basis": "ytd",
-      "diff": [
-        [
-          "=",
-          "The Semiconductor Systems segment"
-        ],
-        [
-          "-",
-          "continued to represent the"
-        ],
-        [
-          "+",
-          "remained our"
-        ],
-        [
-          "=",
-          "largest"
-        ],
-        [
-          "+",
-          "revenue"
-        ],
-        [
-          "=",
-          "contributor"
-        ],
-        [
-          "-",
-          "of revenue. Semiconductor Systems"
-        ],
-        [
-          "+",
-          "for which"
-        ],
-        [
-          "=",
-          "revenue increased for the three and"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26,"
-        ],
-        [
-          "-",
-          "2026"
-        ],
-        [
-          "+",
-          "2026,"
-        ],
-        [
-          "=",
-          "compared to the same periods in the prior year."
-        ],
-        [
-          "-",
-          "Foundry"
-        ],
-        [
-          "+",
-          "The increase in foundry"
-        ],
-        [
-          "=",
-          "and logic customers\u2019 spending"
-        ],
-        [
-          "-",
-          "increased"
-        ],
-        [
-          "=",
-          "for the three"
-        ],
-        [
-          "+",
-          "and nine"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26, 2026"
-        ],
-        [
-          "-",
-          "compared to the same period in the prior year primarily driven by increased"
-        ],
-        [
-          "+",
-          "reflected stronger"
-        ],
-        [
-          "=",
-          "demand for leading-edge manufacturing technologies."
-        ],
-        [
-          "-",
-          "Foundry and logic customers\u2019 spending decreased for"
-        ],
-        [
-          "+",
-          "For"
-        ],
-        [
-          "=",
-          "the"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26,"
-        ],
-        [
-          "-",
-          "2026 compared to the same period in the prior year primarily driven"
-        ],
-        [
-          "+",
-          "2026, this increase was partially offset"
-        ],
-        [
-          "=",
-          "by"
-        ],
-        [
-          "-",
-          "reduced"
-        ],
-        [
-          "+",
-          "lower customer"
-        ],
-        [
-          "=",
-          "demand for"
-        ],
-        [
-          "-",
-          "trailing edge"
-        ],
-        [
-          "+",
-          "trailing-edge"
-        ],
-        [
-          "=",
-          "logic systems. Memory customers\u2019 spending in the three and"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26, 2026 was higher compared to the same periods in the prior year"
-        ],
-        [
-          "-",
-          "primarily"
-        ],
-        [
-          "=",
-          "due to increased customer investments in DRAM technology transitions."
-        ]
-      ],
-      "similarity": 0.62
+      "changed_words": 95,
+      "text": "Effective the first quarter of fiscal 2026, we have moved our 200 millimeter (200mm) equipment business from our AGS segment to our Semiconductor Systems segment. We made this change in order to increase our operational efficiency and consolidate the reporting of our 200mm equipment with the reporting of our other capital equipment used to fabricate semiconductor chips in our Semiconductor Systems segment. In addition, effective in the first quarter of fiscal 2026, we are fully allocating corporate support costs to our reportable segments. Prior-period segment balances have been recast to conform to the current-year presentation."
     },
     {
-      "kind": "revised",
-      "topics": [
-        "margins"
-      ],
-      "key": true,
-      "changed_words": 60,
-      "diff": [
-        [
-          "=",
-          "Semiconductor Systems\u2019 operating margin for the three months ended"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26, 2026 increased compared to the same period in the prior year primarily driven by higher"
-        ],
-        [
-          "-",
-          "revenue and"
-        ],
-        [
-          "+",
-          "revenue, favorable changes in product mix,"
-        ],
-        [
-          "=",
-          "increases in average selling"
-        ],
-        [
-          "-",
-          "prices,"
-        ],
-        [
-          "+",
-          "prices and lower material and manufacturing costs,"
-        ],
-        [
-          "=",
-          "partially offset by increased RD&E expenses. Semiconductor Systems\u2019 operating margin for the"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26, 2026"
-        ],
-        [
-          "-",
-          "decreased"
-        ],
-        [
-          "+",
-          "increased"
-        ],
-        [
-          "=",
-          "compared to the same period in the prior year primarily driven by"
-        ],
-        [
-          "+",
-          "higher revenue, increases in average selling prices and lower material and manufacturing costs, partially offset by increased RD&E expenses and"
-        ],
-        [
-          "=",
-          "a legal settlement charge related to a previously disclosed export controls compliance"
-        ],
-        [
-          "-",
-          "matter, increased RD&E expenses, partially offset by higher revenue and increases in average selling prices."
-        ],
-        [
-          "+",
-          "matter."
-        ]
-      ],
-      "similarity": 0.71
-    },
-    {
-      "kind": "revised",
+      "kind": "added",
       "topics": [
         "demand"
       ],
       "key": true,
-      "changed_words": 44,
+      "changed_words": 66,
+      "text": "Semiconductor Systems revenue increased in fiscal 2026 as compared to the prior year, and the segment remained our largest revenue contributor. The increase in foundry and logic customers\u2019 spending reflected stronger demand for leading-edge manufacturing technologies, partially offset by lower customer demand for trailing-edge logic systems. Memory customers\u2019 spending was higher compared to the prior year primarily due to increased customer investments in DRAM technology transitions."
+    },
+    {
+      "kind": "removed",
+      "topics": [
+        "guidance"
+      ],
+      "key": true,
+      "changed_words": 86,
+      "text": "In the fourth quarter of fiscal 2025, we approved a workforce reduction plan (Fiscal 2025 Restructuring Plan) to position us for continued growth as a more competitive and productive organization and expect approximately 4% of our global workforce to be impacted under this plan. In the fourth quarter of fiscal 2025, we recognized $181 million of restructuring charges consisting primarily of severance and other employment termination benefits to be paid in cash, and other non-cash related charges. We expect to complete the plan in fiscal 2026."
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance",
+        "capacity"
+      ],
+      "key": true,
+      "changed_words": 97,
       "diff": [
         [
           "=",
-          "Days sales outstanding of our accounts receivable at"
+          "On August 9, 2022, the U.S. government enacted the U.S. CHIPS and Science Act (CHIPS Act). The CHIPS Act creates a 25% investment tax credit for certain investments in domestic semiconductor manufacturing. The credit is provided for qualifying"
         ],
         [
           "-",
-          "April"
+          "property, which"
         ],
         [
           "+",
-          "July"
+          "property that"
         ],
         [
           "=",
-          "26, 2026 and"
+          "is placed in service after December 31,"
         ],
         [
           "-",
-          "April"
+          "2022,"
         ],
         [
           "+",
-          "July"
+          "2022 and"
         ],
         [
           "=",
-          "27, 2025 were"
+          "for which construction begins before January 1,"
         ],
         [
           "-",
-          "73"
+          "2027, and"
         ],
         [
           "+",
-          "77"
+          "2027. The credit"
         ],
         [
           "=",
-          "days and"
+          "is treated as a government grant recognized against property, plant and equipment and a reduction of income taxes"
         ],
         [
           "-",
-          "79"
+          "payable."
         ],
         [
           "+",
-          "72"
+          "payable or an increase to taxes receivable for any credit expected to be refunded."
         ],
         [
           "=",
-          "days, respectively. Days sales outstanding varies due to the timing of shipments and payment terms. The"
+          "We recognize this investment tax credit when there is reasonable assurance that we will qualify for the credit and the benefit will be received. As of October"
         ],
         [
           "-",
-          "decrease"
+          "26, 2025, our"
         ],
         [
           "+",
-          "increase"
+          "25, 2026, we have recorded $1.3 billion of investment tax credits, of which $385 million was recorded in other"
         ],
         [
           "=",
-          "in days sales outstanding was primarily driven by"
-        ],
-        [
-          "-",
-          "favorable collection performance."
+          "current"
         ],
         [
           "+",
-          "higher down payment invoices for which revenue has not yet been recognized as of July 26, 2026 and lower accounts receivable factoring compared to the same period in the prior year."
+          "assets and will offset fiscal 2027 income tax liabilities, and $893 million was recorded in deferred"
+        ],
+        [
+          "=",
+          "income taxes"
+        ],
+        [
+          "-",
+          "payable was reduced by $233 million,"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "future income taxes payable will"
+        ],
+        [
+          "+",
+          "other assets and is expected to"
+        ],
+        [
+          "=",
+          "be"
+        ],
+        [
+          "-",
+          "reduced by $548 million, both of which are due to the investment tax credit."
+        ],
+        [
+          "+",
+          "refunded."
         ]
       ],
       "similarity": 0.69
@@ -537,125 +197,229 @@
     {
       "kind": "revised",
       "topics": [
-        "capacity"
+        "guidance"
       ],
       "key": true,
-      "changed_words": 18,
+      "changed_words": 56,
       "diff": [
         [
           "=",
-          "We used"
+          "On July 4, 2025, the U.S. government enacted the One Big Beautiful Bill Act (OBBBA). The OBBBA includes a broad range of tax reform provisions including extending and modifying certain key Tax Act provisions and expanding certain"
         ],
         [
           "-",
-          "$1.7"
+          "Chips"
         ],
         [
           "+",
-          "$3.2"
+          "CHIPS"
         ],
         [
           "=",
-          "billion of cash in investing activities during the"
+          "Act incentives. These changes include full expensing of domestic research costs, immediate expensing of qualifying property and increasing the investment tax credit for certain investments in domestic semiconductor manufacturing from 25% to 35%. Key tax provisions of the OBBBA are designed to accelerate tax deductions but that may have a detrimental impact on our ability to use certain tax credits. The use of certain tax credits may not be economically viable if it requires electing to forgo significant tax deductions. Most of the provisions are effective beginning in fiscal"
         ],
         [
           "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
+          "years"
         ],
         [
           "=",
-          "months ended"
+          "2026 or"
         ],
         [
           "-",
-          "April"
+          "2027, with"
         ],
         [
           "+",
-          "July"
+          "2027. The most impactful provisions in fiscal 2026 included"
         ],
         [
           "=",
-          "26, 2026. Capital expenditures totaled"
+          "immediate expensing of"
+        ],
+        [
+          "+",
+          "U.S. performed research costs and the increase in the investment tax credit from 25% to 35% for"
+        ],
+        [
+          "=",
+          "qualifying property"
         ],
         [
           "-",
-          "$1.3"
+          "being effective"
         ],
         [
           "+",
-          "$2.0"
+          "placed"
         ],
         [
           "=",
-          "billion and purchases of investments, net of proceeds from sales and maturities of investments, were"
+          "in"
         ],
         [
           "-",
-          "$289"
+          "fiscal"
         ],
         [
           "+",
-          "$908"
+          "service after December 31,"
         ],
         [
           "=",
-          "million and net cash paid for"
+          "2025."
         ],
         [
           "-",
-          "acquisition"
-        ],
-        [
-          "+",
-          "acquisitions"
-        ],
-        [
-          "=",
-          "was"
-        ],
-        [
-          "-",
-          "$175"
-        ],
-        [
-          "+",
-          "$262"
-        ],
-        [
-          "=",
-          "million, partially offset by net proceeds from asset sale of $6 million, during the"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26, 2026."
+          "We will continue to evaluate the full impact of these legislative changes as more guidance becomes available."
         ]
       ],
-      "similarity": 0.98
+      "similarity": 0.83
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance",
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 55,
+      "diff": [
+        [
+          "=",
+          "Various countries where we do business have enacted or plan to enact new tax laws to implement the global minimum tax regimes based on the Organization for Economic Cooperation and Development Base Erosion and Profit Shifting Project, and where enacted, the rules began to be effective in fiscal 2025. The"
+        ],
+        [
+          "-",
+          "impact of the"
+        ],
+        [
+          "=",
+          "currently enacted legislation"
+        ],
+        [
+          "-",
+          "is not material"
+        ],
+        [
+          "+",
+          "materially increased our foreign taxes in fiscal 2026, primarily due"
+        ],
+        [
+          "=",
+          "to"
+        ],
+        [
+          "-",
+          "our fiscal 2025 financial results."
+        ],
+        [
+          "+",
+          "the implementation of the global minimum tax regime in Singapore."
+        ],
+        [
+          "=",
+          "We continue to monitor developments and evaluate impacts, if any, of these rules on our results of operations and cash flows."
+        ],
+        [
+          "+",
+          "Tax authorities and standard-setting bodies continue to issue new guidance, and the ultimate impact of these rules remains subject to ongoing interpretation and implementation."
+        ],
+        [
+          "=",
+          "The adoption and effective dates of these rules vary by country and could increase tax complexity and uncertainty and may adversely affect our provision for income taxes in future years."
+        ]
+      ],
+      "similarity": 0.8
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "margins"
+      ],
+      "key": true,
+      "changed_words": 49,
+      "diff": [
+        [
+          "=",
+          "AGS\u2019 operating"
+        ],
+        [
+          "-",
+          "margin"
+        ],
+        [
+          "+",
+          "income"
+        ],
+        [
+          "=",
+          "for fiscal"
+        ],
+        [
+          "-",
+          "2025 decreased"
+        ],
+        [
+          "+",
+          "2026 increased"
+        ],
+        [
+          "=",
+          "compared to"
+        ],
+        [
+          "-",
+          "the same periods in"
+        ],
+        [
+          "=",
+          "the prior year primarily due to"
+        ],
+        [
+          "-",
+          "a decrease"
+        ],
+        [
+          "+",
+          "higher revenue from services and spares and favorable changes"
+        ],
+        [
+          "=",
+          "in"
+        ],
+        [
+          "-",
+          "200mm equipment net revenue,"
+        ],
+        [
+          "+",
+          "product mix, partially offset by"
+        ],
+        [
+          "=",
+          "higher expense related to an increase in headcount to support business"
+        ],
+        [
+          "-",
+          "growth, and higher excess and obsolete inventory charges, partially offset by higher net revenue from services and spares."
+        ],
+        [
+          "+",
+          "growth."
+        ]
+      ],
+      "similarity": 0.51
+    },
+    {
+      "kind": "removed",
+      "topics": [
+        "demand"
+      ],
+      "key": true,
+      "changed_words": 49,
+      "text": "Days sales outstanding of our accounts receivable at the end of fiscal 2025 and 2024 was 69 days and 68 days, respectively. Days sales outstanding varies due to the timing of shipments and payment terms. The slight increase in days sales outstanding was primarily due to unfavorable revenue linearity."
     },
     {
       "kind": "revised",
@@ -663,105 +427,1428 @@
         "liquidity"
       ],
       "key": true,
-      "changed_words": 13,
+      "changed_words": 43,
       "diff": [
         [
           "=",
-          "We have a short-term commercial paper program under which we may issue unsecured commercial paper notes up to a total of $4.0 billion. The proceeds from the issuances of commercial paper are used for general corporate purposes. As of"
+          "We have a short-term commercial paper program under which we may issue unsecured commercial paper notes up to a total of $4.0 billion."
         ],
         [
           "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
+          "We increased the amount of commercial paper notes we may issue to $4.0 billion in the fourth quarter of fiscal 2025, subsequent to increasing the amount from $1.5 billion to $2.0 billion in the third quarter of fiscal 2025."
         ],
         [
           "=",
-          "26, 2026, we had"
+          "The proceeds from the issuances of commercial paper are used for general corporate purposes. At October"
         ],
         [
           "-",
-          "no"
-        ],
-        [
-          "=",
-          "commercial paper notes"
-        ],
-        [
-          "-",
-          "outstanding."
+          "26, 2025,"
         ],
         [
           "+",
-          "outstanding with an aggregate principal amount of $100 million."
+          "25, 2026,"
+        ],
+        [
+          "=",
+          "we had $100 million of commercial paper notes outstanding."
+        ]
+      ],
+      "similarity": 0.74
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "margins"
+      ],
+      "key": true,
+      "changed_words": 41,
+      "diff": [
+        [
+          "=",
+          "Semiconductor Systems\u2019 operating"
+        ],
+        [
+          "-",
+          "margin"
+        ],
+        [
+          "+",
+          "income"
+        ],
+        [
+          "=",
+          "for fiscal"
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2026"
+        ],
+        [
+          "=",
+          "increased compared to"
+        ],
+        [
+          "-",
+          "the same period in"
+        ],
+        [
+          "=",
+          "the prior year primarily driven by higher"
+        ],
+        [
+          "-",
+          "net"
+        ],
+        [
+          "=",
+          "revenue,"
+        ],
+        [
+          "-",
+          "favorable changes"
+        ],
+        [
+          "+",
+          "increases"
+        ],
+        [
+          "=",
+          "in"
+        ],
+        [
+          "-",
+          "customer"
+        ],
+        [
+          "+",
+          "average selling prices"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "product mix,"
+        ],
+        [
+          "=",
+          "lower material and manufacturing costs,"
+        ],
+        [
+          "-",
+          "and an increase in average selling prices,"
+        ],
+        [
+          "=",
+          "partially offset by increased RD&E"
+        ],
+        [
+          "-",
+          "expenses."
+        ],
+        [
+          "+",
+          "expenses and a legal settlement charge related to a previously disclosed export controls compliance matter."
+        ]
+      ],
+      "similarity": 0.61
+    },
+    {
+      "kind": "added",
+      "topics": [
+        "demand"
+      ],
+      "key": true,
+      "changed_words": 25,
+      "text": "AGS revenue in fiscal 2026 increased compared to the prior year primarily due to higher long-term service agreement revenue and higher customer spending on spares."
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 120,
+      "diff": [
+        [
+          "=",
+          "We have credit facilities for unsecured borrowings in various currencies of up to an aggregate amount of"
+        ],
+        [
+          "-",
+          "$4.1"
+        ],
+        [
+          "+",
+          "$2.1"
+        ],
+        [
+          "=",
+          "billion. These credit facilities consist of a $2.0 billion five-year committed revolving credit agreement with a group of banks (Five-Year Credit"
+        ],
+        [
+          "-",
+          "Agreement), a $2.0 billion 364-day committed revolving credit agreement with a group of banks (364-Day Credit Agreement),"
+        ],
+        [
+          "+",
+          "Agreement)"
+        ],
+        [
+          "=",
+          "and revolving credit facilities with Japanese banks pursuant to which we may borrow up to approximately"
+        ],
+        [
+          "-",
+          "$53"
+        ],
+        [
+          "+",
+          "$51"
+        ],
+        [
+          "=",
+          "million in aggregate at any time. The Five-Year Credit Agreement is scheduled to expire in February 2030, unless extended as permitted under the terms of the agreement. The"
+        ],
+        [
+          "-",
+          "364-Day Credit Agreement is scheduled to expire in September 2026, provided, however, if any loans are outstanding on the maturity date, we may convert all or part of such loans to term loans that will mature in September 2027, subject to payment of a fee by us and other customary conditions. The"
+        ],
+        [
+          "=",
+          "Five-Year Credit Agreement"
+        ],
+        [
+          "-",
+          "and the 364-Day Credit Agreement each"
+        ],
+        [
+          "=",
+          "includes financial and other covenants with which we were in compliance as of October"
+        ],
+        [
+          "-",
+          "26, 2025."
+        ],
+        [
+          "+",
+          "25, 2026. Our prior $2.0 billion 364-day committed revolving credit agreement, which we entered into in September 2025, expired in September 2026 in accordance with its terms."
+        ],
+        [
+          "=",
+          "No amounts were outstanding under any of these credit facilities as of October"
+        ],
+        [
+          "-",
+          "26, 2025"
+        ],
+        [
+          "+",
+          "25, 2026"
+        ],
+        [
+          "=",
+          "and October"
+        ],
+        [
+          "-",
+          "27, 2024."
+        ],
+        [
+          "+",
+          "26, 2025."
+        ],
+        [
+          "=",
+          "See Note"
+        ],
+        [
+          "-",
+          "9,"
+        ],
+        [
+          "+",
+          "8,"
+        ],
+        [
+          "=",
+          "Borrowing Facilities and Debt, of the Notes to"
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "=",
+          "Consolidated Financial Statements for further discussion related to our credit facilities."
+        ]
+      ],
+      "similarity": 0.74
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 53,
+      "diff": [
+        [
+          "=",
+          "We used"
+        ],
+        [
+          "-",
+          "$4.5"
+        ],
+        [
+          "+",
+          "$5.1"
+        ],
+        [
+          "=",
+          "billion of cash in financing activities in fiscal"
+        ],
+        [
+          "-",
+          "2024,"
+        ],
+        [
+          "+",
+          "2026,"
+        ],
+        [
+          "=",
+          "consisting primarily of"
+        ],
+        [
+          "+",
+          "cash used for"
+        ],
+        [
+          "=",
+          "repurchases of common stock of"
+        ],
+        [
+          "-",
+          "$3.8"
+        ],
+        [
+          "+",
+          "$3.2"
+        ],
+        [
+          "=",
+          "billion, cash dividends"
+        ],
+        [
+          "+",
+          "paid"
+        ],
+        [
+          "=",
+          "to stockholders"
+        ],
+        [
+          "-",
+          "of $1.2 billion"
+        ],
+        [
+          "+",
+          "totaling $1.6 billion,"
+        ],
+        [
+          "=",
+          "and tax withholding payments for vested equity awards of"
+        ],
+        [
+          "-",
+          "$291 million, and net payments of principal on financing leases of $102"
+        ],
+        [
+          "+",
+          "$570"
+        ],
+        [
+          "=",
+          "million, partially offset by"
+        ],
+        [
+          "-",
+          "net proceeds received from the issuance of senior unsecured notes of $694 million and"
+        ],
+        [
+          "=",
+          "proceeds received from common stock issuances"
+        ],
+        [
+          "+",
+          "of $266 million"
+        ],
+        [
+          "=",
+          "under our"
+        ],
+        [
+          "-",
+          "employee"
+        ],
+        [
+          "+",
+          "employees\u2019"
+        ],
+        [
+          "=",
+          "stock purchase"
+        ],
+        [
+          "-",
+          "plan of $243 million."
+        ],
+        [
+          "+",
+          "plan."
+        ]
+      ],
+      "similarity": 0.72
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "demand",
+        "capacity"
+      ],
+      "key": true,
+      "changed_words": 50,
+      "diff": [
+        [
+          "=",
+          "The AGS segment provides services, spares and factory automation software to customer fabrication plants globally to help customers optimize performance of our"
+        ],
+        [
+          "-",
+          "large, global"
+        ],
+        [
+          "+",
+          "large"
+        ],
+        [
+          "=",
+          "installed base of semiconductor and other"
+        ],
+        [
+          "-",
+          "equipment. The AGS segment also includes 200 millimeter (200mm) and other equipment, which is shipped to many customers globally that serve the non-leading-edge end markets. Effective the first quarter of fiscal 2026, our 200mm equipment business will be moved to our Semiconductor Systems segment."
+        ],
+        [
+          "+",
+          "products."
+        ],
+        [
+          "=",
+          "Demand for AGS\u2019"
+        ],
+        [
+          "-",
+          "service"
+        ],
+        [
+          "+",
+          "services"
+        ],
+        [
+          "=",
+          "and spares is driven by our large and growing installed base of manufacturing systems, and customers\u2019 needs to shorten ramp times, improve system performance, and optimize factory output and operating costs. Industry conditions that affect AGS\u2019 sales of spares and services are primarily characterized by changes in semiconductor manufacturers\u2019 wafer starts and utilization rates, growth of the installed base of equipment and growing service intensity of newer tools. Our strategy is to continue to shift the AGS\u2019 service and spares business to a subscription agreement model, improving customer factory performance and optimizing operating costs, and providing us a more predictable revenue stream."
+        ]
+      ],
+      "similarity": 0.85
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "capacity"
+      ],
+      "key": true,
+      "changed_words": 46,
+      "diff": [
+        [
+          "=",
+          "We used"
+        ],
+        [
+          "-",
+          "$2.8"
+        ],
+        [
+          "+",
+          "$3.8"
+        ],
+        [
+          "=",
+          "billion and"
+        ],
+        [
+          "-",
+          "$2.3"
+        ],
+        [
+          "+",
+          "$2.8"
+        ],
+        [
+          "=",
+          "billion of cash in investing activities in fiscal"
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2026"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "2024,"
+        ],
+        [
+          "+",
+          "2025,"
+        ],
+        [
+          "=",
+          "respectively. Capital expenditures in fiscal"
+        ],
+        [
+          "+",
+          "2026 and"
+        ],
+        [
+          "=",
+          "2025"
+        ],
+        [
+          "-",
+          "and 2024"
+        ],
+        [
+          "=",
+          "were"
+        ],
+        [
+          "-",
+          "$2.3"
+        ],
+        [
+          "+",
+          "$2.7"
+        ],
+        [
+          "=",
+          "billion and"
+        ],
+        [
+          "-",
+          "$1.2"
+        ],
+        [
+          "+",
+          "$2.3"
+        ],
+        [
+          "=",
+          "billion, respectively. Capital expenditures were primarily for investments in real property and improvements, demonstration and testing equipment, manufacturing and network equipment. Purchases of investments, net of proceeds from sales and maturities of investments, for"
+        ],
+        [
+          "+",
+          "2026 and"
+        ],
+        [
+          "=",
+          "2025"
+        ],
+        [
+          "-",
+          "and 2024"
+        ],
+        [
+          "=",
+          "were"
+        ],
+        [
+          "-",
+          "$526"
+        ],
+        [
+          "+",
+          "$908"
+        ],
+        [
+          "=",
+          "million and"
+        ],
+        [
+          "-",
+          "$1.1 billion,"
+        ],
+        [
+          "+",
+          "$526 million,"
+        ],
+        [
+          "=",
+          "respectively."
+        ],
+        [
+          "+",
+          "Net proceeds from asset sale were $6 million, and net cash paid for acquisition was $258 million in fiscal 2026."
+        ],
+        [
+          "=",
+          "Net proceeds from asset sale were $33 million, and net cash paid for acquisition was $29 million in fiscal 2025. Investing activities also included investments in technology to allow us to access new market opportunities or emerging technologies."
         ]
       ],
       "similarity": 0.92
     },
     {
+      "kind": "revised",
+      "topics": [
+        "margins"
+      ],
+      "key": true,
+      "changed_words": 36,
+      "diff": [
+        [
+          "-",
+          "Net revenue"
+        ],
+        [
+          "+",
+          "Revenue"
+        ],
+        [
+          "=",
+          "in fiscal"
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2026"
+        ],
+        [
+          "=",
+          "increased as compared to the prior year. Gross margin increased primarily driven by higher"
+        ],
+        [
+          "-",
+          "net"
+        ],
+        [
+          "=",
+          "revenue,"
+        ],
+        [
+          "+",
+          "a"
+        ],
+        [
+          "=",
+          "favorable"
+        ],
+        [
+          "-",
+          "changes in customer"
+        ],
+        [
+          "+",
+          "segment mix resulting from a greater contribution from Semiconductor Systems relative to AGS"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "product mix, an increase"
+        ],
+        [
+          "+",
+          "increases"
+        ],
+        [
+          "=",
+          "in average selling"
+        ],
+        [
+          "-",
+          "prices, and lower material and manufacturing costs."
+        ],
+        [
+          "+",
+          "prices."
+        ]
+      ],
+      "similarity": 0.59
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance"
+      ],
+      "key": true,
+      "changed_words": 28,
+      "diff": [
+        [
+          "=",
+          "Our effective tax rate for fiscal"
+        ],
+        [
+          "+",
+          "2026 was lower than for fiscal"
+        ],
+        [
+          "=",
+          "2025"
+        ],
+        [
+          "-",
+          "was higher than the prior"
+        ],
+        [
+          "+",
+          "primarily because"
+        ],
+        [
+          "=",
+          "fiscal"
+        ],
+        [
+          "-",
+          "year primarily due to"
+        ],
+        [
+          "+",
+          "2025 included"
+        ],
+        [
+          "=",
+          "a"
+        ],
+        [
+          "-",
+          "$659 million"
+        ],
+        [
+          "=",
+          "remeasurement of deferred tax assets resulting from new tax incentive agreements in"
+        ],
+        [
+          "-",
+          "Singapore"
+        ],
+        [
+          "+",
+          "Singapore,"
+        ],
+        [
+          "=",
+          "and the recognition of a"
+        ],
+        [
+          "-",
+          "$407 million"
+        ],
+        [
+          "=",
+          "valuation allowance against deferred tax assets related to corporate alternative minimum tax (CAMT) credits."
+        ],
+        [
+          "-",
+          "These"
+        ],
+        [
+          "+",
+          "The CAMT"
+        ],
+        [
+          "=",
+          "credits are not expected to be realized as a result of changes in the timing of future tax deductions, following the enactment of the One Big Beautiful Bill Act. No prudent and feasible tax-planning strategies are currently available. The amount of the valuation allowance may be adjusted in future quarters if estimates of future taxable income change."
+        ]
+      ],
+      "similarity": 0.91
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "demand"
+      ],
+      "key": true,
+      "changed_words": 27,
+      "diff": [
+        [
+          "=",
+          "The Semiconductor Systems segment is comprised primarily of capital equipment used to fabricate semiconductor chips. Spending by semiconductor customers, which include companies that operate in the foundry, logic, memory, and other semiconductor chip markets, is driven by demand for products such as"
+        ],
+        [
+          "-",
+          "smartphones, mobile devices, personal computers (PC), servers for artificial intelligence (AI)"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          "and data"
+        ],
+        [
+          "-",
+          "centers,"
+        ],
+        [
+          "+",
+          "center servers, smartphones, PCs,"
+        ],
+        [
+          "=",
+          "automobiles,"
+        ],
+        [
+          "+",
+          "connected devices, industrial applications, consumer electronics,"
+        ],
+        [
+          "=",
+          "clean"
+        ],
+        [
+          "-",
+          "energy, storage,"
+        ],
+        [
+          "+",
+          "energy"
+        ],
+        [
+          "=",
+          "and other products, and the nature and timing of technological advances in fabrication processes. The growth of data and"
+        ],
+        [
+          "-",
+          "emerging"
+        ],
+        [
+          "=",
+          "end-market drivers such as AI, the internet of things, robotics and smart vehicles are also creating the next wave of growth for the industry. As a result, products within the Semiconductor Systems segment are subject to significant changes in customer requirements, including transitions to smaller dimensions, increasingly complex chip architectures, new materials and an increasing number of applications. Spending can also depend on customer facility readiness and timeline for installation of capital equipment at customer sites. Development efforts are focused on solving customers\u2019 key technical challenges in patterning, transistor, interconnect, process control, and packaging performance."
+        ]
+      ],
+      "similarity": 0.92
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "demand"
+      ],
+      "key": true,
+      "changed_words": 24,
+      "diff": [
+        [
+          "=",
+          "We provide equipment,"
+        ],
+        [
+          "-",
+          "services"
+        ],
+        [
+          "+",
+          "services, spare parts"
+        ],
+        [
+          "=",
+          "and software to the semiconductor and related industries. Our customers include manufacturers of semiconductor wafers and chips and other electronic devices. Our customers\u2019 products are used in a wide variety of products such as"
+        ],
+        [
+          "-",
+          "personal computing devices, mobile phones,"
+        ],
+        [
+          "=",
+          "artificial intelligence (AI) and data center servers,"
+        ],
+        [
+          "+",
+          "mobile phones, personal computers (PCs),"
+        ],
+        [
+          "=",
+          "automobiles, connected devices, industrial"
+        ],
+        [
+          "-",
+          "applications"
+        ],
+        [
+          "+",
+          "applications, consumer electronics, clean energy"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "consumer electronics."
+        ],
+        [
+          "+",
+          "other products."
+        ],
+        [
+          "=",
+          "Each of our segments is subject to variable industry conditions, as demand for equipment and services can change depending on supply and demand for chips and other electronic devices, as well as other factors, such as global economic, political and market conditions, and the nature and timing of technological advances in fabrication processes."
+        ]
+      ],
+      "similarity": 0.89
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 22,
+      "diff": [
+        [
+          "=",
+          "As of October"
+        ],
+        [
+          "-",
+          "26, 2025,"
+        ],
+        [
+          "+",
+          "25, 2026,"
+        ],
+        [
+          "=",
+          "we had $6.5 billion in aggregate principal amount of senior unsecured notes with varying maturities,"
+        ],
+        [
+          "+",
+          "of"
+        ],
+        [
+          "=",
+          "which"
+        ],
+        [
+          "+",
+          "$1.2 billion is due within 12 months and the remaining notes"
+        ],
+        [
+          "=",
+          "are due beyond 12 months. Future interest payments associated with these unsecured notes were"
+        ],
+        [
+          "-",
+          "$2.9"
+        ],
+        [
+          "+",
+          "$2.6"
+        ],
+        [
+          "=",
+          "billion, of which"
+        ],
+        [
+          "-",
+          "$246"
+        ],
+        [
+          "+",
+          "$234"
+        ],
+        [
+          "=",
+          "million is due within 12 months and the remaining interest payments are due beyond 12 months. See Note"
+        ],
+        [
+          "-",
+          "9,"
+        ],
+        [
+          "+",
+          "8,"
+        ],
+        [
+          "=",
+          "Borrowing Facilities and Debt, of the Notes to the Consolidated Financial Statements for further discussion related to our borrowing facilities and debt obligations."
+        ]
+      ],
+      "similarity": 0.94
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 18,
+      "diff": [
+        [
+          "=",
+          "We used $6.0 billion of cash in financing activities in fiscal 2025, consisting primarily of"
+        ],
+        [
+          "+",
+          "cash used for"
+        ],
+        [
+          "=",
+          "repurchases of common stock of $4.9 billion, cash dividends"
+        ],
+        [
+          "+",
+          "paid"
+        ],
+        [
+          "=",
+          "to stockholders"
+        ],
+        [
+          "-",
+          "of"
+        ],
+        [
+          "+",
+          "totaling"
+        ],
+        [
+          "=",
+          "$1.4 billion, repayment of $700 million"
+        ],
+        [
+          "+",
+          "of our"
+        ],
+        [
+          "=",
+          "senior notes and tax withholding payments for vested equity awards of $248 million, partially offset by net proceeds received from the issuance of senior unsecured notes of $991 million and proceeds received from common stock issuances"
+        ],
+        [
+          "+",
+          "of $261 million"
+        ],
+        [
+          "=",
+          "under our"
+        ],
+        [
+          "-",
+          "employee"
+        ],
+        [
+          "+",
+          "employees\u2019"
+        ],
+        [
+          "=",
+          "stock purchase"
+        ],
+        [
+          "-",
+          "plan of $261 million."
+        ],
+        [
+          "+",
+          "plan."
+        ]
+      ],
+      "similarity": 0.9
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance"
+      ],
+      "key": true,
+      "changed_words": 14,
+      "diff": [
+        [
+          "=",
+          "As of October"
+        ],
+        [
+          "-",
+          "26, 2025,"
+        ],
+        [
+          "+",
+          "25, 2026,"
+        ],
+        [
+          "=",
+          "the gross liability for unrecognized tax benefits that was not expected to result in payment of cash within one year was"
+        ],
+        [
+          "-",
+          "$452"
+        ],
+        [
+          "+",
+          "$491"
+        ],
+        [
+          "=",
+          "million. Interest and penalties related to uncertain tax positions that were not expected to result in payment of cash within one year of October"
+        ],
+        [
+          "-",
+          "26, 2025 was $118"
+        ],
+        [
+          "+",
+          "25, 2026 were $144"
+        ],
+        [
+          "=",
+          "million. At this time, we are unable to reliably estimate the timing of payments due to uncertainties in the timing of tax audit outcomes."
+        ]
+      ],
+      "similarity": 0.99
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance"
+      ],
+      "key": true,
+      "changed_words": 12,
+      "diff": [
+        [
+          "=",
+          "We also have the obligation to fund our pension, postretirement and deferred compensation plans. We evaluate the need to make contributions to our pension and postretirement benefit plans after considering the funded status of the plans, movements in the discount rate, performance of the plan assets and related tax consequences. Payments to the plans would be dependent on these factors and could vary across a wide range of amounts and time periods. Payments for deferred compensation plans are dependent on activity by participants, making the timing of payments uncertain. As of October"
+        ],
+        [
+          "-",
+          "26, 2025,"
+        ],
+        [
+          "+",
+          "25, 2026,"
+        ],
+        [
+          "=",
+          "the total of our future expected benefit payments for the pension plans and the postretirement plan over the next"
+        ],
+        [
+          "-",
+          "ten"
+        ],
+        [
+          "+",
+          "10"
+        ],
+        [
+          "=",
+          "fiscal years"
+        ],
+        [
+          "-",
+          "were $250"
+        ],
+        [
+          "+",
+          "was $256"
+        ],
+        [
+          "=",
+          "million, of which"
+        ],
+        [
+          "-",
+          "$19"
+        ],
+        [
+          "+",
+          "$20"
+        ],
+        [
+          "=",
+          "million is payable within 12 months and the remaining amount is payable beyond 12 months."
+        ]
+      ],
+      "similarity": 0.98
+    },
+    {
       "kind": "figures",
       "topics": [
         "guidance",
-        "capacity"
+        "liquidity"
       ],
       "key": true,
       "changed_words": 8,
       "diff": [
         [
           "=",
-          "On August 9, 2022, the U.S. government enacted the U.S. CHIPS and Science Act (CHIPS Act). The CHIPS Act creates a 25% investment tax credit for certain investments in domestic semiconductor manufacturing. The credit is provided for qualifying property, which is placed in service after December 31, 2022, for which construction begins before January 1, 2027, and is treated as a government grant recognized against property, plant and equipment and a reduction of income taxes payable or an increase to taxes receivable for any credit expected to be refunded. We recognize this investment tax credit when there is reasonable assurance that we will qualify for the credit and the benefit will be received. As of"
+          "During each of fiscal"
         ],
         [
           "-",
-          "April"
+          "2025"
         ],
         [
           "+",
-          "July"
+          "2026"
         ],
         [
           "=",
-          "26, 2026, we have recorded"
+          "and"
         ],
         [
           "-",
-          "$1.1"
+          "2024,"
         ],
         [
           "+",
+          "2025,"
+        ],
+        [
+          "=",
+          "we paid four quarterly cash dividends, totaling"
+        ],
+        [
+          "-",
+          "$1.4"
+        ],
+        [
+          "+",
+          "$1.6"
+        ],
+        [
+          "=",
+          "billion and"
+        ],
+        [
+          "-",
           "$1.2"
         ],
         [
-          "=",
-          "billion of investment tax credits, of which"
-        ],
-        [
-          "-",
-          "$63"
-        ],
-        [
           "+",
-          "$41"
+          "$1.4"
         ],
         [
           "=",
-          "million was recorded in other current assets and will offset fiscal 2026 income tax liabilities, and"
-        ],
-        [
-          "-",
-          "$1.0"
-        ],
-        [
-          "+",
-          "$1.2"
-        ],
-        [
-          "=",
-          "billion was recorded in deferred income taxes and other assets and is expected to be refunded."
+          "billion, respectively. We currently anticipate that cash dividends will continue to be paid on a quarterly basis, although the declaration of any future cash dividend is at the discretion of the Board of Directors and will depend on our financial condition, results of operations, capital requirements, business conditions and other factors, as well as a determination by the Board of Directors that cash dividends are in the best interests of our stockholders."
         ]
       ]
+    },
+    {
+      "kind": "figures",
+      "topics": [],
+      "key": false,
+      "changed_words": 32,
+      "diff": [
+        [
+          "=",
+          "The following section generally discusses"
+        ],
+        [
+          "+",
+          "2026 and"
+        ],
+        [
+          "=",
+          "2025"
+        ],
+        [
+          "+",
+          "items"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "year-to-year comparisons between 2026 and 2025. Discussions of 2025"
+        ],
+        [
+          "=",
+          "items and year-to-year comparisons between 2025 and"
+        ],
+        [
+          "-",
+          "2024. Discussions of"
+        ],
+        [
+          "=",
+          "2024"
+        ],
+        [
+          "-",
+          "items and year-to-year comparisons between 2024 and 2023"
+        ],
+        [
+          "=",
+          "that are not included in this Form 10-K can be found in \u201cManagement's Discussion and Analysis of Financial Condition and Results of Operations\u201d in Part II, Item 7 of our Annual Report on Form 10-K for the fiscal year ended October"
+        ],
+        [
+          "-",
+          "27, 2024,"
+        ],
+        [
+          "+",
+          "26, 2025,"
+        ],
+        [
+          "=",
+          "filed on December"
+        ],
+        [
+          "-",
+          "13, 2024."
+        ],
+        [
+          "+",
+          "12, 2025."
+        ]
+      ]
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 4,
+      "diff": [
+        [
+          "=",
+          "Our future operating results depend to a considerable extent on our ability to maintain a competitive advantage in the equipment and service products we provide. Development cycles depend on whether the product is an enhancement of an existing product, which typically has a shorter development cycle, or a new product, which typically has a longer development cycle. Most of our existing products resulted from internal development activities and innovations involving new technologies, materials and processes. In certain instances, we acquire technologies, either in existing or new product areas, to complement our existing technology capabilities and to reduce time to market. Product development and manufacturing activities occur primarily in the United States, Europe, Israel, and Asia. Our portfolio of equipment and service products"
+        ],
+        [
+          "-",
+          "are"
+        ],
+        [
+          "+",
+          "is"
+        ],
+        [
+          "=",
+          "highly technical and"
+        ],
+        [
+          "-",
+          "are"
+        ],
+        [
+          "+",
+          "is"
+        ],
+        [
+          "=",
+          "sold primarily through a direct sales force."
+        ]
+      ],
+      "similarity": 0.99
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance",
+        "demand"
+      ],
+      "key": false,
+      "changed_words": 3,
+      "diff": [
+        [
+          "=",
+          "We believe that it is critical to make substantial investments in RD&E to"
+        ],
+        [
+          "-",
+          "assure"
+        ],
+        [
+          "+",
+          "ensure"
+        ],
+        [
+          "=",
+          "the availability of innovative technology that meets the current and projected requirements of our customers\u2019 most advanced designs. We have"
+        ],
+        [
+          "+",
+          "invested"
+        ],
+        [
+          "=",
+          "and continue to invest in RD&E in order to continue to offer new products and technologies."
+        ]
+      ],
+      "similarity": 0.97
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 70,
+      "diff": [
+        [
+          "=",
+          "We operate in two reportable segments: Semiconductor Systems and Applied Global Services\u00ae (AGS)."
+        ],
+        [
+          "-",
+          "As of October 26, 2025, management no longer considers Display a significant operating segment for separate reporting purposes. The financial results of our other operating segments that do not meet the requirements for a reportable segment, including our Display operating segment, are included in Corporate and Other. Prior-year Corporate and Other balances have been recast to include Display financial results."
+        ],
+        [
+          "=",
+          "A summary of financial information for each reportable segment is found in Note"
+        ],
+        [
+          "-",
+          "15"
+        ],
+        [
+          "+",
+          "14"
+        ],
+        [
+          "=",
+          "of Notes to Consolidated Financial Statements. A discussion of factors that could affect our operations is set forth under \u201cRisk Factors\u201d in Part I, Item"
+        ],
+        [
+          "-",
+          "1A, which is incorporated herein by reference."
+        ],
+        [
+          "+",
+          "1A."
+        ]
+      ],
+      "similarity": 0.61
     },
     {
       "kind": "revised",
@@ -773,68 +1860,138 @@
       "diff": [
         [
           "=",
-          "The Semiconductor Systems segment is comprised primarily of capital equipment used to fabricate semiconductor chips. Spending by semiconductor customers, which include companies that operate in the foundry, logic, memory, and other semiconductor chip markets, is driven by demand for products such as smartphones, mobile devices, personal computers (PC), servers for"
+          "Our results are driven primarily by customer spending on capital equipment and services to support key technology transitions or"
         ],
         [
           "-",
-          "artificial intelligence (AI)"
+          "to increase"
         ],
         [
           "+",
-          "AI"
+          "changes in"
         ],
         [
           "=",
-          "and data centers, automobiles, clean energy, storage, and other products, and the nature and timing of technological advances in fabrication processes. The growth of data and emerging end-market drivers such as AI, the internet of things, robotics and smart vehicles are also creating the next wave of growth for the industry. As a result, products within the Semiconductor Systems segment are subject to significant changes in customer requirements, including transitions to smaller dimensions, increasingly complex chip architectures, new materials and an increasing number of applications. Spending can also depend on customer facility readiness and timeline for installation of capital equipment at customer sites. Development efforts are focused on solving customers\u2019 key technical challenges in patterning, transistor, interconnect, process control, and packaging performance."
+          "production volume in response to worldwide demand for semiconductors."
         ]
       ],
-      "similarity": 0.99
-    },
-    {
-      "kind": "figures",
-      "topics": [],
-      "key": false,
-      "changed_words": 4,
-      "diff": [
-        [
-          "=",
-          "Fiscal 2026 and 2025 each contain 52 weeks and the first"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months of fiscal 2026 and 2025 each contained"
-        ],
-        [
-          "-",
-          "26"
-        ],
-        [
-          "+",
-          "39"
-        ],
-        [
-          "=",
-          "weeks."
-        ]
-      ]
+      "similarity": 0.93
     },
     {
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 2,
+      "changed_words": 86,
       "diff": [
         [
           "=",
-          "Revenue for Semiconductor Systems by market for the periods presented"
+          "The"
+        ],
+        [
+          "-",
+          "Corporate and"
+        ],
+        [
+          "=",
+          "Other category includes"
+        ],
+        [
+          "-",
+          "revenues and"
+        ],
+        [
+          "+",
+          "revenues,"
+        ],
+        [
+          "=",
+          "costs of"
+        ],
+        [
+          "-",
+          "product not included in our reportable segments, as well as certain"
+        ],
+        [
+          "+",
+          "products and"
+        ],
+        [
+          "=",
+          "operating expenses"
+        ],
+        [
+          "+",
+          "from other operating segments"
+        ],
+        [
+          "=",
+          "that"
+        ],
+        [
+          "+",
+          "do not meet the requirements for a reportable segment. Other also includes certain variable compensation costs that are managed at the corporate level and"
+        ],
+        [
+          "=",
+          "are not allocated to our reportable"
+        ],
+        [
+          "-",
+          "segments and are managed separately at the corporate level. These operating expenses include costs for certain management, finance, legal, human resources, and RD&E functions performed at the corporate level; and unabsorbed information technology and occupancy. In addition, we"
+        ],
+        [
+          "+",
+          "segments. We"
+        ],
+        [
+          "=",
+          "do not allocate to our reportable segments charges associated with restructuring actions, such as employee severance costs and asset impairment charges, unless the restructuring actions pertain to a specific reportable segment."
+        ]
+      ],
+      "similarity": 0.53
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 3,
+      "diff": [
+        [
+          "=",
+          "The United States government has implemented export regulations for U.S. semiconductor technology sold or provided to customers in China, which have limited our ability to provide certain products and services to customers in China, over the past several years. The U.S. government continues to issue new export licensing requirements, and additional updates and other requirements that have had the effect of further limiting our ability to provide certain products and services to customers outside the U.S., including in China. Also, the United States has announced changes to its trade policy, including increased tariffs on imports. These actions have caused substantial uncertainty and have resulted in retaliatory measures, including new tariffs on U.S. goods imposed by China and other countries. Some of these actions have been followed by announcements of limited exemptions and temporary pauses. For a description of these risks, see the risk factors entitled \u201cBusiness and Industry Risks - Global trade issues and changes in and uncertainties with respect to trade policies and export regulations, including import and export license requirements, trade sanctions, tariffs and international trade disputes, have adversely impacted and could further adversely impact our business and operations, and reduce the competitiveness of our products and services relative to local and global competitors\u201d and \u201cBusiness and Industry Risks - We are exposed to risks and uncertainty related to changes in trade policies, and increased tariffs and trade"
+        ],
+        [
+          "-",
+          "disputes \u201d"
+        ],
+        [
+          "+",
+          "disputes\u201d"
+        ],
+        [
+          "=",
+          "in Part I, Item 1A, \u201cRisk Factors.\u201d"
+        ]
+      ],
+      "similarity": 0.99
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 5,
+      "diff": [
+        [
+          "-",
+          "Net revenue"
+        ],
+        [
+          "+",
+          "Revenue"
+        ],
+        [
+          "=",
+          "for Semiconductor Systems by market for the periods presented"
         ],
         [
           "-",
@@ -849,416 +2006,73 @@
           "as follows:"
         ]
       ],
-      "similarity": 0.92
-    },
-    {
-      "kind": "figures",
-      "topics": [
-        "demand"
-      ],
-      "key": false,
-      "changed_words": 4,
-      "basis": "ytd",
-      "diff": [
-        [
-          "=",
-          "Our AGS revenue increased in the three and"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26, 2026 compared to the same periods in the prior year primarily due to higher long-term service agreement revenue and customer spending on spares."
-        ]
-      ]
-    },
-    {
-      "kind": "figures",
-      "topics": [],
-      "key": false,
-      "changed_words": 4,
-      "basis": "ytd",
-      "diff": [
-        [
-          "=",
-          "RD&E expenses for the three and"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26, 2026 increased compared to the same periods in the prior year, primarily due to additional headcount to support our ongoing investments in product development initiatives and higher depreciation expenses, consistent with our growth strategy. We continued to prioritize RD&E investments in technical capabilities and critical RD&E programs in current and new markets."
-        ]
-      ]
-    },
-    {
-      "kind": "figures",
-      "topics": [],
-      "key": false,
-      "changed_words": 4,
-      "basis": "ytd",
-      "diff": [
-        [
-          "=",
-          "Marketing and selling expenses for the three and"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26, 2026 increased compared to the same periods in the prior year primarily due to higher employee related expenses and higher corporate support costs."
-        ]
-      ]
-    },
-    {
-      "kind": "figures",
-      "topics": [],
-      "key": false,
-      "changed_words": 4,
-      "basis": "ytd",
-      "diff": [
-        [
-          "=",
-          "G&A expenses for the three and"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26, 2026 decreased compared to the same periods in the prior year primarily due to lower corporate support costs."
-        ]
-      ]
-    },
-    {
-      "kind": "figures",
-      "topics": [],
-      "key": false,
-      "changed_words": 2,
-      "basis": "ytd",
-      "diff": [
-        [
-          "=",
-          "In the first"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months of fiscal 2026, we recorded a charge of $253 million related to a settlement agreement which resolved a previously disclosed export controls compliance matter. See the information under the heading \u201cLegal Matters\u201d in Note 13 of the Notes to Consolidated Condensed Financial Statements for information regarding this matter and the settlement agreement."
-        ]
-      ]
-    },
-    {
-      "kind": "figures",
-      "topics": [],
-      "key": false,
-      "changed_words": 2,
-      "diff": [
-        [
-          "=",
-          "In the first"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months of fiscal 2026, we recognized $12 million in restructuring charges, consisting primarily of severance and other employment termination benefits incurred in connection with the approved Fiscal 2025 Restructuring Plan."
-        ]
-      ]
-    },
-    {
-      "kind": "figures",
-      "topics": [],
-      "key": false,
-      "changed_words": 6,
-      "basis": "ytd",
-      "diff": [
-        [
-          "=",
-          "Interest expense incurred was primarily associated with our senior unsecured notes. Interest expense in the"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26, 2026 increased compared to the same"
-        ],
-        [
-          "-",
-          "periods"
-        ],
-        [
-          "+",
-          "period"
-        ],
-        [
-          "=",
-          "in the prior year, primarily due to our issuance of senior unsecured notes in September 2025."
-        ]
-      ],
-      "similarity": 0.97
+      "similarity": 0.89
     },
     {
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 39,
-      "basis": "ytd",
+      "changed_words": 3,
       "diff": [
         [
-          "=",
-          "Interest and other income (expense), net in the three"
-        ],
-        [
           "-",
-          "and six"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April"
+          "Net revenue"
         ],
         [
           "+",
-          "July 26, 2026 decreased compared to the same period in the prior year, primarily driven by higher unrealized loss on equity investments. Interest and other income (expense), net in the nine months ended July"
+          "Revenue"
         ],
         [
           "=",
-          "26, 2026 increased compared to the same"
-        ],
-        [
-          "-",
-          "periods"
-        ],
-        [
-          "+",
-          "period"
-        ],
-        [
-          "=",
-          "in the prior year, primarily driven by higher net unrealized gain on equity investments."
+          "by geographic region, determined by the location of customers\u2019 facilities to which products were shipped and services were performed, was as follows:"
         ]
       ],
-      "similarity": 0.66
+      "similarity": 0.98
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 21,
+      "text": "The changes in net revenue from customers in all regions for fiscal 2025 primarily reflected changes in investments in semiconductor equipment."
     },
     {
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 40,
+      "changed_words": 14,
       "diff": [
         [
           "=",
-          "Our effective tax rates for the"
+          "Marketing and selling expenses for fiscal"
         ],
         [
           "-",
-          "second"
+          "2025"
         ],
         [
           "+",
-          "third"
+          "2026"
         ],
         [
           "=",
-          "quarter of fiscal 2026 and 2025 were"
+          "increased"
+        ],
+        [
+          "+",
+          "compared to the prior year"
+        ],
+        [
+          "=",
+          "primarily due to higher employee related"
         ],
         [
           "-",
-          "13.0"
+          "expenses."
         ],
         [
           "+",
-          "12.7"
-        ],
-        [
-          "=",
-          "percent and"
-        ],
-        [
-          "-",
-          "8.0"
-        ],
-        [
-          "+",
-          "30.6"
-        ],
-        [
-          "=",
-          "percent, respectively. The effective tax rate for the"
-        ],
-        [
-          "-",
-          "second"
-        ],
-        [
-          "+",
-          "third"
-        ],
-        [
-          "=",
-          "quarter of fiscal 2026 was"
-        ],
-        [
-          "-",
-          "higher"
-        ],
-        [
-          "+",
-          "lower"
-        ],
-        [
-          "=",
-          "compared to the same period in the prior fiscal year, primarily due to"
-        ],
-        [
-          "+",
-          "the recognition of"
-        ],
-        [
-          "=",
-          "a"
-        ],
-        [
-          "-",
-          "reduction of unrecognized"
-        ],
-        [
-          "+",
-          "valuation allowance against deferred"
-        ],
-        [
-          "=",
-          "tax"
-        ],
-        [
-          "-",
-          "benefits"
-        ],
-        [
-          "+",
-          "assets"
-        ],
-        [
-          "=",
-          "related to"
-        ],
-        [
-          "-",
-          "foreign operations as a result of the lapse of statutes of limitations"
-        ],
-        [
-          "+",
-          "corporate alternative minimum tax (CAMT) credits"
-        ],
-        [
-          "=",
-          "in fiscal 2025."
+          "expenses and higher corporate support costs."
         ]
       ],
       "similarity": 0.74
@@ -1267,149 +2081,185 @@
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 38,
+      "changed_words": 18,
       "diff": [
         [
           "=",
-          "Our effective tax rates for the first"
+          "General and administrative expenses in fiscal"
         ],
         [
           "-",
-          "six"
+          "2025"
         ],
         [
           "+",
-          "nine"
+          "2026"
         ],
         [
           "=",
-          "months of fiscal 2026 and 2025 were"
+          "decreased"
+        ],
+        [
+          "+",
+          "compared to the prior year"
+        ],
+        [
+          "=",
+          "primarily due to lower"
         ],
         [
           "-",
-          "13.0"
+          "spending on professional services, partially offset by"
         ],
         [
           "+",
-          "12.9"
+          "corporate support costs and"
         ],
         [
           "=",
-          "percent and"
-        ],
-        [
-          "-",
-          "25.2"
-        ],
-        [
-          "+",
-          "27.2"
-        ],
-        [
-          "=",
-          "percent, respectively. The effective tax rate for the first"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months of fiscal 2026 was lower than the same period in the prior fiscal year, primarily due to a remeasurement of deferred tax assets resulting from new tax incentive agreements in Singapore,"
-        ],
-        [
-          "-",
-          "partially offset by"
-        ],
-        [
-          "+",
-          "and the recognition of"
-        ],
-        [
-          "=",
-          "a"
-        ],
-        [
-          "-",
-          "reduction of unrecognized"
-        ],
-        [
-          "+",
-          "valuation allowance against deferred"
-        ],
-        [
-          "=",
-          "tax"
-        ],
-        [
-          "-",
-          "benefits"
-        ],
-        [
-          "+",
-          "assets"
-        ],
-        [
-          "=",
-          "related to"
-        ],
-        [
-          "-",
-          "foreign operations as a result of the lapse of statutes of limitations"
-        ],
-        [
-          "+",
-          "CAMT credits"
-        ],
-        [
-          "=",
-          "in fiscal 2025."
+          "an impairment of goodwill of $41 million recognized during the fourth quarter of fiscal 2025."
         ]
       ],
-      "similarity": 0.8
+      "similarity": 0.75
     },
     {
-      "kind": "figures",
-      "topics": [
-        "margins"
-      ],
+      "kind": "added",
+      "topics": [],
       "key": false,
-      "changed_words": 4,
-      "basis": "ytd",
+      "changed_words": 51,
+      "text": "In fiscal 2026, we recorded a charge of $253 million related to a settlement agreement which resolved a previously disclosed export controls compliance matter. See the information under the heading \u201cLegal Matters\u201d in Note 13 of the Notes to Consolidated Financial Statements for information regarding this matter and the settlement agreement."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 37,
+      "text": "In fiscal 2026, we recognized $8 million in restructuring charges, consisting primarily of severance and other employment termination benefits incurred in connection with a workforce reduction plan that we commenced in the fourth quarter of fiscal 2025."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 37,
       "diff": [
         [
           "=",
-          "AGS\u2019 operating margin for the three and"
-        ],
-        [
-          "-",
-          "six"
+          "Interest expense incurred was primarily associated with"
         ],
         [
           "+",
-          "nine"
+          "interest payments on our"
         ],
         [
           "=",
-          "months ended"
+          "senior unsecured notes. Interest expense in fiscal"
         ],
         [
           "-",
-          "April"
+          "2025"
         ],
         [
           "+",
-          "July"
+          "2026"
         ],
         [
           "=",
-          "26, 2026 increased compared to the same periods in the prior year primarily due to higher revenue from services and spares and favorable changes in customer and product mix."
+          "increased"
+        ],
+        [
+          "-",
+          "slightly as a result of"
+        ],
+        [
+          "+",
+          "compared to"
+        ],
+        [
+          "=",
+          "the"
+        ],
+        [
+          "+",
+          "prior year primarily due to our"
+        ],
+        [
+          "=",
+          "issuance of senior unsecured notes in"
+        ],
+        [
+          "-",
+          "June 2024."
+        ],
+        [
+          "+",
+          "September 2025, partially offset by the repayment of senior unsecured notes that matured in October 2025."
         ]
-      ]
+      ],
+      "similarity": 0.62
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 37,
+      "text": "Interest and other income (expense), net in fiscal 2025 increased primarily driven by higher net gain on equity investments, partially offset by lower interest income driven by lower cash balances and a decrease in market interest rates."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 24,
+      "text": "Interest and other income (expense), net in fiscal 2026 decreased compared to the prior year primarily due to lower net gain on equity investments."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 2,
+      "diff": [
+        [
+          "=",
+          "Provision for income taxes and effective tax rates for the periods"
+        ],
+        [
+          "-",
+          "indicated"
+        ],
+        [
+          "+",
+          "presented"
+        ],
+        [
+          "=",
+          "were as follows:"
+        ]
+      ],
+      "similarity": 0.93
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 2,
+      "diff": [
+        [
+          "=",
+          "Our provision for income taxes and effective tax rate are affected by the geographical composition of pre-tax"
+        ],
+        [
+          "-",
+          "income"
+        ],
+        [
+          "+",
+          "income,"
+        ],
+        [
+          "=",
+          "which includes jurisdictions with differing tax rates, conditional reduced tax rates and other income tax incentives. It is also affected by events that vary from period to period, such as changes in income tax laws and the resolution of prior years\u2019 income tax filings."
+        ]
+      ],
+      "similarity": 0.98
     },
     {
       "kind": "boilerplate",
@@ -1417,8 +2267,114 @@
         "guidance"
       ],
       "key": false,
-      "changed_words": 88,
-      "text": "Environmental Credits and Environmental Credit Obligations. In May 2026, the Financial Accounting Standards Board (FASB) issued an accounting standard update establishing guidance for the accounting for environmental credits and environmental credit obligations. The standard provides recognition, measurement, presentation and disclosure requirements for environmental credits and related environmental credit obligations. This authoritative guidance will be effective for us beginning with our interim and annual reporting for fiscal year 2029, with early adoption permitted. We are evaluating the effect of this guidance on our consolidated financial statements and related disclosures."
+      "changed_words": 85,
+      "diff": [
+        [
+          "-",
+          "Improvements to Income Tax Disclosures."
+        ],
+        [
+          "+",
+          "Environmental Credits and Environmental Credit Obligations."
+        ],
+        [
+          "=",
+          "In"
+        ],
+        [
+          "-",
+          "December 2023,"
+        ],
+        [
+          "+",
+          "May 2026,"
+        ],
+        [
+          "=",
+          "the"
+        ],
+        [
+          "-",
+          "FASB"
+        ],
+        [
+          "+",
+          "Financial Accounting Standards Board (FASB)"
+        ],
+        [
+          "=",
+          "issued an accounting standard update"
+        ],
+        [
+          "-",
+          "to improve income tax disclosures (Topic 740)."
+        ],
+        [
+          "+",
+          "establishing guidance for the accounting for environmental credits and environmental credit obligations."
+        ],
+        [
+          "=",
+          "The standard"
+        ],
+        [
+          "-",
+          "prescribes specific categories"
+        ],
+        [
+          "+",
+          "provides recognition, measurement, presentation and disclosure requirements"
+        ],
+        [
+          "=",
+          "for"
+        ],
+        [
+          "-",
+          "the components of the effective tax rate reconciliation, requires disclosure of income taxes paid by jurisdiction,"
+        ],
+        [
+          "+",
+          "environmental credits"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "modifies other income tax-related disclosures."
+        ],
+        [
+          "+",
+          "related environmental credit obligations."
+        ],
+        [
+          "=",
+          "This authoritative guidance will be effective for us beginning with our"
+        ],
+        [
+          "+",
+          "interim and"
+        ],
+        [
+          "=",
+          "annual reporting for fiscal year"
+        ],
+        [
+          "-",
+          "2026."
+        ],
+        [
+          "+",
+          "2029, with early adoption permitted."
+        ],
+        [
+          "=",
+          "We are evaluating the effect of this guidance on our consolidated financial statements and related disclosures."
+        ]
+      ],
+      "similarity": 0.52
     },
     {
       "kind": "boilerplate",
@@ -1426,11 +2382,20 @@
         "guidance"
       ],
       "key": false,
-      "changed_words": 6,
+      "changed_words": 96,
+      "text": "Accounting for Government Grants Received by Business Entities. In December 2025, the FASB issued an accounting standard update establishing authoritative guidance on the accounting for government grants received by business entities, including grants related to an asset and grants related to income. This authoritative guidance will be effective for us beginning with our interim and annual reporting for fiscal year 2030, with early adoption permitted. The standard allows for adoption on a modified prospective, modified retrospective or full retrospective basis. We are evaluating the effect of this guidance on our consolidated financial statements and related disclosures."
+    },
+    {
+      "kind": "boilerplate",
+      "topics": [
+        "guidance"
+      ],
+      "key": false,
+      "changed_words": 8,
       "diff": [
         [
           "=",
-          "Accounting for Government Grants Received by Business Entities. In December 2025, the"
+          "Targeted Improvements to the Accounting for Internal-Use Software. In September 2025, the"
         ],
         [
           "-",
@@ -1442,7 +2407,23 @@
         ],
         [
           "=",
-          "issued an accounting standard update establishing authoritative guidance on the accounting for government grants received by business entities, including grants related to an asset and grants related to income. This authoritative guidance will be effective for us beginning with our interim and annual reporting for fiscal year 2030, with early adoption permitted. The standard allows for adoption on a modified prospective, modified retrospective, or full retrospective basis. We are evaluating the effect of this guidance on our consolidated financial statements and related disclosures."
+          "issued an accounting standard update to increase the operability of the recognition guidance considering different methods of software development by replacing the current stage-based capitalization model with a principles-based approach. Under the new guidance, costs are capitalized once management authorizes and commits to funding the software project,"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          "it is probable that"
+        ],
+        [
+          "+",
+          "both"
+        ],
+        [
+          "=",
+          "the project will be completed and the software will be used to perform the function intended. This authoritative guidance will be effective for us beginning with our interim and annual reporting for fiscal year 2029, with early adoption permitted. We are evaluating the effect of this guidance on our consolidated financial statements and related disclosures."
         ]
       ],
       "similarity": 0.97
@@ -1462,97 +2443,93 @@
         "guidance"
       ],
       "key": false,
-      "changed_words": 27,
+      "changed_words": 4,
       "diff": [
         [
           "=",
-          "Improvements to Income Tax Disclosures. In December 2023, the FASB issued an accounting standard update to improve income tax disclosures (Topic 740). The standard prescribes specific categories for the components of the effective tax rate reconciliation, requires disclosure of income taxes paid by jurisdiction, and modifies other income tax-related disclosures. This authoritative guidance will be effective for us beginning with our annual reporting for fiscal year"
+          "Disaggregation of Income"
         ],
         [
           "-",
-          "2026. We are evaluating"
+          "Statements"
         ],
         [
           "+",
-          "2026 and"
+          "Statement"
         ],
         [
           "=",
-          "the"
+          "Expenses. In November 2024, the FASB issued an accounting standard update to improve income statement"
         ],
         [
           "-",
-          "effect of this guidance on"
+          "expenses"
         ],
         [
           "+",
-          "adoption is expected to expand the disclosures in"
+          "expense"
         ],
         [
           "=",
-          "our"
-        ],
-        [
-          "+",
-          "notes to the"
-        ],
-        [
-          "=",
-          "consolidated financial"
-        ],
-        [
-          "-",
-          "statements and related disclosures."
-        ],
-        [
-          "+",
-          "statements."
+          "disclosures (Subtopic 220-40). The standard requires more detailed information related to the types of expenses, including (among other items) the amounts of purchases of inventory, employee compensation, depreciation and intangible asset amortization included within each interim and annual income statement\u2019s expense caption, as applicable. This authoritative guidance can be applied prospectively or retrospectively and will be effective for us in fiscal 2028 for annual periods and in the first quarter of fiscal 2029 for interim periods, with early adoption permitted. We are evaluating the effect of this guidance on our consolidated financial statements and related disclosures."
         ]
       ],
-      "similarity": 0.85
+      "similarity": 0.98
+    },
+    {
+      "kind": "boilerplate",
+      "topics": [],
+      "key": false,
+      "changed_words": 7,
+      "diff": [
+        [
+          "=",
+          "For a description of recently adopted accounting standards, including the date of adoption and the effect, if any, on our consolidated financial statements, see Note 1, \u201cSummary of Significant Accounting"
+        ],
+        [
+          "-",
+          "Policies,\u201d"
+        ],
+        [
+          "+",
+          "Policies and Recently Adopted Accounting Standards,\u201d"
+        ],
+        [
+          "=",
+          "of the Notes to Consolidated Financial Statements."
+        ]
+      ],
+      "similarity": 0.91
     },
     {
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 27,
-      "basis": "ytd",
+      "changed_words": 33,
       "diff": [
         [
           "=",
-          "Cash from operating activities for the"
+          "Cash from operating activities for fiscal"
         ],
         [
           "-",
-          "six"
+          "2025"
         ],
         [
           "+",
-          "nine"
+          "2026"
         ],
         [
           "=",
-          "months ended"
+          "was"
         ],
         [
           "-",
-          "April"
+          "$8.0"
         ],
         [
           "+",
-          "July"
-        ],
-        [
-          "=",
-          "26, 2026 was"
-        ],
-        [
-          "-",
-          "$2.5"
-        ],
-        [
-          "+",
-          "$5.6"
+          "$8.9"
         ],
         [
           "=",
@@ -1568,39 +2545,39 @@
         ],
         [
           "=",
-          "share-based compensation, deferred income taxes and restructuring charges. Cash provided by operating activities"
+          "share-based compensation, deferred income taxes and restructuring charges. Cash provided by operating activities in fiscal"
         ],
         [
           "-",
-          "remained relatively flat"
+          "2025"
         ],
         [
           "+",
-          "increased"
+          "2026"
         ],
         [
           "=",
-          "in the first"
+          "was"
         ],
         [
           "-",
-          "six"
+          "lower"
         ],
         [
           "+",
-          "nine"
+          "higher compared to the prior year"
         ],
         [
           "=",
-          "months of fiscal 2026 compared to the same period in the prior fiscal year primarily due to"
+          "primarily due to higher"
         ],
         [
           "+",
-          "higher net income and"
+          "net income and lower"
         ],
         [
           "=",
-          "lower payments for income"
+          "payments for income"
         ],
         [
           "-",
@@ -1608,150 +2585,59 @@
         ],
         [
           "+",
-          "taxes, partially"
+          "taxes, partially offset by a higher accounts receivable balance"
         ],
         [
           "=",
-          "offset by"
+          "and"
+        ],
+        [
+          "-",
+          "inventory."
         ],
         [
           "+",
-          "a higher accounts receivable balance and"
-        ],
-        [
-          "=",
           "higher vendor payments."
         ]
       ],
-      "similarity": 0.9
+      "similarity": 0.82
     },
     {
-      "kind": "figures",
-      "topics": [
-        "liquidity"
-      ],
+      "kind": "removed",
+      "topics": [],
       "key": false,
-      "changed_words": 18,
-      "diff": [
-        [
-          "=",
-          "We used"
-        ],
-        [
-          "-",
-          "$1.7"
-        ],
-        [
-          "+",
-          "$2.6"
-        ],
-        [
-          "=",
-          "billion of cash in financing activities during the"
-        ],
-        [
-          "-",
-          "six"
-        ],
-        [
-          "+",
-          "nine"
-        ],
-        [
-          "=",
-          "months ended"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26, 2026, consisting primarily of cash used for repurchases of common stock of"
-        ],
-        [
-          "-",
-          "$737 million,"
-        ],
-        [
-          "+",
-          "$1.2 billion,"
-        ],
-        [
-          "=",
-          "cash dividends paid to stockholders totaling"
-        ],
-        [
-          "-",
-          "$730 million,"
-        ],
-        [
-          "+",
-          "$1.2 billion,"
-        ],
-        [
-          "=",
-          "tax withholding payments for vested equity awards of"
-        ],
-        [
-          "-",
-          "$309"
-        ],
-        [
-          "+",
-          "$437"
-        ],
-        [
-          "=",
-          "million and net payments on commercial paper notes of"
-        ],
-        [
-          "-",
-          "$100"
-        ],
-        [
-          "+",
-          "$1"
-        ],
-        [
-          "=",
-          "million, partially offset by proceeds received from common stock issuances of $131 million under our employees\u2019 stock purchase plan."
-        ]
-      ]
+      "changed_words": 116,
+      "text": "We have agreements with various financial institutions to sell accounts receivable and discount promissory notes from selected customers. We sell our accounts receivable generally without recourse. From time to time, we also discount letters of credit issued by customers through various financial institutions. The discounting of letters of credit depends on many factors, including the willingness of financial institutions to discount the letters of credit and the cost of such arrangements. We sold $501 million and $444 million of accounts receivable during fiscal 2025 and 2024, respectively. We did not discount letters of credit issued by customers in fiscal 2025 and 2024. There was no discounting of promissory notes in each of fiscal 2025 and 2024."
     },
     {
       "kind": "figures",
       "topics": [],
       "key": false,
-      "changed_words": 4,
+      "changed_words": 6,
       "diff": [
         [
           "=",
-          "In March 2025, our Board of Directors approved a common stock repurchase program authorizing $10.0 billion in repurchases, which supplemented the previous $10.0 billion authorization approved in March 2023. As of"
+          "In March 2025, our Board of Directors approved a common stock repurchase program authorizing $10.0 billion in repurchases, which supplemented the previous $10.0 billion authorization approved in March 2023. At October"
         ],
         [
           "-",
-          "April"
+          "26, 2025,"
         ],
         [
           "+",
-          "July"
+          "25, 2026,"
         ],
         [
           "=",
-          "26, 2026, approximately"
+          "approximately"
         ],
         [
           "-",
-          "$13.2"
+          "$14.0"
         ],
         [
           "+",
-          "$12.8"
+          "$10.8"
         ],
         [
           "=",
@@ -1765,112 +2651,317 @@
         "liquidity"
       ],
       "key": false,
-      "changed_words": 8,
+      "changed_words": 7,
       "diff": [
         [
           "=",
-          "We have credit facilities for unsecured borrowings in various currencies of up to an aggregate amount of"
+          "We had senior unsecured notes in the aggregate principal amount of $6.5 billion outstanding as of October"
         ],
         [
           "-",
-          "$4.1"
+          "26, 2025."
         ],
         [
           "+",
-          "$4.0"
+          "25, 2026."
         ],
         [
           "=",
-          "billion. These credit facilities consist of a $2.0 billion five-year committed revolving credit agreement with a group of banks (Five-Year Credit Agreement), a $2.0 billion 364-day committed revolving credit agreement with a group of banks (364-Day Credit Agreement), and revolving credit facilities with Japanese banks pursuant to which we may borrow up to approximately"
+          "See Note"
         ],
         [
           "-",
-          "$50"
+          "9"
         ],
         [
           "+",
-          "$49"
+          "8"
         ],
         [
           "=",
-          "million in aggregate at any time. The Five-Year Credit Agreement is scheduled to expire in February 2030, unless extended as permitted under the terms of the agreement. The 364-Day Credit Agreement is scheduled to expire in September 2026, provided, however, if any loans are outstanding on the maturity date, we may convert all or part of such loans to term loans that will mature in September 2027, subject to payment of a fee by us and other customary conditions. The Five-Year Credit Agreement and the 364-Day Credit Agreement each include financial and other covenants with which we were in compliance as of"
+          "of the Notes to"
         ],
         [
           "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
+          "the"
         ],
         [
           "=",
-          "26, 2026. No amounts were outstanding under any of these credit facilities as of"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26, 2026. See Note 9, Borrowing Facilities and Debt, of the Notes to the Consolidated Condensed Financial Statements for further discussion related to our Revolving Credit Agreement and other credit facilities."
+          "Consolidated Financial Statements for additional discussion of existing debt. We may seek to refinance our existing debt and may incur additional indebtedness depending on our capital requirements, general corporate purposes and the availability of financing."
         ]
-      ]
+      ],
+      "similarity": 0.99
     },
     {
-      "kind": "figures",
-      "topics": [
-        "liquidity"
-      ],
+      "kind": "added",
+      "topics": [],
       "key": false,
-      "changed_words": 2,
-      "diff": [
-        [
-          "=",
-          "We had senior unsecured notes in the aggregate principal amount of $6.5 billion outstanding as of"
-        ],
-        [
-          "-",
-          "April"
-        ],
-        [
-          "+",
-          "July"
-        ],
-        [
-          "=",
-          "26, 2026. See Note 9 of the Notes to the Consolidated Condensed Financial Statements for additional discussion of existing debt."
-        ]
-      ]
+      "changed_words": 72,
+      "text": "On October 26, 2026, we entered into an accelerated share purchase agreement (ASR) to acquire shares of common stock of BE Semiconductor Industries N.V. (Besi), a Dutch public limited company. We purchased these Besi shares in December 2026 for the initial cash consideration of approximately \u20ac1.2 billion under the ASR. Following the purchase, together with our previous investment in Besi, we own approximately 20% of the outstanding shares of Besi\u2019s common stock."
     },
     {
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 6,
+      "changed_words": 40,
       "diff": [
         [
           "=",
-          "On December 22, 2017, the U.S. government enacted the Tax Cuts and Jobs Act (Tax Act). The Tax Act required a one-time transition tax on certain unrepatriated earnings of foreign subsidiaries to be paid in installments beginning in fiscal 2018. The transition tax expense has been fully paid"
+          "On December 22, 2017, the U.S. government enacted the Tax Cuts and Jobs Act (Tax Act). The Tax Act"
         ],
         [
           "-",
-          "as of April 26,"
+          "requires"
         ],
         [
           "+",
-          "in fiscal"
+          "required"
+        ],
+        [
+          "=",
+          "a one-time transition tax on certain unrepatriated earnings of foreign"
+        ],
+        [
+          "-",
+          "subsidiaries."
+        ],
+        [
+          "+",
+          "subsidiaries to be paid in installments beginning in fiscal 2019."
+        ],
+        [
+          "=",
+          "The transition tax"
+        ],
+        [
+          "-",
+          "expense has been"
+        ],
+        [
+          "+",
+          "was fully"
+        ],
+        [
+          "=",
+          "paid in"
+        ],
+        [
+          "-",
+          "installments starting with"
+        ],
+        [
+          "=",
+          "fiscal"
+        ],
+        [
+          "-",
+          "2018, and as of October 26, 2025, we had one remaining payment of $255 million, payable in February of"
         ],
         [
           "=",
           "2026."
         ]
       ],
-      "similarity": 0.95
+      "similarity": 0.65
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 4,
+      "diff": [
+        [
+          "=",
+          "For details on standby letters of credit, guarantee instruments and other agreements with banks, see"
+        ],
+        [
+          "-",
+          "Off-Balance"
+        ],
+        [
+          "+",
+          "\u201cOff-Balance"
+        ],
+        [
+          "=",
+          "Sheet"
+        ],
+        [
+          "-",
+          "Arrangements"
+        ],
+        [
+          "+",
+          "Arrangements\u201d"
+        ],
+        [
+          "=",
+          "below."
+        ]
+      ],
+      "similarity": 0.89
+    },
+    {
+      "kind": "figures",
+      "topics": [],
+      "key": false,
+      "changed_words": 8,
+      "diff": [
+        [
+          "=",
+          "As of October"
+        ],
+        [
+          "-",
+          "26, 2025,"
+        ],
+        [
+          "+",
+          "25, 2026,"
+        ],
+        [
+          "=",
+          "our operating lease obligation was"
+        ],
+        [
+          "-",
+          "$565"
+        ],
+        [
+          "+",
+          "$888"
+        ],
+        [
+          "=",
+          "million related to various operating lease arrangements for certain facilities, of which"
+        ],
+        [
+          "-",
+          "$104"
+        ],
+        [
+          "+",
+          "$155"
+        ],
+        [
+          "=",
+          "million is payable within 12 months and the remaining amount is payable beyond 12 months."
+        ]
+      ]
+    },
+    {
+      "kind": "figures",
+      "topics": [],
+      "key": false,
+      "changed_words": 8,
+      "diff": [
+        [
+          "=",
+          "As of October"
+        ],
+        [
+          "-",
+          "26, 2025,"
+        ],
+        [
+          "+",
+          "25, 2026,"
+        ],
+        [
+          "=",
+          "we had"
+        ],
+        [
+          "-",
+          "$10.6"
+        ],
+        [
+          "+",
+          "$18.7"
+        ],
+        [
+          "=",
+          "billion of purchase obligations for goods and services, of which"
+        ],
+        [
+          "-",
+          "$7.3"
+        ],
+        [
+          "+",
+          "$8.6"
+        ],
+        [
+          "=",
+          "billion is payable within 12 months and the remaining amount is payable beyond 12 months."
+        ]
+      ]
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 42,
+      "text": "As of October 26, 2025, we had one remaining payment of $255 million, payable in February of 2026. This transition tax liability is associated with the deemed repatriation of accumulated foreign earnings as a result of the enactment of the Tax Act."
+    },
+    {
+      "kind": "figures",
+      "topics": [],
+      "key": false,
+      "changed_words": 2,
+      "diff": [
+        [
+          "=",
+          "In the ordinary course of business, we provide standby letters of credit or other guarantee instruments to third parties as required for certain transactions initiated by either us or our subsidiaries. These include agreements with various banks to facilitate subsidiary banking operations worldwide, including overdraft arrangements. We also have agreements with various banks to facilitate subsidiary banking operations worldwide, including overdraft arrangements, issuance of bank guarantees, and letters of credit. See Note"
+        ],
+        [
+          "-",
+          "14,"
+        ],
+        [
+          "+",
+          "13,"
+        ],
+        [
+          "=",
+          "Guarantees, Commitments and Contingencies, of the Notes to the Consolidated Financial Statements for further discussion relating to these arrangements."
+        ]
+      ]
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance"
+      ],
+      "key": false,
+      "changed_words": 4,
+      "diff": [
+        [
+          "=",
+          "The acceleration of tax deductions for U.S. tax purposes, under the One Big Beautiful Bill Act, limits our ability to use our corporate"
+        ],
+        [
+          "+",
+          "alternative"
+        ],
+        [
+          "=",
+          "minimum tax credits. As a result, we"
+        ],
+        [
+          "-",
+          "have recorded"
+        ],
+        [
+          "+",
+          "maintain"
+        ],
+        [
+          "=",
+          "a full valuation allowance against this deferred tax asset. We reviewed potential tax-planning strategies to accelerate income recognition within a reasonable time, but none were prudent and feasible. We will continue to evaluate new strategies as additional One Big Beautiful Bill Act guidance is issued."
+        ]
+      ],
+      "similarity": 0.97
     }
   ]
 }
