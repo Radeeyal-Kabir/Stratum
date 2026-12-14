@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12T09:39:51+00:00",
+  "as_of": "2026-12-14T14:08:55+00:00",
   "companies": [
     {
       "ticker": "NVDA",
@@ -521,7 +521,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0001045810-26-000101",
           "analyzed_at": "2026-12-10T03:01:15+00:00",
@@ -987,7 +987,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0001730168-26-000080",
           "analyzed_at": "2026-10-01T04:51:22+00:00",
@@ -1531,7 +1531,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0000002488-26-000191",
           "analyzed_at": "2026-11-04T19:45:52+00:00",
@@ -2057,7 +2057,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0000804328-26-000128",
           "analyzed_at": "2026-11-05T06:46:45+00:00",
@@ -2566,7 +2566,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0000097476-26-000169",
           "analyzed_at": "2026-10-23T18:51:35+00:00",
@@ -3104,7 +3104,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0001628280-26-078645",
           "analyzed_at": "2026-12-12T09:34:27+00:00",
@@ -3586,7 +3586,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0000707549-26-000054",
           "analyzed_at": "2026-10-23T00:58:42+00:00",
@@ -4113,7 +4113,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0000723125-26-000023",
           "analyzed_at": "2026-10-09T12:36:19+00:00",
@@ -4680,7 +4680,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0001193125-26-436133",
           "analyzed_at": "2026-10-28T22:35:49+00:00",
@@ -5196,7 +5196,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0001193125-26-389274",
           "analyzed_at": "2026-10-01T05:03:21+00:00",
@@ -5670,7 +5670,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0001108524-26-000260",
           "analyzed_at": "2026-12-04T07:56:20+00:00",
@@ -6191,7 +6191,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0000796343-26-000156",
           "analyzed_at": "2026-10-01T05:03:04+00:00",
@@ -6647,7 +6647,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0000896878-26-000045",
           "analyzed_at": "2026-11-20T07:15:58+00:00",
@@ -7177,7 +7177,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0001373715-26-000096",
           "analyzed_at": "2026-10-28T22:38:31+00:00",
@@ -7682,7 +7682,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0001327567-26-000033",
           "analyzed_at": "2026-11-19T20:37:24+00:00",
@@ -8204,7 +8204,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0000320193-26-000026",
           "analyzed_at": "2026-11-03T14:14:22+00:00",
@@ -8758,7 +8758,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0000858877-26-000185",
           "analyzed_at": "2026-11-18T07:28:58+00:00",
@@ -9305,7 +9305,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0000051143-26-000095",
           "analyzed_at": "2026-10-22T12:54:33+00:00",
@@ -9880,7 +9880,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
           "filing": "0001467373-26-000049",
           "analyzed_at": "2026-10-16T12:54:29+00:00",
@@ -9914,16 +9914,6 @@
       "fundamentals": {
         "quarters": [
           {
-            "end": "2024-10-31",
-            "revenue": 8458000000.0,
-            "net_income": 1366000000.0,
-            "net_margin": 0.1615,
-            "revenue_yoy": 0.1506,
-            "debt_to_equity": 0.7353,
-            "current_ratio": 1.2881,
-            "negative_equity": false
-          },
-          {
             "end": "2025-01-31",
             "revenue": 7854000000.0,
             "net_income": 627000000.0,
@@ -9949,7 +9939,7 @@
             "net_income": 305000000.0,
             "net_margin": 0.0334,
             "revenue_yoy": 0.185,
-            "debt_to_equity": 0.9693,
+            "debt_to_equity": 0.9066,
             "current_ratio": 0.9508,
             "negative_equity": false
           },
@@ -9959,7 +9949,7 @@
             "net_income": 175000000.0,
             "net_margin": 0.0181,
             "revenue_yoy": 0.1444,
-            "debt_to_equity": 0.9059,
+            "debt_to_equity": 0.8809,
             "current_ratio": 1.0142,
             "negative_equity": false
           },
@@ -9992,19 +9982,29 @@
             "debt_to_equity": 0.7635,
             "current_ratio": 1.1127,
             "negative_equity": false
+          },
+          {
+            "end": "2026-10-31",
+            "revenue": 14547000000.0,
+            "net_income": 1817000000.0,
+            "net_margin": 0.1249,
+            "revenue_yoy": 0.5029,
+            "debt_to_equity": 0.6582,
+            "current_ratio": 1.0503,
+            "negative_equity": false
           }
         ],
         "latest": {
-          "period_end": "2026-07-31",
-          "revenue_yoy": 0.3368,
-          "net_margin": 0.1261,
-          "debt_to_equity": 0.7635,
-          "current_ratio": 1.1127
+          "period_end": "2026-10-31",
+          "revenue_yoy": 0.5029,
+          "net_margin": 0.1249,
+          "debt_to_equity": 0.6582,
+          "current_ratio": 1.0503
         },
         "trend": {
-          "revenue_yoy_slope": 0.0793,
-          "net_margin_change_yoy": 0.0927,
-          "debt_to_equity_change_yoy": -0.2058
+          "revenue_yoy_slope": 0.0893,
+          "net_margin_change_yoy": 0.1068,
+          "debt_to_equity_change_yoy": -0.2227
         },
         "concepts_used": {
           "revenue": "Revenues",
@@ -10012,25 +10012,25 @@
           "assets_current": "AssetsCurrent",
           "liabilities_current": "LiabilitiesCurrent",
           "equity": "StockholdersEquity",
-          "debt_total": "DebtLongtermAndShorttermCombinedAmount",
-          "debt_noncurrent": "LongTermDebtNoncurrent",
+          "debt_total": "LongTermDebt",
+          "debt_noncurrent": "LongTermDebtAndCapitalLeaseObligations",
           "debt_current": "LongTermDebtCurrent"
         },
         "cash_flow": {
-          "period_end": "2026-07-31",
-          "revenue_ttm": 41871000000.0,
-          "operating_cash_flow_ttm": 6694000000.0,
-          "capex_ttm": 2538000000.0,
-          "fcf_ttm": 4156000000.0,
-          "sbc_ttm": 795000000.0,
-          "fcf_margin": 0.0993,
-          "sbc_pct_revenue": 0.019,
-          "fcf_less_sbc_margin": 0.0803,
-          "cash": 6216000000.0,
+          "period_end": "2026-10-31",
+          "revenue_ttm": 46739000000.0,
+          "operating_cash_flow_ttm": 6566000000.0,
+          "capex_ttm": 2704000000.0,
+          "fcf_ttm": 3862000000.0,
+          "sbc_ttm": 743000000.0,
+          "fcf_margin": 0.0826,
+          "sbc_pct_revenue": 0.0159,
+          "fcf_less_sbc_margin": 0.0667,
+          "cash": 5753000000.0,
           "short_term_investments": null,
-          "debt": 20244000000.0,
-          "shares_outstanding": 1327464779.0,
-          "shares_as_of": "2026-08-27",
+          "debt": 18136000000.0,
+          "shares_outstanding": 1313576841.0,
+          "shares_as_of": "2026-12-07",
           "concepts": {
             "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
             "capex": "PaymentsToAcquireProductiveAssets",
@@ -10039,50 +10039,9 @@
         },
         "warnings": []
       },
-      "fundamentals_as_of": "2026-10-01T05:13:31+00:00",
+      "fundamentals_as_of": "2026-12-14T14:03:20+00:00",
       "qualitative": {
         "filings": [
-          {
-            "accession": "0001645590-24-000139",
-            "form": "10-K",
-            "filed": "2024-12-19",
-            "period_end": "2024-10-31",
-            "analyzed_at": "2026-10-01T04:23:39+00:00",
-            "model": "llama3.2:3b",
-            "prompt_version": "v2",
-            "status": "ok",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559024000139/hpe-20241031.htm",
-            "mda_chars": 103352,
-            "chars_analyzed": 24113,
-            "tone": "neutral",
-            "tone_score": 0.247,
-            "tone_rationale": "Management discusses various factors affecting the company's results, including cost containment measures and currency fluctuations.",
-            "red_flags": [
-              {
-                "category": "demand_weakness",
-                "summary": "Revenue in Intelligent Edge segment fell",
-                "quote": "decline in revenue in the Intelligent Edge segment"
-              },
-              {
-                "category": "macro_fx",
-                "summary": "Unfavorable currency fluctuations",
-                "quote": "The increase in operating expenses as a percentage of net revenue was primarily due to the unfavorable currency fluctuations."
-              },
-              {
-                "category": "margin_pressure",
-                "summary": "Server segment's margin decreased due to lower margin products",
-                "quote": "higher mix of lower margin products in the Server segment"
-              },
-              {
-                "category": "pricing_pressure",
-                "summary": "Higher mix of lower margin products",
-                "quote": "The increase in costs of products as a percentage of net revenue was primarily due to higher mix of lower margin products and competitive pricing pressure."
-              }
-            ],
-            "unverified_flags_dropped": 5,
-            "non_flags_dropped": 7,
-            "pattern_flags": 0
-          },
           {
             "accession": "0001645590-25-000039",
             "form": "10-Q",
@@ -10339,11 +10298,45 @@
             "unverified_flags_dropped": 0,
             "non_flags_dropped": 11,
             "pattern_flags": 1
+          },
+          {
+            "accession": "0001645590-26-000100",
+            "form": "10-K",
+            "filed": "2026-12-14",
+            "period_end": "2026-10-31",
+            "analyzed_at": "2026-12-14T14:03:20+00:00",
+            "model": "llama3.2:3b",
+            "prompt_version": "v2",
+            "status": "ok",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
+            "mda_chars": 84760,
+            "chars_analyzed": 24037,
+            "tone": "bullish",
+            "tone_score": 0.501,
+            "tone_rationale": "Management expects that flexible consumption model will continue to strengthen customer relationships and contribute to growth in recurring revenue.",
+            "red_flags": [
+              {
+                "category": "impairment_writedown",
+                "summary": "Impairment recorded",
+                "quote": "In fiscal 2025, we recorded goodwill impairment charges and the impairment of certain fixed assets of $1.6 billion.",
+                "source": "pattern"
+              }
+            ],
+            "unverified_flags_dropped": 0,
+            "non_flags_dropped": 12,
+            "pattern_flags": 1
           }
         ]
       },
-      "qualitative_as_of": "2026-10-01T05:13:31+00:00",
+      "qualitative_as_of": "2026-12-14T14:08:47+00:00",
       "recent_filings": [
+        {
+          "form": "10-K",
+          "filed": "2026-12-14",
+          "accession": "0001645590-26-000100",
+          "items": [],
+          "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm"
+        },
         {
           "form": "8-K",
           "filed": "2026-11-23",
@@ -10425,62 +10418,38 @@
           "accession": "0001645590-26-000055",
           "items": [],
           "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000055/hpe-20260430.htm"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-06-01",
-          "accession": "0001645590-26-000052",
-          "items": [
-            "Material agreement",
-            "Results of operations",
-            "Officer or director change",
-            "Regulation FD disclosure"
-          ],
-          "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000052/hpe-20260601.htm"
         }
       ],
       "score": {
-        "composite": 69.3,
+        "composite": 75.4,
         "rating": "Buy",
-        "rationale": "Buy \u2014 revenue up 34% YoY, though demand weakness flagged 2 filings running.",
+        "rationale": "Buy \u2014 revenue up 50% YoY, though impairment writedown flagged 3 filings running.",
         "quant": {
           "score": 76.6,
-          "raw": 76.56969999999998,
+          "raw": 76.64877999999999,
           "parts": {
             "revenue_growth": 100.0,
-            "net_margin": 68.7,
-            "liquidity": 46.8,
-            "leverage": 69.8
+            "net_margin": 68.5,
+            "liquidity": 43.0,
+            "leverage": 73.3
           },
           "missing": [],
           "negative_equity": false
         },
         "qualitative": {
-          "score": 52.5,
-          "raw": 52.5,
+          "score": 72.5,
+          "raw": 72.5,
           "parts": {
             "tone": 75.0,
-            "red_flags": 30.0
+            "red_flags": 70.0
           },
           "tone": "bullish",
           "tone_shift": 0,
           "consecutive_bearish": 0,
           "flags": [
             {
-              "category": "demand_weakness",
-              "consecutive_filings": 2
-            },
-            {
               "category": "impairment_writedown",
-              "consecutive_filings": 2
-            },
-            {
-              "category": "inventory_buildup",
-              "consecutive_filings": 2
-            },
-            {
-              "category": "supply_chain",
-              "consecutive_filings": 1
+              "consecutive_filings": 3
             }
           ]
         },
@@ -10488,11 +10457,11 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-12T09:39:51+00:00",
+        "scored_at": "2026-12-14T14:08:55+00:00",
         "basis": {
-          "filing": "0001645590-26-000080",
-          "analyzed_at": "2026-10-01T05:05:17+00:00",
-          "fundamentals_as_of": "2026-10-01T05:13:31+00:00"
+          "filing": "0001645590-26-000100",
+          "analyzed_at": "2026-12-14T14:03:20+00:00",
+          "fundamentals_as_of": "2026-12-14T14:03:20+00:00"
         }
       },
       "rating_history": [
