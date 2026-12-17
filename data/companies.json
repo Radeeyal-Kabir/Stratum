@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T05:54:24+00:00",
+  "as_of": "2026-12-17T13:09:12+00:00",
   "companies": [
     {
       "ticker": "NVDA",
@@ -521,7 +521,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0001045810-26-000101",
           "analyzed_at": "2026-12-10T03:01:15+00:00",
@@ -985,7 +985,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0001730168-26-000094",
           "analyzed_at": "2026-12-17T05:52:06+00:00",
@@ -1529,7 +1529,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0000002488-26-000191",
           "analyzed_at": "2026-11-04T19:45:52+00:00",
@@ -2055,7 +2055,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0000804328-26-000128",
           "analyzed_at": "2026-11-05T06:46:45+00:00",
@@ -2564,7 +2564,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0000097476-26-000169",
           "analyzed_at": "2026-10-23T18:51:35+00:00",
@@ -3102,7 +3102,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0001628280-26-078645",
           "analyzed_at": "2026-12-12T09:34:27+00:00",
@@ -3584,7 +3584,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0000707549-26-000054",
           "analyzed_at": "2026-10-23T00:58:42+00:00",
@@ -4111,7 +4111,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0000723125-26-000023",
           "analyzed_at": "2026-10-09T12:36:19+00:00",
@@ -4678,7 +4678,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0001193125-26-436133",
           "analyzed_at": "2026-10-28T22:35:49+00:00",
@@ -5186,7 +5186,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0001193125-26-497485",
           "analyzed_at": "2026-12-16T08:35:03+00:00",
@@ -5666,7 +5666,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0001108524-26-000260",
           "analyzed_at": "2026-12-04T07:56:20+00:00",
@@ -6187,7 +6187,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0000796343-26-000156",
           "analyzed_at": "2026-10-01T05:03:04+00:00",
@@ -6643,7 +6643,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0000896878-26-000045",
           "analyzed_at": "2026-11-20T07:15:58+00:00",
@@ -7173,7 +7173,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0001373715-26-000096",
           "analyzed_at": "2026-10-28T22:38:31+00:00",
@@ -7678,7 +7678,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0001327567-26-000033",
           "analyzed_at": "2026-11-19T20:37:24+00:00",
@@ -8200,7 +8200,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0000320193-26-000026",
           "analyzed_at": "2026-11-03T14:14:22+00:00",
@@ -8754,7 +8754,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0000858877-26-000185",
           "analyzed_at": "2026-11-18T07:28:58+00:00",
@@ -9301,7 +9301,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0000051143-26-000095",
           "analyzed_at": "2026-10-22T12:54:33+00:00",
@@ -9334,16 +9334,6 @@
       "cik": "0001467373",
       "fundamentals": {
         "quarters": [
-          {
-            "end": "2024-11-30",
-            "revenue": 17689545000.0,
-            "net_income": 2278894000.0,
-            "net_margin": 0.1288,
-            "revenue_yoy": 0.0903,
-            "debt_to_equity": 0.1766,
-            "current_ratio": 1.4661,
-            "negative_equity": false
-          },
           {
             "end": "2025-02-28",
             "revenue": 16659301000.0,
@@ -9413,19 +9403,29 @@
             "debt_to_equity": 0.3203,
             "current_ratio": 1.4271,
             "negative_equity": false
+          },
+          {
+            "end": "2026-11-30",
+            "revenue": 19436395000.0,
+            "net_income": 2439118000.0,
+            "net_margin": 0.1255,
+            "revenue_yoy": 0.037,
+            "debt_to_equity": 0.3459,
+            "current_ratio": 1.2139,
+            "negative_equity": false
           }
         ],
         "latest": {
-          "period_end": "2026-08-31",
-          "revenue_yoy": 0.0615,
-          "net_margin": 0.1066,
-          "debt_to_equity": 0.3203,
-          "current_ratio": 1.4271
+          "period_end": "2026-11-30",
+          "revenue_yoy": 0.037,
+          "net_margin": 0.1255,
+          "debt_to_equity": 0.3459,
+          "current_ratio": 1.2139
         },
         "trend": {
-          "revenue_yoy_slope": -0.0021,
-          "net_margin_change_yoy": 0.0262,
-          "debt_to_equity_change_yoy": 0.1553
+          "revenue_yoy_slope": -0.0133,
+          "net_margin_change_yoy": 0.0075,
+          "debt_to_equity_change_yoy": 0.1792
         },
         "concepts_used": {
           "revenue": "Revenues",
@@ -9438,18 +9438,18 @@
           "debt_current": "DebtCurrent"
         },
         "cash_flow": {
-          "period_end": "2026-08-31",
-          "revenue_ttm": 74183445000.0,
-          "operating_cash_flow_ttm": 12363346000.0,
-          "capex_ttm": 742748000.0,
-          "fcf_ttm": 11620598000.0,
-          "sbc_ttm": 2100433000.0,
-          "fcf_margin": 0.1566,
-          "sbc_pct_revenue": 0.0283,
-          "fcf_less_sbc_margin": 0.1283,
-          "cash": 12831471000.0,
-          "short_term_investments": 6298000.0,
-          "debt": 10111758000.0,
+          "period_end": "2026-11-30",
+          "revenue_ttm": 74877715000.0,
+          "operating_cash_flow_ttm": 11720971000.0,
+          "capex_ttm": 825061000.0,
+          "fcf_ttm": 10895910000.0,
+          "sbc_ttm": 2232620000.0,
+          "fcf_margin": 0.1455,
+          "sbc_pct_revenue": 0.0298,
+          "fcf_less_sbc_margin": 0.1157,
+          "cash": 7388785000.0,
+          "short_term_investments": 5945000.0,
+          "debt": 11008973000.0,
           "shares_outstanding": null,
           "shares_as_of": null,
           "concepts": {
@@ -9460,55 +9460,9 @@
         },
         "warnings": []
       },
-      "fundamentals_as_of": "2026-10-16T12:54:29+00:00",
+      "fundamentals_as_of": "2026-12-17T13:02:40+00:00",
       "qualitative": {
         "filings": [
-          {
-            "accession": "0001467373-24-000352",
-            "form": "10-Q",
-            "filed": "2024-12-19",
-            "period_end": "2024-11-30",
-            "analyzed_at": "2026-10-01T04:29:30+00:00",
-            "model": "llama3.2:3b",
-            "prompt_version": "v2",
-            "status": "ok",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737324000352/acn-20241130.htm",
-            "mda_chars": 38868,
-            "chars_analyzed": 24061,
-            "tone": "bullish",
-            "tone_score": 0.462,
-            "tone_rationale": "Management expects strong revenue growth in local currency, driven by demand for digital transformation services.",
-            "red_flags": [
-              {
-                "category": "demand_weakness",
-                "summary": "Demand weakened",
-                "quote": "slower pace and level of client spending, particularly for smaller contracts with a shorter duration"
-              },
-              {
-                "category": "liquidity_debt",
-                "summary": "Debt obligations could harm business",
-                "quote": "Our debt obligations could adversely affect our business and financial condition."
-              },
-              {
-                "category": "macro_fx",
-                "summary": "Currency fluctuations could harm results",
-                "quote": "Our results of operations could be materially adversely affected by fluctuations in foreign currency exchange rates."
-              },
-              {
-                "category": "margin_pressure",
-                "summary": "Higher subcontractor costs reduced gross margin",
-                "quote": "The decrease in gross margin was primarily due to higher subcontractor costs and the impact of our business optimization actions which reduced severance costs in gross margin during the first quarter of fiscal 2024."
-              },
-              {
-                "category": "pricing_pressure",
-                "summary": "Pricing pressure could harm profitability",
-                "quote": "Our profitability could materially suffer due to pricing pressure, if we are unable to remain competitive, if our cost-management strategies are unsuccessful or if we experience delivery inefficiencies or fail to satisfy certain agreed-upon targets or specific service levels."
-              }
-            ],
-            "unverified_flags_dropped": 0,
-            "non_flags_dropped": 7,
-            "pattern_flags": 0
-          },
           {
             "accession": "0001467373-25-000100",
             "form": "10-Q",
@@ -9735,11 +9689,58 @@
             "unverified_flags_dropped": 0,
             "non_flags_dropped": 6,
             "pattern_flags": 1
+          },
+          {
+            "accession": "0001467373-26-000057",
+            "form": "10-Q",
+            "filed": "2026-12-17",
+            "period_end": "2026-11-30",
+            "analyzed_at": "2026-12-17T13:02:40+00:00",
+            "model": "llama3.2:3b",
+            "prompt_version": "v2",
+            "status": "ok",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
+            "mda_chars": 37929,
+            "chars_analyzed": 24120,
+            "tone": "neutral",
+            "tone_score": -0.029,
+            "tone_rationale": "Management discusses various investing and financing activities, but does not express a clear tone of confidence or caution.",
+            "red_flags": [
+              {
+                "category": "pricing_pressure",
+                "summary": "Pricing pressure",
+                "quote": "Our profitability could materially suffer due to pricing pressure, if we are unable to remain competitive, if our cost-management strategies are unsuccessful or if we experience delivery inefficiencies or fail to satisfy certain agreed-upon targets or specific service levels."
+              },
+              {
+                "category": "regulatory_legal",
+                "summary": "Tax changes",
+                "quote": "Changes in our level of taxes, as well as audits, investigations and tax proceedings, or changes in tax laws or in their interpretation or enforcement, could have a material adverse effect on our effective tax rate, results of operations, cash flows and financial condition."
+              }
+            ],
+            "unverified_flags_dropped": 0,
+            "non_flags_dropped": 18,
+            "pattern_flags": 0
           }
         ]
       },
-      "qualitative_as_of": "2026-10-16T12:59:35+00:00",
+      "qualitative_as_of": "2026-12-17T13:09:08+00:00",
       "recent_filings": [
+        {
+          "form": "10-Q",
+          "filed": "2026-12-17",
+          "accession": "0001467373-26-000057",
+          "items": [],
+          "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm"
+        },
+        {
+          "form": "8-K",
+          "filed": "2026-12-17",
+          "accession": "0001467373-26-000056",
+          "items": [
+            "Results of operations"
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/acn-20261217.htm"
+        },
         {
           "form": "8-K",
           "filed": "2026-12-07",
@@ -9807,67 +9808,41 @@
             "Results of operations"
           ],
           "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000031/acn-20260618.htm"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-04-24",
-          "accession": "0001467373-26-000019",
-          "items": [
-            "Material agreement",
-            "Item 1.02",
-            "Item 2.03"
-          ],
-          "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000019/acn-20260422.htm"
-        },
-        {
-          "form": "10-Q",
-          "filed": "2026-03-19",
-          "accession": "0001467373-26-000014",
-          "items": [],
-          "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000014/acn-20260228.htm"
         }
       ],
       "score": {
-        "composite": 58.3,
+        "composite": 52.6,
         "rating": "Hold",
-        "rationale": "Hold \u2014 margin improving but margin pressure flagged 8 filings running.",
+        "rationale": "Hold \u2014 low leverage but pricing pressure flagged 2 filings running.",
         "quant": {
-          "score": 58.7,
-          "raw": 58.65336999999998,
+          "score": 52.6,
+          "raw": 52.58185999999999,
           "parts": {
-            "revenue_growth": 48.3,
-            "net_margin": 58.8,
-            "liquidity": 65.6,
-            "leverage": 71.4
+            "revenue_growth": 39.8,
+            "net_margin": 55.8,
+            "liquidity": 52.8,
+            "leverage": 69.9
           },
           "missing": [],
           "negative_equity": false
         },
         "qualitative": {
-          "score": 57.5,
-          "raw": 57.5,
+          "score": 52.5,
+          "raw": 52.5,
           "parts": {
-            "tone": 75.0,
-            "red_flags": 40.0
+            "tone": 35.0,
+            "red_flags": 70.0
           },
-          "tone": "bullish",
-          "tone_shift": 0,
+          "tone": "neutral",
+          "tone_shift": -1,
           "consecutive_bearish": 0,
           "flags": [
             {
-              "category": "demand_weakness",
-              "consecutive_filings": 1
-            },
-            {
-              "category": "margin_pressure",
-              "consecutive_filings": 8
-            },
-            {
-              "category": "other",
-              "consecutive_filings": 1
-            },
-            {
               "category": "pricing_pressure",
+              "consecutive_filings": 2
+            },
+            {
+              "category": "regulatory_legal",
               "consecutive_filings": 1
             }
           ]
@@ -9876,11 +9851,11 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
-          "filing": "0001467373-26-000049",
-          "analyzed_at": "2026-10-16T12:54:29+00:00",
-          "fundamentals_as_of": "2026-10-16T12:54:29+00:00"
+          "filing": "0001467373-26-000057",
+          "analyzed_at": "2026-12-17T13:02:40+00:00",
+          "fundamentals_as_of": "2026-12-17T13:02:40+00:00"
         }
       },
       "rating_history": [
@@ -10453,7 +10428,7 @@
           "quant": 0.7,
           "qualitative": 0.3
         },
-        "scored_at": "2026-12-17T05:54:24+00:00",
+        "scored_at": "2026-12-17T13:09:12+00:00",
         "basis": {
           "filing": "0001645590-26-000100",
           "analyzed_at": "2026-12-14T14:03:20+00:00",

@@ -5014,14 +5014,86 @@
         "kind": "outlook",
         "statements": [
           {
-            "accession": "0001467373-24-000278",
-            "form": "10-K",
-            "filed": "2024-10-10",
-            "period_end": "2024-08-31",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737324000278/acn-20240831.htm",
-            "quote": "Assuming that exchange rates stay within recent ranges, we estimate that our fiscal 2025 revenue growth in U.S. dollars will be approximately 1.5% higher than our revenue growth in local currency.",
+            "accession": "0001467373-24-000352",
+            "form": "10-Q",
+            "filed": "2024-12-19",
+            "period_end": "2024-11-30",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737324000352/acn-20241130.htm",
+            "quote": "We intend to continue to use a significant portion of cash generated from operations for share repurchases during the remainder of fiscal 2025.",
             "change": "original"
           },
+          {
+            "accession": "0001467373-25-000100",
+            "form": "10-Q",
+            "filed": "2025-03-20",
+            "period_end": "2025-02-28",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737325000100/acn-20250228.htm",
+            "quote": "We intend to continue to use a significant portion of cash generated from operations for share repurchases during the remainder of fiscal 2025.",
+            "change": "same"
+          },
+          {
+            "accession": "0001467373-25-000169",
+            "form": "10-Q",
+            "filed": "2025-06-20",
+            "period_end": "2025-05-31",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737325000169/acn-20250531.htm",
+            "quote": "We intend to continue to use a significant portion of cash generated from operations for share repurchases during the remainder of fiscal 2025.",
+            "change": "same"
+          },
+          {
+            "accession": "0001467373-25-000217",
+            "form": "10-K",
+            "filed": "2025-10-10",
+            "period_end": "2025-08-31",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737325000217/acn-20250831.htm",
+            "quote": "We intend to continue to use a significant portion of cash generated from operations for share repurchases during fiscal 2026.",
+            "change": "rolled_forward"
+          },
+          {
+            "accession": "0001467373-25-000222",
+            "form": "10-Q",
+            "filed": "2025-12-18",
+            "period_end": "2025-11-30",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737325000222/acn-20251130.htm",
+            "quote": "We intend to continue to use a significant portion of cash generated from operations for share repurchases during the remainder of fiscal 2026.",
+            "change": "reworded"
+          },
+          {
+            "accession": "0001467373-26-000014",
+            "form": "10-Q",
+            "filed": "2026-03-19",
+            "period_end": "2026-02-28",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000014/acn-20260228.htm",
+            "quote": "We intend to continue to use a significant portion of cash generated from operations for share repurchases during the remainder of fiscal 2026.",
+            "change": "same"
+          },
+          {
+            "accession": "0001467373-26-000032",
+            "form": "10-Q",
+            "filed": "2026-06-18",
+            "period_end": "2026-05-31",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000032/acn-20260531.htm",
+            "quote": "We intend to continue to use a portion of cash generated from operations for share repurchases during the remainder of fiscal 2026.",
+            "change": "reworded"
+          },
+          {
+            "accession": "0001467373-26-000049",
+            "form": "10-K",
+            "filed": "2026-10-16",
+            "period_end": "2026-08-31",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
+            "quote": "We intend to continue to use a significant portion of cash generated from operations for share repurchases during fiscal 2027.",
+            "change": "rolled_forward"
+          }
+        ],
+        "id": "c2",
+        "first_seen": "2024-12-19",
+        "last_seen": "2026-10-16",
+        "status": "unchanged"
+      },
+      {
+        "kind": "outlook",
+        "statements": [
           {
             "accession": "0001467373-24-000352",
             "form": "10-Q",
@@ -5029,45 +5101,7 @@
             "period_end": "2024-11-30",
             "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737324000352/acn-20241130.htm",
             "quote": "Assuming that exchange rates stay within recent ranges for the remainder of fiscal 2025, we estimate that our full fiscal 2025 revenue growth in U.S. dollars will be approximately 0.5% lower than our revenue growth in local currency.",
-            "change": "revised",
-            "diff": [
-              [
-                "=",
-                "Assuming that exchange rates stay within recent"
-              ],
-              [
-                "-",
-                "ranges,"
-              ],
-              [
-                "+",
-                "ranges for the remainder of fiscal 2025,"
-              ],
-              [
-                "=",
-                "we estimate that our"
-              ],
-              [
-                "+",
-                "full"
-              ],
-              [
-                "=",
-                "fiscal 2025 revenue growth in U.S. dollars will be approximately"
-              ],
-              [
-                "-",
-                "1.5% higher"
-              ],
-              [
-                "+",
-                "0.5% lower"
-              ],
-              [
-                "=",
-                "than our revenue growth in local currency."
-              ]
-            ]
+            "change": "original"
           },
           {
             "accession": "0001467373-25-000100",
@@ -5192,90 +5226,9 @@
           }
         ],
         "id": "c1",
-        "first_seen": "2024-10-10",
+        "first_seen": "2024-12-19",
         "last_seen": "2026-06-18",
-        "status": "revised"
-      },
-      {
-        "kind": "outlook",
-        "statements": [
-          {
-            "accession": "0001467373-24-000278",
-            "form": "10-K",
-            "filed": "2024-10-10",
-            "period_end": "2024-08-31",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737324000278/acn-20240831.htm",
-            "quote": "We intend to continue to use a significant portion of cash generated from operations for share repurchases during fiscal 2025.",
-            "change": "original"
-          },
-          {
-            "accession": "0001467373-24-000352",
-            "form": "10-Q",
-            "filed": "2024-12-19",
-            "period_end": "2024-11-30",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737324000352/acn-20241130.htm",
-            "quote": "We intend to continue to use a significant portion of cash generated from operations for share repurchases during the remainder of fiscal 2025.",
-            "change": "reworded"
-          },
-          {
-            "accession": "0001467373-25-000100",
-            "form": "10-Q",
-            "filed": "2025-03-20",
-            "period_end": "2025-02-28",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737325000100/acn-20250228.htm",
-            "quote": "We intend to continue to use a significant portion of cash generated from operations for share repurchases during the remainder of fiscal 2025.",
-            "change": "same"
-          },
-          {
-            "accession": "0001467373-25-000169",
-            "form": "10-Q",
-            "filed": "2025-06-20",
-            "period_end": "2025-05-31",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737325000169/acn-20250531.htm",
-            "quote": "We intend to continue to use a significant portion of cash generated from operations for share repurchases during the remainder of fiscal 2025.",
-            "change": "same"
-          },
-          {
-            "accession": "0001467373-25-000217",
-            "form": "10-K",
-            "filed": "2025-10-10",
-            "period_end": "2025-08-31",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737325000217/acn-20250831.htm",
-            "quote": "We intend to continue to use a significant portion of cash generated from operations for share repurchases during fiscal 2026.",
-            "change": "rolled_forward"
-          },
-          {
-            "accession": "0001467373-25-000222",
-            "form": "10-Q",
-            "filed": "2025-12-18",
-            "period_end": "2025-11-30",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737325000222/acn-20251130.htm",
-            "quote": "We intend to continue to use a significant portion of cash generated from operations for share repurchases during the remainder of fiscal 2026.",
-            "change": "reworded"
-          },
-          {
-            "accession": "0001467373-26-000014",
-            "form": "10-Q",
-            "filed": "2026-03-19",
-            "period_end": "2026-02-28",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000014/acn-20260228.htm",
-            "quote": "We intend to continue to use a significant portion of cash generated from operations for share repurchases during the remainder of fiscal 2026.",
-            "change": "same"
-          },
-          {
-            "accession": "0001467373-26-000032",
-            "form": "10-Q",
-            "filed": "2026-06-18",
-            "period_end": "2026-05-31",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000032/acn-20260531.htm",
-            "quote": "We intend to continue to use a portion of cash generated from operations for share repurchases during the remainder of fiscal 2026.",
-            "change": "reworded"
-          }
-        ],
-        "id": "c2",
-        "first_seen": "2024-10-10",
-        "last_seen": "2026-06-18",
-        "status": "unchanged"
+        "status": "not_repeated"
       }
     ],
     "HPE": [
@@ -5542,7 +5495,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-17T05:54:24+00:00",
+  "generated_at": "2026-12-17T13:09:12+00:00",
   "quality": {
     "checked": "first build, by hand",
     "revised": {
