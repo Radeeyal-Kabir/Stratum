@@ -1,26 +1,26 @@
 {
   "ticker": "AVGO",
-  "generated_at": "2026-10-01T17:15:37+00:00",
+  "generated_at": "2026-12-17T05:54:21+00:00",
   "previous": {
-    "accession": "0001730168-26-000054",
-    "form": "10-Q",
-    "filed": "2026-06-09",
-    "period_end": "2026-05-03",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000054/avgo-20260503.htm"
+    "accession": "0001730168-25-000121",
+    "form": "10-K",
+    "filed": "2025-12-18",
+    "period_end": "2025-11-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
   },
   "current": {
-    "accession": "0001730168-26-000080",
-    "form": "10-Q",
-    "filed": "2026-09-10",
-    "period_end": "2026-08-02",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+    "accession": "0001730168-26-000094",
+    "form": "10-K",
+    "filed": "2026-12-16",
+    "period_end": "2026-11-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
   },
   "counts": {
-    "unchanged": 9,
-    "figures": 3,
-    "revised": 31,
-    "added": 13,
-    "removed": 3,
+    "unchanged": 18,
+    "figures": 4,
+    "revised": 35,
+    "added": 24,
+    "removed": 31,
     "boilerplate": 1
   },
   "items": [
@@ -28,412 +28,41 @@
       "kind": "added",
       "topics": [
         "demand",
-        "margins",
-        "liquidity",
-        "capacity"
-      ],
-      "key": true,
-      "changed_words": 162,
-      "text": "We established the AI XPV platform with certain sophisticated financial partners to enable more than 20 gigawatts in compute capacity using our custom AI accelerators or XPUs and networking solutions customized for the leading frontier AI labs through 2028. The AI XPV platform provides for future deployments of XPU-based compute capacity and networking that enable frontier model training and inference. The AI XPV platform bridges the gap between the current cash flows of the leading frontier AI labs and significant upfront investments required for their businesses. Through the AI XPV platform, the financial partners fund and we provide the technology to the leading frontier AI labs to allow them to deploy AI infrastructure at a scale that meets their increasing demand. Where necessary, we may provide residual value guarantees, which are contingent liabilities we believe would have a low probability of occurring, supported by the strong profitability trajectory of the leading frontier AI labs and the sustaining value of the underlying assets."
-    },
-    {
-      "kind": "added",
-      "topics": [
-        "capacity"
-      ],
-      "key": true,
-      "changed_words": 79,
-      "text": "In June 2026, we launched the AI XPV platform with an initial tranche of $35 billion led by a financial partner to facilitate the deployment of more than 1 gigawatt of compute infrastructure for our customer. Pursuant to the AI XPV platform, we arranged for the financial partner to take on certain agreements to purchase AI racks based on custom AI accelerators designed by us and the related lease agreements with a customer that enable access to compute capacity."
-    },
-    {
-      "kind": "revised",
-      "topics": [
         "liquidity"
       ],
       "key": true,
-      "changed_words": 71,
-      "diff": [
-        [
-          "=",
-          "Interest expense. Interest expense was"
-        ],
-        [
-          "-",
-          "$776"
-        ],
-        [
-          "+",
-          "$778"
-        ],
-        [
-          "=",
-          "million and"
-        ],
-        [
-          "-",
-          "$769"
-        ],
-        [
-          "+",
-          "$807"
-        ],
-        [
-          "=",
-          "million for the fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026 and"
-        ],
-        [
-          "-",
-          "May 4,"
-        ],
-        [
-          "+",
-          "August 3, 2025, respectively, and $2,355 million and $2,449 million for the three fiscal quarters ended August 2, 2026 and August 3,"
-        ],
-        [
-          "=",
-          "2025, respectively. The"
-        ],
-        [
-          "-",
-          "increase was"
-        ],
-        [
-          "+",
-          "decreases were primarily"
-        ],
-        [
-          "=",
-          "due to a"
-        ],
-        [
-          "-",
-          "loss on debt extinguishment. Interest expense was $1,577 million and $1,642 million for the two fiscal quarters ended May 3, 2026 and May 4, 2025, respectively. The decrease was primarily due to an overall"
-        ],
-        [
-          "=",
-          "reduction in outstanding debt balances and debt refinancing activities."
-        ]
-      ],
-      "similarity": 0.77
+      "changed_words": 66,
+      "text": "We see unprecedented demand for our custom AI accelerators or XPUs and AI networking solutions from our customers due to the demand for AI compute. However, deploying AI infrastructure to meet this demand requires our customers to access significant capital. We have entered into arrangements to help bridge the gap between the current cash flows of our customers and significant upfront investments required for their businesses."
     },
     {
-      "kind": "revised",
+      "kind": "removed",
+      "topics": [
+        "guidance",
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 92,
+      "text": "Many countries have enacted or are in the process of enacting a global minimum tax, some of which became effective for us starting in our fiscal year 2025 and, more importantly, the enactment in Singapore will become effective in our fiscal year ending November 1, 2026 (\u201cfiscal year 2026\u201d). While the tax did not have a material impact on our fiscal year 2025 consolidated results of operations, we expect a material impact from the enactment of these laws on our consolidated results of operations and cash flows for our fiscal year 2026."
+    },
+    {
+      "kind": "removed",
       "topics": [
         "liquidity",
         "capacity"
       ],
       "key": true,
-      "changed_words": 163,
-      "diff": [
-        [
-          "=",
-          "From time to time, we engage in discussions with third parties regarding potential acquisitions of, or investments in, businesses, technologies and product lines. Any such transaction, or evaluation of potential transactions, could require significant use of our cash and cash equivalents, or"
-        ],
-        [
-          "-",
-          "require us"
-        ],
-        [
-          "+",
-          "we may elect"
-        ],
-        [
-          "=",
-          "to"
-        ],
-        [
-          "-",
-          "increase our borrowings"
-        ],
-        [
-          "+",
-          "issue additional debt or equity securities"
-        ],
-        [
-          "=",
-          "to fund such transactions. If we do not have sufficient cash to fund our operations or finance growth opportunities, including acquisitions, expansions of new business strategies and models, or unanticipated capital expenditures, our business and financial condition could suffer. In addition, we"
-        ],
-        [
-          "+",
-          "have provided a backstop and"
-        ],
-        [
-          "=",
-          "may"
-        ],
-        [
-          "-",
-          "agree"
-        ],
-        [
-          "+",
-          "continue"
-        ],
-        [
-          "=",
-          "to"
-        ],
-        [
-          "-",
-          "financial obligations, including backstops, or increase"
-        ],
-        [
-          "+",
-          "enter into similar financing arrangements, which increases"
-        ],
-        [
-          "=",
-          "our exposure to"
-        ],
-        [
-          "+",
-          "counterparty"
-        ],
-        [
-          "=",
-          "credit"
-        ],
-        [
-          "-",
-          "or customer default risks to support our strategic initiatives or other corporate purposes. In such circumstances, we may seek to obtain new debt or equity financing. However, we cannot assure you that such additional financing will be available on terms acceptable to us or at all. Our ability to service our outstanding indebtedness and any other indebtedness we may incur will depend on our ability to generate cash in the future. We may also elect to issue additional debt or equity securities for reasons other than those specified above. From time to time, we manage our indebtedness through financings, redemptions, repayments, exchanges, tender offers and other transactions. Such transactions will depend on prevailing market conditions, our liquidity requirements, the terms of indentures, contractual restrictions and other factors."
-        ],
-        [
-          "+",
-          "risk."
-        ]
-      ],
-      "similarity": 0.53
+      "changed_words": 194,
+      "text": "From time to time, we engage in discussions with third parties regarding potential acquisitions of, or investments in, businesses, technologies and product lines. Any such transaction, or evaluation of potential transactions, could require significant use of our cash and cash equivalents, or require us to increase our borrowings to fund such transactions. If we do not have sufficient cash to fund our operations or finance growth opportunities, including acquisitions, or unanticipated capital expenditures, our business and financial condition could suffer. In such circumstances, we may seek to obtain new debt or equity financing. However, we cannot assure you that such additional financing will be available on terms acceptable to us or at all. Our ability to service our outstanding indebtedness and any other indebtedness we may incur will depend on our ability to generate cash in the future. We may also elect to issue additional debt or equity securities for reasons other than those specified above. From time to time, we manage our indebtedness through financings, redemptions, repayments, exchanges, tender offers, and other transactions. Such transactions will depend on prevailing market conditions, our liquidity requirements, the terms of indentures, contractual restrictions and other factors."
     },
     {
       "kind": "added",
       "topics": [
-        "liquidity"
+        "liquidity",
+        "capacity"
       ],
       "key": true,
-      "changed_words": 80,
-      "text": "At times we manage our indebtedness through financings, redemptions, repayments, exchanges, tender offers and other transactions. Such transactions will depend on prevailing market conditions, our liquidity requirements, the terms of indentures, contractual restrictions and other factors. We cannot assure you that such additional financing will be available on terms acceptable to us or at all. Our ability to service our outstanding indebtedness and any other indebtedness we may incur will depend on our ability to generate cash in the future."
-    },
-    {
-      "kind": "added",
-      "topics": [
-        "demand"
-      ],
-      "key": true,
-      "changed_words": 46,
-      "text": "We see unprecedented demand for our custom AI accelerators or XPUs and AI networking solutions from our customers, including the leading frontier AI labs, due to the demand for AI compute. However, deploying AI infrastructure to meet this demand requires our customers to access significant capital."
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "liquidity"
-      ],
-      "key": true,
-      "changed_words": 23,
-      "diff": [
-        [
-          "=",
-          "Cash flows from financing activities primarily consist of proceeds and payments related to our borrowings, dividend payments, authorized stock repurchases, and employee withholding tax payments related to net settled equity awards. The"
-        ],
-        [
-          "-",
-          "$2,743"
-        ],
-        [
-          "+",
-          "$5,466"
-        ],
-        [
-          "=",
-          "million increase in cash used in financing activities during the"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026 compared to the prior year fiscal period was primarily due to a $6,000 million increase in stock"
-        ],
-        [
-          "-",
-          "repurchases,"
-        ],
-        [
-          "+",
-          "repurchases and a $2,397 million increase in debt payments, net of issuances,"
-        ],
-        [
-          "=",
-          "offset in part by"
-        ],
-        [
-          "-",
-          "$3,802"
-        ],
-        [
-          "+",
-          "$3,860"
-        ],
-        [
-          "=",
-          "million of employee withholding tax payments related to net settled equity awards in the prior year fiscal period."
-        ]
-      ],
-      "similarity": 0.92
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "liquidity"
-      ],
-      "key": true,
-      "changed_words": 22,
-      "diff": [
-        [
-          "=",
-          "We believe that our cash and cash equivalents on hand, cash flows from operations and our revolving credit facility will provide sufficient liquidity to operate our business and fund our current obligations for at least the next 12 months. For additional information regarding our cash requirement from indebtedness, contractual commitments and backstops, see Note 6."
-        ],
-        [
-          "-",
-          "\u201cBorrowings,\u201d"
-        ],
-        [
-          "+",
-          "\u201cBorrowings\u201d and"
-        ],
-        [
-          "=",
-          "Note 10. \u201cCommitments and Contingencies\u201d"
-        ],
-        [
-          "-",
-          "and Note 11. \u201cSubsequent Events\u201d"
-        ],
-        [
-          "=",
-          "in Part I, Item 1 of this Form"
-        ],
-        [
-          "-",
-          "10-Q, as well as our disclosure in Part II, Item 5 of this Form"
-        ],
-        [
-          "=",
-          "10-Q."
-        ]
-      ],
-      "similarity": 0.86
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "liquidity"
-      ],
-      "key": true,
-      "changed_words": 18,
-      "diff": [
-        [
-          "=",
-          "\u2022Cash and cash equivalents increased to"
-        ],
-        [
-          "-",
-          "$19,628"
-        ],
-        [
-          "+",
-          "$23,975"
-        ],
-        [
-          "=",
-          "million at"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026 from $16,178 million at November 2, 2025, primarily due to"
-        ],
-        [
-          "-",
-          "$18,753"
-        ],
-        [
-          "+",
-          "$32,950"
-        ],
-        [
-          "=",
-          "million in net cash provided by operating activities, offset in part by"
-        ],
-        [
-          "+",
-          "$9,281 million of dividend payments,"
-        ],
-        [
-          "=",
-          "$8,450 million of stock repurchases and"
-        ],
-        [
-          "-",
-          "$6,178"
-        ],
-        [
-          "+",
-          "$6,054"
-        ],
-        [
-          "=",
-          "million of"
-        ],
-        [
-          "-",
-          "dividend"
-        ],
-        [
-          "+",
-          "net debt"
-        ],
-        [
-          "=",
-          "payments."
-        ]
-      ],
-      "similarity": 0.91
+      "changed_words": 65,
+      "text": "From time to time, we engage in discussions with third parties regarding potential acquisitions of, or investments in, businesses, technologies and product lines. Additionally, we incur capital expenditures and research and development expenses to support our product development and production. These activities could require use of our cash and cash equivalents, or we may elect to issue additional debt or equity securities to fund transactions."
     },
     {
       "kind": "revised",
@@ -446,224 +75,70 @@
       "diff": [
         [
           "=",
-          "Cash flows from investing activities primarily consist of capital"
-        ],
-        [
-          "-",
-          "expenditures and"
+          "\u2022Cash and cash equivalents increased to"
         ],
         [
           "+",
-          "expenditures,"
+          "$28,624 million at November 1, 2026 from"
         ],
         [
           "=",
-          "proceeds and payments related to"
+          "$16,178 million at November 2, 2025"
         ],
         [
           "-",
-          "investments."
-        ],
-        [
-          "+",
-          "investments and divestitures."
+          "from $9,348 million at November 3, 2024"
         ],
         [
           "=",
-          "The"
-        ],
-        [
-          "+",
-          "$1,223 million increase in"
-        ],
-        [
-          "=",
-          "cash"
+          "primarily due to"
         ],
         [
           "-",
-          "flows from"
+          "$27,537"
         ],
         [
           "+",
-          "used in"
+          "$47,239"
         ],
         [
           "=",
-          "investing activities during the"
+          "million in net cash provided by operating activities, partially offset by"
         ],
         [
           "-",
-          "two"
+          "$11,142"
         ],
         [
           "+",
-          "three"
+          "$12,390"
         ],
         [
           "=",
-          "fiscal quarters ended"
+          "million of dividend payments,"
         ],
         [
           "-",
-          "May 3,"
+          "$3,860"
         ],
         [
           "+",
-          "August 2,"
+          "$8,450 million of stock repurchases, $8,306 million of net debt payments, $3,971 million in investing activities, primarily capital expenditures and purchases of short-term investments, and $1,843"
         ],
         [
           "=",
-          "2026"
+          "million of employee withholding tax payments related to net settled equity"
         ],
         [
           "-",
-          "were relatively flat"
-        ],
-        [
-          "=",
-          "compared to the prior year fiscal period"
-        ],
-        [
-          "-",
-          "as"
+          "awards, $2,812 million of net repayments of borrowings, and $2,450 million of common stock repurchases."
         ],
         [
           "+",
-          "was due to"
-        ],
-        [
-          "=",
-          "higher capital expenditures"
-        ],
-        [
-          "-",
-          "in the current year fiscal period was substantially offset by"
-        ],
-        [
-          "+",
-          "and"
-        ],
-        [
-          "=",
-          "an increase in net"
-        ],
-        [
-          "-",
-          "proceeds from investments compared to the"
-        ],
-        [
-          "+",
-          "purchases of short-term investments. The"
-        ],
-        [
-          "=",
-          "prior year fiscal"
-        ],
-        [
-          "-",
-          "period."
-        ],
-        [
-          "+",
-          "period also included proceeds from a sale of a business."
+          "awards."
         ]
       ],
-      "similarity": 0.61
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "demand"
-      ],
-      "key": true,
-      "changed_words": 48,
-      "diff": [
-        [
-          "=",
-          "Net revenue from our infrastructure software segment increased in the fiscal quarter and"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026 compared to the prior year fiscal periods primarily due to strong demand for our VMware Cloud Foundation (\u201cVCF\u201d)"
-        ],
-        [
-          "-",
-          "product."
-        ],
-        [
-          "+",
-          "product, including additional license revenue recognized on contracts where customers do not have the right to terminate. As of the fiscal quarter ended August 2, 2026, we no longer have termination for convenience provisions for the majority of new software contracts."
-        ]
-      ],
-      "similarity": 0.62
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "demand"
-      ],
-      "key": true,
-      "changed_words": 48,
-      "diff": [
-        [
-          "=",
-          "Higher operating income from our infrastructure software segment in the fiscal quarter and"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026 compared to the prior year fiscal periods was primarily due to strong demand for our VCF"
-        ],
-        [
-          "-",
-          "product."
-        ],
-        [
-          "+",
-          "product, including additional license revenue recognized on contracts where customers do not have the right to terminate. As of the fiscal quarter ended August 2, 2026, we no longer have termination for convenience provisions for the majority of new software contracts."
-        ]
-      ],
-      "similarity": 0.61
+      "similarity": 0.7
     },
     {
       "kind": "revised",
@@ -672,324 +147,250 @@
         "margins"
       ],
       "key": true,
-      "changed_words": 28,
+      "changed_words": 49,
       "diff": [
         [
-          "=",
-          "Gross margin was"
-        ],
-        [
           "-",
-          "$15,415"
+          "Net revenue"
         ],
         [
           "+",
-          "$20,456"
+          "Operating income"
         ],
         [
           "=",
-          "million for the fiscal quarter ended"
+          "from our semiconductor solutions segment increased due to strong demand for our networking solutions, primarily custom AI accelerators and AI networking products."
         ],
         [
           "-",
-          "May 3,"
+          "Net revenue"
         ],
         [
           "+",
-          "August 2,"
+          "Operating margin"
         ],
         [
           "=",
-          "2026 compared to"
+          "from our"
         ],
         [
           "-",
-          "$10,197"
+          "infrastructure software"
         ],
         [
           "+",
-          "$10,703"
+          "semiconductor solutions"
         ],
         [
           "=",
-          "million for the fiscal quarter ended"
+          "segment increased"
         ],
         [
           "-",
-          "May 4,"
+          "primarily due to strong demand for our VCF product, including license"
         ],
         [
           "+",
-          "August 3,"
+          "as"
         ],
         [
           "=",
-          "2025 and"
+          "revenue"
         ],
         [
           "-",
-          "$28,572"
+          "recognized on contracts where customers do not have"
         ],
         [
           "+",
-          "$49,028"
+          "growth outpaced"
         ],
         [
           "=",
-          "million for the"
+          "the"
         ],
         [
           "-",
-          "two"
+          "right to terminate and the transition to a subscription license model."
         ],
         [
           "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026 compared to"
-        ],
-        [
-          "-",
-          "$20,342"
-        ],
-        [
-          "+",
-          "$31,045"
-        ],
-        [
-          "=",
-          "million for the"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 4,"
-        ],
-        [
-          "+",
-          "August 3,"
-        ],
-        [
-          "=",
-          "2025. The increases were primarily due to strong product demand for our AI-related semiconductor solutions."
+          "increase in operating expenses."
         ]
       ],
-      "similarity": 0.96
+      "similarity": 0.53
     },
     {
-      "kind": "revised",
-      "topics": [
-        "capacity"
-      ],
-      "key": true,
-      "changed_words": 27,
-      "diff": [
-        [
-          "=",
-          "We are subject to risks and exposures from evolving macroeconomic conditions, including uncertainty and volatility in financial markets, geopolitical events, supply constraints, efforts of governments to stimulate or stabilize the economy and other unfavorable changes in economic conditions, as well as an increase in trade tensions and related tariffs with U.S. trading partners. While difficult to isolate and quantify, these risks and exposures may cause our net revenue to fluctuate"
-        ],
-        [
-          "-",
-          "significantly and disrupt supply chain operations, and we continuously monitor the broader impacts of these circumstances on our business, our supply chain and our results of operations."
-        ]
-      ],
-      "similarity": 0.84
-    },
-    {
-      "kind": "revised",
+      "kind": "added",
       "topics": [
         "guidance",
         "demand"
       ],
       "key": true,
-      "changed_words": 22,
-      "diff": [
-        [
-          "=",
-          "We believe aggregate sales to our top five end customers, through all channels, accounted for approximately"
-        ],
-        [
-          "-",
-          "45%"
-        ],
-        [
-          "+",
-          "55% and 50%"
-        ],
-        [
-          "=",
-          "of our net revenue for"
-        ],
-        [
-          "-",
-          "each of"
-        ],
-        [
-          "=",
-          "the fiscal quarter and"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 3, 2026"
-        ],
-        [
-          "+",
-          "August 2, 2026, respectively,"
-        ],
-        [
-          "=",
-          "and"
-        ],
-        [
-          "+",
-          "approximately"
-        ],
-        [
-          "=",
-          "40% of our net revenue for each of the fiscal quarter and"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 4,"
-        ],
-        [
-          "+",
-          "August 3,"
-        ],
-        [
-          "=",
-          "2025. We expect to continue to experience significant customer concentration in future periods. The loss of, or significant decrease in demand from, any of our top five end customers could have a material adverse effect on our business, results of operations and financial condition."
-        ]
+      "changed_words": 26,
+      "text": "\u2022Inventory increased to $5,733 million at November 1, 2026 from $2,270 million at November 2, 2025 primarily to support higher expected shipments for AI-related semiconductor solutions."
+    },
+    {
+      "kind": "added",
+      "topics": [
+        "demand"
       ],
-      "similarity": 0.94
+      "key": true,
+      "changed_words": 84,
+      "text": "Our business has been affected, and is likely to continue to be affected, by a gain or loss of significant customers, the timing of customer orders and deployments, as well as the broader trajectory of the AI market, specifically demand for AI-related products and solutions and the pace of customer and end-user adoption of both our solutions and our customers' products incorporating our solutions. We continuously monitor the broader impacts of these factors on our business, our supply chain and our results of operations."
+    },
+    {
+      "kind": "added",
+      "topics": [
+        "demand"
+      ],
+      "key": true,
+      "changed_words": 87,
+      "text": "In these arrangements, financial partners fund, and we provide the technology to our customers to allow them to deploy AI infrastructure at a scale that meets their increasing demand. We have provided residual value guarantees (\u201cRVGs\u201d), which are contingent liabilities we believe would have a low probability of being triggered because they are supported by the revenue of our customers and the sustaining value of the underlying assets. Refer to Note 14. \u201cCommitments and Contingencies\u201d in Part II, Item 8 of this Annual Report on Form 10-K."
     },
     {
       "kind": "revised",
       "topics": [
-        "margins"
+        "guidance"
       ],
       "key": true,
-      "changed_words": 19,
+      "changed_words": 104,
       "diff": [
         [
           "=",
-          "As a percentage of net revenue, gross margin was 69% for each of the fiscal quarter and"
+          "Distributors and original equipment"
         ],
         [
           "-",
-          "two"
+          "manufacturers (\u201cOEMs\u201d),"
         ],
         [
           "+",
-          "three"
+          "manufacturers,"
         ],
         [
           "=",
-          "fiscal quarters ended"
+          "or their contract manufacturers, typically account for the substantial majority of our semiconductor sales."
         ],
         [
           "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
+          "To serve customers around the world, we have strategically developed relationships with large global electronic component distributors, complemented by a number of regional distributors with customer relationships based on their respective product ranges. We have established strong relationships with leading OEM customers across multiple target markets. Our direct sales force focuses on supporting our large OEM customers and has specialized product and service knowledge that enables us to sell specific offerings at key levels throughout a customer\u2019s organization."
         ],
         [
           "=",
-          "2026,"
-        ],
-        [
-          "+",
-          "and 67%"
-        ],
-        [
-          "=",
-          "and 68% for"
+          "Certain customers require us to contract with them directly and with specified intermediaries, such as contract manufacturers. Many of our major customer relationships have been in place for many years and are often the result of years of collaborative product development."
         ],
         [
           "-",
-          "each of"
+          "This has enabled us to build our extensive IP portfolio and develop critical expertise regarding our customers\u2019 requirements, including substantial system-level knowledge."
         ],
         [
           "=",
-          "the fiscal quarter and"
+          "This collaboration has provided us with key insights into our customers' businesses and has enabled us to be more efficient and productive and to better serve our target markets and customers. We recognize revenue upon the delivery of our products to the distributors, which can cause our quarterly"
         ],
         [
           "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
+          "net"
         ],
         [
           "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 4, 2025."
-        ],
-        [
-          "+",
-          "August 3, 2025, respectively."
-        ],
-        [
-          "=",
-          "The increases were primarily due to the gross margin benefit from our net revenue growth, partially offset by a higher mix of semiconductor solutions net revenue, which has a lower gross margin than infrastructure software."
+          "revenue to fluctuate significantly. Such revenue is reduced for estimated returns and distributor allowances."
         ]
       ],
-      "similarity": 0.93
+      "similarity": 0.7
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "demand"
+      ],
+      "key": true,
+      "changed_words": 72,
+      "diff": [
+        [
+          "=",
+          "Although we recognize revenue for the majority of our products when title and control transfer in Penang, Malaysia, we disclose"
+        ],
+        [
+          "-",
+          "net"
+        ],
+        [
+          "=",
+          "revenue by country based primarily on the geographic shipment or delivery location specified by our distributors,"
+        ],
+        [
+          "-",
+          "OEMs,"
+        ],
+        [
+          "+",
+          "original equipment manufacturers,"
+        ],
+        [
+          "=",
+          "contract manufacturers, channel partners, or software customers."
+        ],
+        [
+          "-",
+          "In fiscal years 2025 and 2024, 17% and 20%, respectively, of our net revenue came from shipments or deliveries to China (including Hong Kong). However, the end customers for either our products or for the end products into which our products are incorporated, are frequently located in countries other than China (including Hong Kong). As a result, we believe that a substantially smaller percentage of our net"
+        ]
+      ],
+      "similarity": 0.55
+    },
+    {
+      "kind": "added",
+      "topics": [
+        "demand"
+      ],
+      "key": true,
+      "changed_words": 136,
+      "text": "In fiscal year 2026, 24%, 21%, and 14% of our revenue came from shipments or deliveries to Taiwan, Singapore and China (including Hong Kong), respectively. In fiscal year 2025, 10%, 17%, and 17% of our revenue came from shipments or deliveries to Taiwan, Singapore and China (including Hong Kong), respectively. However, the end customers for either our products or for the end products into which our products are incorporated, are frequently located in other countries. As a result, we believe a substantial majority of our products shipped or delivered to Taiwan, Singapore and China (including Hong Kong) are included in devices sold by our end customers in the United States and Europe. Refer to Note 13. \u201cSegment Information\u201d in Part II, Item 8 of this Annual Report on Form 10-K for additional geographic information for revenue."
+    },
+    {
+      "kind": "removed",
+      "topics": [
+        "margins"
+      ],
+      "key": true,
+      "changed_words": 61,
+      "text": "As a percentage of net revenue, gross margin was 68% and 63% of net revenue for the fiscal years 2025 and 2024, respectively. The increase was primarily due to higher revenue impact on margin and higher infrastructure software gross margin percentage, driven by an increase in license revenue and lower infrastructure software labor costs following our integration of the VMware business."
+    },
+    {
+      "kind": "removed",
+      "topics": [
+        "capacity"
+      ],
+      "key": true,
+      "changed_words": 148,
+      "text": "Provision for (benefit from) income taxes. On July 4, 2025, the United States enacted the One Big Beautiful Bill Act, which allows for the immediate expensing of domestic research and development costs and certain capital expenditures, and changes the United States taxation of profits derived from foreign operations. As a result, it is no longer more-likely-than-not that we are able to utilize our federal corporate alternative minimum tax (\u201cCAMT\u201d) credits, and we established a $1,321 million valuation allowance against our CAMT credit carryforwards and CAMT credits generated in the current fiscal year. Our policy is to not consider the impact of future years\u2019 CAMT in our valuation allowance assessment for regular deferred tax assets. Most of the provisions are effective beginning in our fiscal years ending November 1, 2026 or October 31, 2027, with the exception of immediate expensing of qualifying property being effective in fiscal year 2025."
+    },
+    {
+      "kind": "added",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 80,
+      "text": "At times, we manage our indebtedness through financings, redemptions, repayments, exchanges, tender offers and other transactions. Such transactions will depend on prevailing market conditions, our liquidity requirements, the terms of indentures, contractual restrictions and other factors. We cannot assure you that such additional financing will be available on terms acceptable to us or at all. Our ability to service our outstanding indebtedness and any other indebtedness we may incur will depend on our ability to generate cash in the future."
+    },
+    {
+      "kind": "removed",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 77,
+      "text": "Cash flows from operating activities consist of net income adjusted for certain non-cash and other items and changes in assets and liabilities. The $7,575 million increase in cash provided by operations during fiscal year 2025 compared to fiscal year 2024 was primarily due to $17,231 million higher net income, offset in part by $5,973 million lower non-cash adjustments for deferred taxes and other non-cash taxes, as well as $3,863 million from changes in operating assets and liabilities."
+    },
+    {
+      "kind": "added",
+      "topics": [
+        "demand"
+      ],
+      "key": true,
+      "changed_words": 110,
+      "text": "Our largest source of cash provided by operations is semiconductor solutions revenue primarily generated from sales of AI-related semiconductor solutions. We also generate cash from software license sales, maintenance and service fees. Our primary uses of cash from operating activities include payments for inventory purchases, employee compensation, income taxes and interest on our outstanding indebtedness. The $19,702 million increase in cash provided by operations during fiscal year 2026 compared to fiscal year 2025 was primarily due to an increase in cash received from customers driven by higher AI-related semiconductor solutions revenue, offset in part by an increase in payments to suppliers for inventory purchases to support an increase in shipments."
     },
     {
       "kind": "revised",
@@ -997,134 +398,205 @@
         "liquidity"
       ],
       "key": true,
-      "changed_words": 14,
+      "changed_words": 61,
       "diff": [
         [
           "=",
-          "Cash flows from operating activities consist of net income adjusted for certain non-cash and other items and changes in assets and liabilities. The"
-        ],
-        [
-          "-",
-          "$6,085"
+          "Cash flows from financing activities primarily consist of proceeds and payments related to our borrowings, dividend payments,"
         ],
         [
           "+",
-          "$13,116"
+          "authorized stock repurchases, and"
         ],
         [
           "=",
-          "million increase in cash provided by operations during the"
+          "employee withholding tax payments related to net settled equity"
         ],
         [
           "-",
-          "two"
+          "awards and authorized stock repurchases."
         ],
         [
           "+",
-          "three"
+          "awards."
         ],
         [
           "=",
-          "fiscal quarters ended"
+          "The"
         ],
         [
           "-",
-          "May 3,"
+          "$18,394"
         ],
         [
           "+",
-          "August 2,"
+          "$10,695"
         ],
         [
           "=",
-          "2026 compared to the prior year fiscal period was primarily due to"
+          "million increase in cash used in financing activities during fiscal year"
         ],
         [
           "-",
-          "$6,191"
+          "2025"
         ],
         [
           "+",
-          "$15,139"
+          "2026"
         ],
         [
           "=",
-          "million higher net income and"
+          "compared to fiscal year"
         ],
         [
           "-",
-          "$1,310"
+          "2024"
         ],
         [
           "+",
-          "$782"
+          "2025"
         ],
         [
           "=",
-          "million higher non-cash adjustments primarily from higher stock-based compensation, offset in part by"
+          "was primarily due to"
+        ],
+        [
+          "+",
+          "increases in stock repurchases, debt repayments,"
+        ],
+        [
+          "=",
+          "net"
         ],
         [
           "-",
-          "$1,416"
-        ],
-        [
-          "+",
-          "$2,805"
+          "proceeds from term loans issued in connection with the acquisition"
         ],
         [
           "=",
-          "million from changes in operating assets and liabilities."
+          "of"
+        ],
+        [
+          "-",
+          "VMware in fiscal year 2024, debt repayments"
+        ],
+        [
+          "+",
+          "issuances,"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "higher"
+        ],
+        [
+          "=",
+          "dividend"
+        ],
+        [
+          "-",
+          "payments in fiscal year 2025,"
+        ],
+        [
+          "+",
+          "payments,"
+        ],
+        [
+          "=",
+          "offset in part by lower"
+        ],
+        [
+          "-",
+          "stock repurchases and"
+        ],
+        [
+          "=",
+          "employee withholding tax payments related to net settled equity"
+        ],
+        [
+          "-",
+          "awards in fiscal year 2025 compared to fiscal year 2024."
+        ],
+        [
+          "+",
+          "awards."
         ]
       ],
-      "similarity": 0.99
+      "similarity": 0.71
+    },
+    {
+      "kind": "removed",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 58,
+      "text": "We funded the cash portion of the VMware Merger with the net proceeds from the issuance of the 2023 Term Loans, as defined and discussed in Note 10. \u201cBorrowings\u201d included in Part II, Item 8 of this Annual Report on Form 10-K, as well as cash on hand. We assumed $8,250 million of VMware\u2019s outstanding senior unsecured notes."
+    },
+    {
+      "kind": "added",
+      "topics": [
+        "demand"
+      ],
+      "key": true,
+      "changed_words": 56,
+      "text": "Revenue from our infrastructure software segment increased primarily due to strong demand for our VCF product, including additional license revenue recognized on contracts where customers do not have the right to terminate. As of the fiscal quarter ended August 2, 2026, we no longer have termination for convenience provisions for the majority of new software contracts."
     },
     {
       "kind": "revised",
       "topics": [
-        "guidance",
-        "demand"
+        "demand",
+        "margins"
       ],
       "key": true,
-      "changed_words": 12,
+      "changed_words": 56,
       "diff": [
         [
           "=",
-          "\u2022Inventory increased to"
-        ],
-        [
-          "-",
-          "$4,328"
+          "Higher operating income from our infrastructure software segment was primarily due to strong demand for our VCF product, including"
         ],
         [
           "+",
-          "$4,523"
+          "additional"
         ],
         [
           "=",
-          "million at"
+          "license revenue recognized on contracts where customers do not have the right to"
         ],
         [
           "-",
-          "May 3,"
+          "terminate and the transition to a subscription license model. In addition, labor costs were lower following our integration"
         ],
         [
           "+",
-          "August 2,"
+          "terminate. As"
         ],
         [
           "=",
-          "2026 from $2,270 million at November 2, 2025 primarily to support higher expected shipments for"
+          "of the"
         ],
         [
           "-",
-          "custom AI accelerators."
+          "VMware business."
         ],
         [
           "+",
-          "AI-related semiconductor solutions."
+          "fiscal quarter ended August 2, 2026, we no longer have termination for convenience provisions for the majority of new software contracts. Operating margin from our infrastructure software segment increased on strong operating leverage."
         ]
       ],
-      "similarity": 0.85
+      "similarity": 0.56
+    },
+    {
+      "kind": "added",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 56,
+      "text": "In March 2026, our Board of Directors authorized share repurchases of up to $10 billion of our common stock through December 31, 2026 pursuant to open market transactions and privately negotiated purchases. As of November 1, 2026, we had an aggregate of $10.1 billion remaining under the share repurchase authorizations, which expires on December 31, 2026."
     },
     {
       "kind": "revised",
@@ -1133,7 +605,131 @@
         "capacity"
       ],
       "key": true,
-      "changed_words": 10,
+      "changed_words": 56,
+      "diff": [
+        [
+          "=",
+          "Cash flows from investing activities primarily consist of cash used for acquisitions, proceeds from sales of businesses, capital expenditures, and proceeds and payments related to investments. The"
+        ],
+        [
+          "-",
+          "$22,490"
+        ],
+        [
+          "+",
+          "$3,391"
+        ],
+        [
+          "=",
+          "million"
+        ],
+        [
+          "-",
+          "decrease"
+        ],
+        [
+          "+",
+          "increase"
+        ],
+        [
+          "=",
+          "in cash used in investing activities during fiscal year"
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2026"
+        ],
+        [
+          "=",
+          "compared to fiscal year"
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          "was primarily due to"
+        ],
+        [
+          "-",
+          "$25,416 million cash paid"
+        ],
+        [
+          "+",
+          "higher capital expenditures and an increase"
+        ],
+        [
+          "=",
+          "in"
+        ],
+        [
+          "-",
+          "connection with the acquisition"
+        ],
+        [
+          "+",
+          "net purchases"
+        ],
+        [
+          "=",
+          "of"
+        ],
+        [
+          "-",
+          "VMware, net of cash acquired in fiscal year 2024, offset in part by $3,185 million lower proceeds from sales of businesses in fiscal year 2025 compared to fiscal year 2024."
+        ],
+        [
+          "+",
+          "short-term investments."
+        ]
+      ],
+      "similarity": 0.67
+    },
+    {
+      "kind": "added",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 55,
+      "text": "In December 2026, our Board of Directors authorized share repurchases of up to $20 billion of our common stock through December 31, 2027 pursuant to open market transactions and privately negotiated purchases, as well as repurchases of our common stock in connection with withholding taxes due upon the vesting of equity awards held by employees."
+    },
+    {
+      "kind": "added",
+      "topics": [
+        "margins"
+      ],
+      "key": true,
+      "changed_words": 47,
+      "text": "Gross margin was 69% and 68% for the fiscal years 2026 and 2025, respectively. The increase was primarily due to the gross margin benefit from our revenue growth, partially offset by a higher mix of semiconductor solutions revenue, which has a lower gross margin than infrastructure software."
+    },
+    {
+      "kind": "removed",
+      "topics": [
+        "guidance"
+      ],
+      "key": true,
+      "changed_words": 39,
+      "text": "\u2022the rate at which our present and future customers and end-users adopt our solutions in our target markets, including our AI-related solutions, and the rate at which our customers' products that include our solutions are accepted in their markets;"
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance",
+        "liquidity",
+        "capacity"
+      ],
+      "key": true,
+      "changed_words": 35,
       "diff": [
         [
           "=",
@@ -1141,38 +737,308 @@
         ],
         [
           "-",
-          "$66,720"
+          "$67,120"
         ],
         [
           "+",
-          "$61,079"
+          "$58,827"
         ],
         [
           "=",
-          "million of outstanding indebtedness with $2,252 million principal amounts payable within 12 months, (v) payment of income taxes, (vi) discretionary stock repurchases,"
+          "million of outstanding"
         ],
         [
           "-",
+          "indebtedness with $3,152 million principal amounts payable within 12 months,"
+        ],
+        [
+          "+",
+          "indebtedness,"
+        ],
+        [
+          "=",
+          "(v) payment of income taxes, (vi)"
+        ],
+        [
+          "+",
+          "discretionary stock repurchases, (vii)"
+        ],
+        [
+          "=",
+          "business acquisitions and investments we may make from time to time, and"
+        ],
+        [
+          "-",
+          "(vii) discretionary share repurchases."
+        ],
+        [
+          "+",
+          "(viii) contingent and non-contingent vendor financing arrangements."
+        ],
+        [
+          "=",
+          "Our ability to fund these requirements will depend, in part, on our future cash flows, which are determined by our future operating performance and, therefore, subject to prevailing global macroeconomic conditions and financial, business and other factors, some of which are beyond our control. We expect capital expenditures to be higher in fiscal year"
+        ],
+        [
+          "-",
+          "2026"
+        ],
+        [
+          "+",
+          "ending October 31, 2027"
+        ],
+        [
+          "=",
+          "as compared to fiscal year"
+        ],
+        [
+          "-",
+          "2025."
+        ],
+        [
+          "+",
+          "2026."
+        ]
+      ],
+      "similarity": 0.9
+    },
+    {
+      "kind": "removed",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 35,
+      "text": "\u2022Short-term debt increased to $3,152 million at November 2, 2025 from $1,271 million at November 3, 2024 primarily due to certain senior notes becoming due within the next twelve months, offset in part by repayments."
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 34,
+      "diff": [
+        [
+          "=",
+          "Interest expense. Interest expense was"
+        ],
+        [
+          "-",
+          "$3,210"
+        ],
+        [
+          "+",
+          "$3,005"
+        ],
+        [
+          "=",
+          "million and"
+        ],
+        [
+          "-",
+          "$3,953"
+        ],
+        [
+          "+",
+          "$3,210"
+        ],
+        [
+          "=",
+          "million for fiscal years"
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2026"
+        ],
+        [
+          "=",
           "and"
         ],
         [
-          "=",
-          "(vii) business acquisitions and investments we may make from time to"
-        ],
-        [
           "-",
-          "time."
+          "2024,"
         ],
         [
           "+",
-          "time, and (viii) potential financing arrangements."
+          "2025,"
         ],
         [
           "=",
-          "Our ability to fund these requirements will depend, in part, on our future cash flows, which are determined by our future operating performance and, therefore, subject to prevailing global macroeconomic conditions and financial, business and other factors, some of which are beyond our control."
+          "respectively. The decrease was primarily"
+        ],
+        [
+          "-",
+          "from"
+        ],
+        [
+          "+",
+          "due to debt refinancing activities and"
+        ],
+        [
+          "=",
+          "a reduction in outstanding"
+        ],
+        [
+          "-",
+          "debt balances and debt refinancing activities that drove lower effective interest rates compared to the prior fiscal year."
+        ],
+        [
+          "+",
+          "debt."
         ]
       ],
-      "similarity": 0.97
+      "similarity": 0.65
+    },
+    {
+      "kind": "added",
+      "topics": [
+        "capacity"
+      ],
+      "key": true,
+      "changed_words": 34,
+      "text": "\u2022Other current assets increased to $12,781 million at November 1, 2026 from $5,980 million at November 2, 2025 primarily from higher software contract assets, prepayments with certain suppliers to secure capacity, and short-term investments."
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 33,
+      "diff": [
+        [
+          "=",
+          "We believe that our cash and cash equivalents on hand, cash flows from operations and our revolving credit facility will provide sufficient liquidity to operate our business and fund our current obligations for at least the next 12 months. For additional information regarding our cash"
+        ],
+        [
+          "-",
+          "requirement"
+        ],
+        [
+          "+",
+          "requirements"
+        ],
+        [
+          "=",
+          "from"
+        ],
+        [
+          "-",
+          "contractual obligations, indebtedness and"
+        ],
+        [
+          "=",
+          "lease obligations,"
+        ],
+        [
+          "+",
+          "indebtedness, contractual commitments, and more recently, financing arrangements and contingent RVGs,"
+        ],
+        [
+          "=",
+          "see"
+        ],
+        [
+          "+",
+          "Note 6. \u201cLeases\u201d, Note 10. \u201cDebt\u201d, and"
+        ],
+        [
+          "=",
+          "Note 14. \u201cCommitments and"
+        ],
+        [
+          "-",
+          "Contingencies\u201d, Note 10. \u201cBorrowings\u201d and Note 6. \u201cLeases\u201d"
+        ],
+        [
+          "+",
+          "Contingencies\u201d"
+        ],
+        [
+          "=",
+          "in Part II, Item 8 of this Annual Report on Form 10-K."
+        ]
+      ],
+      "similarity": 0.79
+    },
+    {
+      "kind": "added",
+      "topics": [
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 29,
+      "text": "\u2022There was no short-term debt outstanding at November 1, 2026 compared to $3,152 million outstanding at November 2, 2025 due to repayments and refinancing activities during fiscal year 2026."
+    },
+    {
+      "kind": "removed",
+      "topics": [
+        "demand"
+      ],
+      "key": true,
+      "changed_words": 28,
+      "text": "The demand for our solutions has been affected in the past, and is likely to continue to be affected in the future, by various factors, including the following:"
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "demand",
+        "margins"
+      ],
+      "key": true,
+      "changed_words": 24,
+      "diff": [
+        [
+          "=",
+          "Gross"
+        ],
+        [
+          "-",
+          "margin"
+        ],
+        [
+          "+",
+          "profit"
+        ],
+        [
+          "=",
+          "was"
+        ],
+        [
+          "+",
+          "$73,013 million for fiscal year 2026 compared to"
+        ],
+        [
+          "=",
+          "$43,294 million for fiscal year"
+        ],
+        [
+          "-",
+          "2025 compared to $32,509 million for fiscal year 2024."
+        ],
+        [
+          "+",
+          "2025."
+        ],
+        [
+          "=",
+          "The increase was primarily due to"
+        ],
+        [
+          "-",
+          "higher software revenue and"
+        ],
+        [
+          "=",
+          "strong product demand for our AI-related semiconductor solutions."
+        ]
+      ],
+      "similarity": 0.9
     },
     {
       "kind": "revised",
@@ -1180,34 +1046,175 @@
         "demand"
       ],
       "key": true,
-      "changed_words": 9,
+      "changed_words": 32,
       "diff": [
         [
           "=",
-          "From time to time, some of our key semiconductor customers place large orders or delay orders, causing our quarterly net revenue to fluctuate significantly. This is particularly true of our products used in AI and wireless applications as fluctuations may be magnified by the timing of customer deployments, as well as product launches. For infrastructure software, the"
-        ],
-        [
-          "+",
-          "timing and extent of renewals and"
-        ],
-        [
-          "=",
-          "relative volume of customer contracts"
+          "From time to time, some of our key semiconductor customers place large orders or delay orders, causing our quarterly"
         ],
         [
           "-",
-          "signed with"
-        ],
-        [
-          "+",
-          "without"
+          "net"
         ],
         [
           "=",
-          "the right to terminate causes variations in revenue recognized in each period."
+          "revenue to fluctuate significantly. This is particularly true of our products used in AI and wireless applications as fluctuations may be magnified by the timing of customer"
+        ],
+        [
+          "-",
+          "deployments, as well as"
+        ],
+        [
+          "+",
+          "deployments and"
+        ],
+        [
+          "=",
+          "product launches. For infrastructure software, the"
+        ],
+        [
+          "-",
+          "transition to subscription licenses, as well as whether or not a"
+        ],
+        [
+          "+",
+          "timing and extent of renewals and relative volume of"
+        ],
+        [
+          "=",
+          "customer"
+        ],
+        [
+          "-",
+          "has"
+        ],
+        [
+          "+",
+          "contracts without"
+        ],
+        [
+          "=",
+          "the right to terminate,"
+        ],
+        [
+          "-",
+          "causes"
+        ],
+        [
+          "+",
+          "cause"
+        ],
+        [
+          "=",
+          "variations in revenue recognized in each period."
         ]
       ],
-      "similarity": 0.94
+      "similarity": 0.8
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance",
+        "demand",
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 28,
+      "diff": [
+        [
+          "=",
+          "We assess the impairment of long-lived assets, including purchased IPR&D, property, plant and equipment, right-of-use assets, and intangible assets, whenever events or changes in circumstances indicate that the carrying value of such assets may not be recoverable. Factors we consider important which could trigger an impairment review include: (i) significant under-performance relative to historical or projected future operating results, (ii) significant changes in the manner of our use of the acquired assets or the strategy for our overall business, or (iii) significant negative industry or economic trends. The process of evaluating the potential impairment of long-lived assets under the accounting guidance on property, plant and equipment, and intangible assets is also highly subjective and requires significant judgment. In order to estimate the fair value of long-lived assets, we typically make various assumptions about the future prospects of our business or the part of our business to which the long-lived assets relate. We also consider market factors specific to the business and estimate future cash flows to be generated by the business, which requires significant judgment as it is based on assumptions about market demand for our products over a number of future years. Based on these assumptions and estimates, we determine whether we need to take an impairment charge to reduce the value of the long-lived assets stated on our consolidated balance sheets to reflect their estimated fair value. Assumptions and estimates about future values and remaining useful lives are complex and often subjective. They can be affected by a variety of factors, including external factors, such as the real estate market, industry and economic trends, and internal factors, such as changes in our business strategy and our internal forecasts. Although we"
+        ],
+        [
+          "-",
+          "believe the assumptions and estimates we have made in the past have been reasonable and appropriate, changes in assumptions and estimates could materially impact our reported financial results."
+        ]
+      ],
+      "similarity": 0.95
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance",
+        "demand"
+      ],
+      "key": true,
+      "changed_words": 25,
+      "diff": [
+        [
+          "=",
+          "We believe aggregate sales"
+        ],
+        [
+          "+",
+          "through all channels"
+        ],
+        [
+          "=",
+          "to our top five end customers,"
+        ],
+        [
+          "-",
+          "through all channels,"
+        ],
+        [
+          "+",
+          "the entity composition of which varied between periods,"
+        ],
+        [
+          "=",
+          "accounted for approximately"
+        ],
+        [
+          "+",
+          "50% and"
+        ],
+        [
+          "=",
+          "40% of our"
+        ],
+        [
+          "-",
+          "net"
+        ],
+        [
+          "=",
+          "revenue for"
+        ],
+        [
+          "-",
+          "each of the"
+        ],
+        [
+          "=",
+          "fiscal years"
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2026"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "2024."
+        ],
+        [
+          "+",
+          "2025, respectively."
+        ],
+        [
+          "=",
+          "We expect to continue to experience significant customer concentration in future periods. The loss of, or significant decrease in demand from, any of our top five end customers could have a material adverse effect on our business, results of operations and financial condition."
+        ]
+      ],
+      "similarity": 0.85
     },
     {
       "kind": "revised",
@@ -1215,35 +1222,107 @@
         "demand"
       ],
       "key": true,
-      "changed_words": 6,
+      "changed_words": 8,
       "diff": [
         [
           "=",
-          "Net revenue from our semiconductor solutions segment increased in the fiscal quarter and"
+          "Our overall"
         ],
         [
           "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
+          "net"
         ],
         [
           "=",
-          "fiscal quarters ended"
+          "revenue, as well as the percentage of total"
         ],
         [
           "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
+          "net"
         ],
         [
           "=",
-          "2026 compared to the prior year fiscal periods due to strong demand for our networking solutions, primarily custom AI accelerators and AI networking products."
+          "revenue generated by sales in our semiconductor solutions and infrastructure software segments, have varied from quarter to quarter,"
+        ],
+        [
+          "+",
+          "largely"
+        ],
+        [
+          "=",
+          "due"
+        ],
+        [
+          "-",
+          "largely"
+        ],
+        [
+          "=",
+          "to fluctuations in end-market demand which are discussed in detail in Part I, Item 1A."
+        ],
+        [
+          "-",
+          "Risk Factors"
+        ],
+        [
+          "+",
+          "\u201cRisk Factors\u201d"
+        ],
+        [
+          "=",
+          "of this Annual Report on Form 10-K."
+        ]
+      ],
+      "similarity": 0.93
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance",
+        "liquidity"
+      ],
+      "key": true,
+      "changed_words": 7,
+      "diff": [
+        [
+          "=",
+          "Business combinations. Accounting for business combinations requires our management to make significant estimates and"
+        ],
+        [
+          "-",
+          "assumptions, especially"
+        ],
+        [
+          "+",
+          "assumptions"
+        ],
+        [
+          "=",
+          "at the acquisition"
+        ],
+        [
+          "-",
+          "date,"
+        ],
+        [
+          "+",
+          "date"
+        ],
+        [
+          "=",
+          "for intangible assets, contractual obligations assumed, restructuring liabilities, pre-acquisition contingencies, and contingent consideration, where applicable. Although we believe the assumptions and estimates we have made in the past have been reasonable and appropriate, they are based, in part, on historical experience and information obtained from the management of the acquired companies and are inherently uncertain. Critical estimates in valuing certain acquired intangible assets"
+        ],
+        [
+          "-",
+          "include,"
+        ],
+        [
+          "+",
+          "include"
+        ],
+        [
+          "=",
+          "the present value of projected cash flows regarding the projected revenues, projected expenses which include cost of revenue, research and development and selling, general and administrative expenses, technology obsolescence rate, contributory asset charges, discount rate and income tax rate for developed technology; the projected revenues, customer retention rate, customer ramp up period, discount rate and income tax rate for the customer contracts and related relationships; the projected revenues, technology obsolescence rate, expected costs to develop IPR&D into commercially viable products, discount rate and income tax rate for the IPR&D; and the projected revenues, brand asset phase-out pattern, brand asset royalty rate, discount rate and the income tax rate for the trade name. Unanticipated events and circumstances may occur which could affect the accuracy or validity of such assumptions, estimates or actual results."
         ]
       ],
       "similarity": 0.98
@@ -1258,72 +1337,33 @@
       "diff": [
         [
           "=",
-          "The following table sets forth the total unrecognized compensation cost related to unvested stock-based awards outstanding and expected to vest as of"
+          "The following table sets forth the total unrecognized compensation cost related to unvested stock-based awards outstanding and expected to vest as of November"
         ],
         [
           "-",
-          "May 3,"
+          "2, 2025."
         ],
         [
           "+",
-          "August 2,"
+          "1, 2026."
         ],
         [
           "=",
-          "2026. The remaining weighted-average service period was"
+          "The remaining weighted-average service period was"
         ],
         [
           "-",
-          "3.0"
+          "3.4"
         ],
         [
           "+",
-          "2.9"
+          "2.7"
         ],
         [
           "=",
           "years."
         ]
       ]
-    },
-    {
-      "kind": "revised",
-      "topics": [
-        "demand"
-      ],
-      "key": true,
-      "changed_words": 6,
-      "diff": [
-        [
-          "=",
-          "Operating income from our semiconductor solutions segment increased for the fiscal quarter and"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026 compared to the prior year fiscal periods due to strong demand for our networking solutions, primarily custom AI accelerators and AI networking products."
-        ]
-      ],
-      "similarity": 0.98
     },
     {
       "kind": "figures",
@@ -1337,880 +1377,88 @@
       "diff": [
         [
           "=",
-          "Our primary sources of liquidity as of"
+          "Our primary sources of liquidity as of November"
         ],
         [
           "-",
-          "May 3,"
+          "2, 2025"
         ],
         [
           "+",
-          "August 2,"
+          "1, 2026"
         ],
         [
           "=",
-          "2026 consisted of: (i)"
+          "consisted of: (i)"
         ],
         [
           "-",
-          "$19,628"
+          "$16,178"
         ],
         [
           "+",
-          "$23,975"
+          "$28,624"
         ],
         [
           "=",
-          "million in cash and cash equivalents, (ii) cash we expect to generate from operations and (iii) available capacity under our $7.5 billion unsecured revolving credit facility. In addition, we may also generate cash from the sale of assets, and debt or equity financings from time to time."
+          "million in cash and cash equivalents, (ii) cash we expect to generate from operations and (iii) available capacity under our $7.5 billion unsecured revolving credit facility. In addition, we may also generate cash from the sale of assets and debt or equity financings from time to time."
         ]
       ]
     },
     {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 12,
-      "text": "Highlights during the fiscal quarter ended August 2, 2026 include the following:"
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 139,
-      "text": "In connection with this arrangement, we entered into a backstop agreement with the financial partner for the customer\u2019s lease obligations over the 5-year lease terms (the \u201cBackstop\u201d). The total Backstop amount increases as the AI racks are delivered and deployed and decreases as the customer makes payments on its lease obligations. In the event of a lease default by the customer, our Backstop liability will be equal to any difference between 85% of the outstanding amounts owed on the lease Backstop and the value of the AI racks received upon sale of the assets at that time. Remedies to limit our total liability exposure in a lease default include the assumption of the applicable lease, reselling the AI racks back to the seller at a fixed price under certain conditions or arranging a sale of the applicable AI racks."
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 55,
-      "text": "Our maximum potential liability under the Backstop upon the deployment of all AI racks, on an undiscounted basis, was approximately $29 billion. The fair value of the Backstop was not material. No amounts have been paid under the Backstop. Refer to Note 10. \u201cCommitments and Contingencies\u201d in Part 1, Item 1 of this Form 10-Q."
+      "kind": "revised",
+      "topics": [
+        "guidance"
+      ],
+      "key": true,
+      "changed_words": 5,
+      "diff": [
+        [
+          "=",
+          "Valuation of goodwill and long-lived assets. We perform an annual impairment review of our goodwill during the fourth fiscal quarter of each fiscal year, and more frequently if we believe indicators of impairment exist. The process of evaluating the potential impairment of goodwill is highly subjective and requires significant judgment. To review for impairment, we first assess qualitative factors to determine whether events or circumstances lead to a determination that it is more likely than not that the fair value of any of our reporting units is less than its carrying amount. Our qualitative assessment of the recoverability of goodwill, whether performed annually or based on specific events or circumstances, considers various macroeconomic, industry-specific and company-specific factors. These factors include: (i) severe adverse industry or economic trends; (ii) significant company-specific actions, including exiting an activity in conjunction with restructuring of operations; (iii) current, historical or projected deterioration of our financial performance; or (iv) a sustained decrease in our market capitalization below our net book value. After assessing the totality of events and circumstances, if we determine that it is not more likely than not that the fair value of any of our reporting units is less than its carrying amount, no further assessment is performed. If we determine that it is more likely than not that the fair value of any of our reporting units is less than its carrying amount, we calculate the fair value of that reporting unit and compare the fair value to the reporting unit\u2019s"
+        ],
+        [
+          "-",
+          "net book value."
+        ],
+        [
+          "+",
+          "carrying amount."
+        ]
+      ],
+      "similarity": 0.99
     },
     {
       "kind": "boilerplate",
-      "topics": [],
-      "key": false,
-      "changed_words": 6,
-      "diff": [
-        [
-          "=",
-          "There were no significant changes in our critical accounting estimates during the"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026 compared to those previously disclosed in \u201cCritical Accounting Estimates\u201d in \u201cManagement\u2019s Discussion and Analysis of Financial Condition and Results of Operations\u201d included in the 2025 Annual Report on Form 10-K."
-        ]
+      "topics": [
+        "guidance"
       ],
-      "similarity": 0.98
-    },
-    {
-      "kind": "added",
-      "topics": [],
       "key": false,
-      "changed_words": 33,
-      "text": "significantly, disrupt supply chain operations and could affect trends in our operating results. We continuously monitor the broader impacts of these circumstances on our business, our supply chain and our results of operations."
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 12,
+      "changed_words": 9,
       "diff": [
         [
           "=",
-          "Fiscal Quarter and"
+          "This Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations should be read in conjunction with our consolidated financial statements and notes thereto,"
         ],
         [
           "-",
-          "Two"
+          "which appear elsewhere"
         ],
         [
           "+",
-          "Three"
+          "included"
         ],
         [
           "=",
-          "Fiscal Quarters Ended"
-        ],
-        [
-          "-",
-          "May 3,"
+          "in"
         ],
         [
           "+",
-          "August 2,"
+          "Part II, Item 8 of"
         ],
         [
           "=",
-          "2026 Compared to Fiscal Quarter and"
-        ],
-        [
-          "-",
-          "Two"
-        ],
-        [
-          "+",
-          "Three"
-        ],
-        [
-          "=",
-          "Fiscal Quarters Ended"
-        ],
-        [
-          "-",
-          "May 4,"
-        ],
-        [
-          "+",
-          "August 3,"
-        ],
-        [
-          "=",
-          "2025"
-        ]
-      ],
-      "similarity": 0.89
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 20,
-      "diff": [
-        [
-          "=",
-          "We included upfront license revenue of"
-        ],
-        [
-          "-",
-          "$1,964"
-        ],
-        [
-          "+",
-          "$3,465"
-        ],
-        [
-          "=",
-          "million and"
-        ],
-        [
-          "-",
-          "$3,719"
-        ],
-        [
-          "+",
-          "$7,184"
-        ],
-        [
-          "=",
-          "million within products revenue for the fiscal quarter and"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026, respectively. We included the related costs, which were immaterial, in cost of products sold. To conform to the current period presentation, we reclassified"
-        ],
-        [
-          "-",
-          "$1,803"
-        ],
-        [
-          "+",
-          "$1,916"
-        ],
-        [
-          "=",
-          "million and"
-        ],
-        [
-          "-",
-          "$3,775"
-        ],
-        [
-          "+",
-          "$5,691"
-        ],
-        [
-          "=",
-          "million of upfront license revenue from subscriptions and services revenue to products revenue for the fiscal quarter and"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 4,"
-        ],
-        [
-          "+",
-          "August 3,"
-        ],
-        [
-          "=",
-          "2025, respectively. We also reclassified the related costs for the upfront license revenue, which were immaterial for the periods presented. See Note 2. \u201cRevenue from Contracts with Customers\u201d in Part I, Item 1. of this Form 10-Q for additional information."
-        ]
-      ],
-      "similarity": 0.98
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 28,
-      "diff": [
-        [
-          "=",
-          "A relatively small number of customers account for a significant portion of our net revenue. Direct sales to one semiconductor solutions customer, which is a distributor, accounted for"
-        ],
-        [
-          "-",
-          "42%"
-        ],
-        [
-          "+",
-          "50% and 46%"
-        ],
-        [
-          "=",
-          "of our net revenue for"
-        ],
-        [
-          "-",
-          "each of"
-        ],
-        [
-          "=",
-          "the fiscal quarter and"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026,"
-        ],
-        [
-          "+",
-          "respectively,"
-        ],
-        [
-          "=",
-          "and"
-        ],
-        [
-          "-",
-          "29%"
-        ],
-        [
-          "+",
-          "32% and 30%"
-        ],
-        [
-          "=",
-          "of our net revenue for"
-        ],
-        [
-          "-",
-          "each of"
-        ],
-        [
-          "=",
-          "the fiscal quarter and"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 4, 2025."
-        ],
-        [
-          "+",
-          "August 3, 2025, respectively."
-        ]
-      ],
-      "similarity": 0.68
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 43,
-      "text": "Research and development expense decreased $155 million, or 5%, for the fiscal quarter ended August 2, 2026 compared to the prior year fiscal period due to lower compensation, including stock-based compensation, resulting from a decrease in headcount, offset by higher engineering project costs."
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 68,
-      "text": "Research and development expense increased $859 million, or 11%, for the three fiscal quarters ended August 2, 2026 compared to the prior year fiscal period primarily due to higher stock-based compensation in the current year fiscal period reflecting the full impact of a two-year equity grant in the second quarter of fiscal year 2025, and higher engineering project costs, offset by an impact from a decrease in headcount."
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 39,
-      "diff": [
-        [
-          "-",
-          "Research"
-        ],
-        [
-          "+",
-          "Selling, general"
-        ],
-        [
-          "=",
-          "and"
-        ],
-        [
-          "-",
-          "development"
-        ],
-        [
-          "+",
-          "administrative"
-        ],
-        [
-          "=",
-          "expense"
-        ],
-        [
-          "-",
-          "increased $302"
-        ],
-        [
-          "+",
-          "decreased $76"
-        ],
-        [
-          "=",
-          "million, or"
-        ],
-        [
-          "-",
-          "11%,"
-        ],
-        [
-          "+",
-          "7%,"
-        ],
-        [
-          "=",
-          "and"
-        ],
-        [
-          "-",
-          "$1,014 million"
-        ],
-        [
-          "+",
-          "$34 million,"
-        ],
-        [
-          "=",
-          "or"
-        ],
-        [
-          "-",
-          "21%,"
-        ],
-        [
-          "+",
-          "1%,"
-        ],
-        [
-          "=",
-          "for the fiscal quarter and"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026, respectively, compared to the prior year fiscal"
-        ],
-        [
-          "-",
-          "periods. The increases were"
-        ],
-        [
-          "+",
-          "periods,"
-        ],
-        [
-          "=",
-          "primarily due to"
-        ],
-        [
-          "-",
-          "higher stock-based compensation."
-        ],
-        [
-          "+",
-          "lower compensation resulting from a decrease in headcount."
-        ]
-      ],
-      "similarity": 0.69
-    },
-    {
-      "kind": "removed",
-      "topics": [],
-      "key": false,
-      "changed_words": 67,
-      "text": "Selling, general and administrative expense decreased $28 million, or 3%, and increased $42 million or 2% for the fiscal quarter and two fiscal quarters ended May 3, 2026, respectively, compared to the prior year fiscal periods. These modest changes principally result from two factors. In the current fiscal year periods, higher stock-based compensation was substantially offset by lower acquisition-related costs compared to the prior year fiscal periods."
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 37,
-      "text": "During the second quarter of fiscal year 2025, we granted two-year time- and market-based restricted stock unit awards (the \u201cTwo-Year Equity Awards\u201d), in lieu of our annual employee equity awards historically granted in the second quarter of"
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 37,
-      "diff": [
-        [
-          "-",
-          "During the second quarter of fiscal year 2025, we granted two-year time- and market-based restricted stock unit awards (the \u201cTwo-Year Equity Awards\u201d), in lieu of our annual employee equity awards historically granted in the second quarter of"
-        ],
-        [
-          "=",
-          "each fiscal year. Each of the Two-Year Equity Awards vests on the same basis as two annual grants with staggered vesting start dates of March 15, 2025 and March 15, 2026 and successive four-year vesting periods. We recognize stock-based compensation expense related to these awards from the grant date through their respective vesting date, ranging from four to five years."
-        ]
-      ],
-      "similarity": 0.77
-    },
-    {
-      "kind": "removed",
-      "topics": [],
-      "key": false,
-      "changed_words": 39,
-      "text": "Total stock-based compensation expense was $2,092 million and $1,771 million for the fiscal quarters ended May 3, 2026 and May 4, 2025, respectively, and $4,268 million and $3,051 million for the two fiscal quarters ended May 3, 2026 and"
-    },
-    {
-      "kind": "removed",
-      "topics": [],
-      "key": false,
-      "changed_words": 32,
-      "text": "May 4, 2025, respectively. The increases were due to the full impact in the current year fiscal periods of the Two-Year Equity Awards granted during the second quarter of fiscal year 2025."
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 92,
-      "text": "Total stock-based compensation expense was $2,019 million and $2,322 million for the fiscal quarters ended August 2, 2026 and August 3, 2025, respectively. The decrease was primarily due to the impact of certain fully vested equity awards and headcount reduction. Total stock-based compensation expense was $6,287 million and $5,373 million for the three fiscal quarters ended August 2, 2026 and August 3, 2025, respectively. The increase was due to the full impact in the current year fiscal period of the Two-Year Equity Awards granted during the second quarter of fiscal year 2025."
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 12,
-      "diff": [
-        [
-          "=",
-          "Unallocated expenses include stock-based compensation expense, amortization of acquisition-related intangible assets, restructuring and other charges, acquisition-related costs, and other costs, which are not used in evaluating the results of, or in allocating resources to, our segments. Unallocated expenses"
-        ],
-        [
-          "+",
-          "decreased 9% and"
-        ],
-        [
-          "=",
-          "increased 4%"
-        ],
-        [
-          "-",
-          "and 12%"
-        ],
-        [
-          "=",
-          "for the fiscal quarter and"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026, respectively, compared to the prior year fiscal periods due to"
-        ],
-        [
-          "-",
-          "higher"
-        ],
-        [
-          "=",
-          "stock-based compensation expense."
-        ]
-      ],
-      "similarity": 0.95
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 105,
-      "diff": [
-        [
-          "=",
-          "Other income, net. Other income, net includes interest income, gains and losses on investments, foreign currency remeasurement and other miscellaneous items. Other income, net, was"
-        ],
-        [
-          "-",
-          "$118"
-        ],
-        [
-          "+",
-          "$98"
-        ],
-        [
-          "=",
-          "million and"
-        ],
-        [
-          "-",
-          "$551"
-        ],
-        [
-          "+",
-          "$205"
-        ],
-        [
-          "=",
-          "million for the fiscal"
-        ],
-        [
-          "+",
-          "quarters ended August 2, 2026 and August 3, 2025, respectively. For the fiscal"
-        ],
-        [
-          "=",
-          "quarter"
-        ],
-        [
-          "+",
-          "ended August 3, 2025, we had a gain on the sale of a business. Other income, net, was $649 million"
-        ],
-        [
-          "=",
-          "and"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "$333 million for the three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May"
-        ],
-        [
-          "+",
-          "August 2, 2026 and August"
-        ],
-        [
-          "=",
-          "3,"
-        ],
-        [
-          "-",
-          "2026, respectively, and $25 million and $128 million for"
-        ],
-        [
-          "+",
-          "2025, respectively. For"
-        ],
-        [
-          "=",
-          "the"
-        ],
-        [
-          "-",
-          "fiscal quarter and two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 4, 2025, respectively. Interest income increased compared to the prior year fiscal periods as a result of higher invested balances. In addition, for the two fiscal quarters ended May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026,"
-        ],
-        [
-          "-",
-          "other income, net included"
-        ],
-        [
-          "+",
-          "we had"
-        ],
-        [
-          "=",
-          "a $315 million gain from the reversal of excise tax charges on our acquisition of VMware, Inc. (\u201cVMware\u201d), as the final Inflation Reduction Act of 2022 regulations exempted purchases of common stock on acquisitions from excise tax."
-        ]
-      ],
-      "similarity": 0.73
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 26,
-      "diff": [
-        [
-          "=",
-          "Provision for income taxes. The provision for income taxes was"
-        ],
-        [
-          "-",
-          "$820"
-        ],
-        [
-          "+",
-          "$2,187"
-        ],
-        [
-          "=",
-          "million and"
-        ],
-        [
-          "-",
-          "$1,666"
-        ],
-        [
-          "+",
-          "$3,853"
-        ],
-        [
-          "=",
-          "million for the fiscal quarter and"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026, respectively, compared to"
-        ],
-        [
-          "-",
-          "$120"
-        ],
-        [
-          "+",
-          "$1,145"
-        ],
-        [
-          "=",
-          "million and"
-        ],
-        [
-          "-",
-          "$107"
-        ],
-        [
-          "+",
-          "$1,252"
-        ],
-        [
-          "=",
-          "million for the fiscal quarter and"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 4,"
-        ],
-        [
-          "+",
-          "August 3,"
-        ],
-        [
-          "=",
-          "2025, respectively. The increase in the provision for income taxes in both the fiscal quarter and"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026, as compared to the prior year fiscal periods, was primarily due to higher income before income taxes."
+          "this Annual Report on Form 10-K. This discussion may contain forward-looking statements based upon current expectations that involve risks and uncertainties. Our actual results may differ materially from those anticipated in these forward-looking statements as a result of various factors, including those set forth under the caption \u201cRisk Factors\u201d or in other parts of this Annual Report on Form 10-K."
         ]
       ],
       "similarity": 0.96
@@ -2219,35 +1467,103 @@
       "kind": "figures",
       "topics": [],
       "key": false,
-      "changed_words": 6,
+      "changed_words": 26,
       "diff": [
         [
           "=",
-          "Working capital increased to"
+          "The following section generally discusses our financial condition and results of operations for our fiscal year ended November"
         ],
         [
           "-",
-          "$23,351"
+          "2, 2025"
         ],
         [
           "+",
-          "$31,335"
+          "1, 2026"
         ],
         [
           "=",
-          "million at"
+          "(\u201cfiscal year"
         ],
         [
           "-",
-          "May 3,"
+          "2025\u201d)"
         ],
         [
           "+",
-          "August 2,"
+          "2026\u201d)"
         ],
         [
           "=",
-          "2026 from $13,059 million at November 2, 2025. The increase was primarily attributable to the following:"
+          "compared to our fiscal year ended November"
+        ],
+        [
+          "-",
+          "3, 2024"
+        ],
+        [
+          "+",
+          "2, 2025"
+        ],
+        [
+          "=",
+          "(\u201cfiscal year"
+        ],
+        [
+          "-",
+          "2024\u201d)."
+        ],
+        [
+          "+",
+          "2025\u201d)."
+        ],
+        [
+          "=",
+          "A discussion regarding our financial condition and results of operations for fiscal year"
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          "compared to our fiscal year ended"
+        ],
+        [
+          "-",
+          "October 29, 2023"
+        ],
+        [
+          "+",
+          "November 3, 2024"
+        ],
+        [
+          "=",
+          "can be found in Part II, Item 7 of our Annual Report on Form 10-K for fiscal year"
+        ],
+        [
+          "-",
+          "2024,"
+        ],
+        [
+          "+",
+          "2025,"
+        ],
+        [
+          "=",
+          "filed with the Securities and Exchange Commission (the \u201cSEC\u201d) on December"
+        ],
+        [
+          "-",
+          "20, 2024."
+        ],
+        [
+          "+",
+          "18, 2025."
         ]
       ]
     },
@@ -2255,212 +1571,190 @@
       "kind": "revised",
       "topics": [],
       "key": false,
-      "changed_words": 18,
+      "changed_words": 71,
       "diff": [
         [
           "=",
-          "\u2022Trade accounts receivable, net increased to"
-        ],
-        [
-          "-",
-          "$10,830"
+          "We are a global"
         ],
         [
           "+",
-          "$13,707"
+          "infrastructure"
         ],
         [
           "=",
-          "million at"
+          "technology leader that designs, develops and supplies a broad range of semiconductor and semiconductor-based solutions and infrastructure software solutions. Our semiconductor and semiconductor-based solutions include a broad portfolio of complex digital and mixed signal devices based on silicon wafers with complementary metal oxide semiconductor transistors, III-V based devices, network interface cards and other modules, switches,"
         ],
         [
           "-",
-          "May 3,"
+          "subsystems and, in some cases, racks."
         ],
         [
           "+",
-          "August 2,"
+          "and subsystems."
         ],
         [
           "=",
-          "2026 from $7,145 million at November 2, 2025 primarily due to higher semiconductor"
+          "Our solutions are used in a wide array of environments, end products and applications, such as enterprise and artificial intelligence (\u201cAI\u201d) data"
         ],
         [
           "-",
-          "revenue,"
+          "centers,"
         ],
         [
           "+",
-          "revenue and"
+          "centers and"
         ],
         [
           "=",
-          "the timing of"
+          "servers and networking"
         ],
         [
           "-",
-          "billings and lower receivables sold through factoring arrangements."
+          "and"
+        ],
+        [
+          "=",
+          "connectivity equipment, as well as storage systems, home connectivity devices,"
+        ],
+        [
+          "-",
+          "set-top boxes, broadband access,"
+        ],
+        [
+          "=",
+          "telecommunication equipment, wireless devices and base"
+        ],
+        [
+          "-",
+          "stations, factory automation, power generation"
         ],
         [
           "+",
-          "collections."
+          "stations"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "alternative energy systems, and electronic displays."
+        ],
+        [
+          "+",
+          "industrial products."
+        ],
+        [
+          "=",
+          "Our infrastructure software solutions help enterprises"
+        ],
+        [
+          "-",
+          "simplify"
+        ],
+        [
+          "+",
+          "simplify, optimize, manage, scale and secure"
+        ],
+        [
+          "=",
+          "their information technology environments. Our customers rely on our infrastructure"
+        ],
+        [
+          "-",
+          "and security"
+        ],
+        [
+          "=",
+          "software solutions to"
+        ],
+        [
+          "-",
+          "modernize, optimize,"
+        ],
+        [
+          "+",
+          "modernize"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "secure the"
+        ],
+        [
+          "+",
+          "protect their"
+        ],
+        [
+          "=",
+          "most complex private cloud, hybrid cloud and edge environments. This enables scalability, agility, automation,"
+        ],
+        [
+          "-",
+          "insights, resiliency"
+        ],
+        [
+          "+",
+          "resiliency, security"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "security, making it easy for customers"
+        ],
+        [
+          "+",
+          "visibility required"
+        ],
+        [
+          "=",
+          "to"
+        ],
+        [
+          "+",
+          "easily manage and"
+        ],
+        [
+          "=",
+          "run"
+        ],
+        [
+          "-",
+          "their"
+        ],
+        [
+          "=",
+          "mission-critical workloads. We also offer mission-critical"
+        ],
+        [
+          "-",
+          "fibre channel storage area"
+        ],
+        [
+          "+",
+          "Fibre Channel"
+        ],
+        [
+          "=",
+          "networking"
+        ],
+        [
+          "-",
+          "(\u201cFC SAN\u201d)"
+        ],
+        [
+          "=",
+          "products and related software in the form of modules, switches and subsystems incorporating multiple semiconductor products."
         ]
       ],
-      "similarity": 0.78
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 14,
-      "diff": [
-        [
-          "=",
-          "\u2022Other current assets increased to"
-        ],
-        [
-          "-",
-          "$7,427"
-        ],
-        [
-          "+",
-          "$9,968"
-        ],
-        [
-          "=",
-          "million at"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026 from $5,980 million at November 2, 2025 primarily"
-        ],
-        [
-          "-",
-          "from higher software contract assets and prepaid taxes."
-        ]
-      ],
-      "similarity": 0.76
-    },
-    {
-      "kind": "added",
-      "topics": [],
-      "key": false,
-      "changed_words": 27,
-      "text": "\u2022Accounts payable increased to $4,000 million at August 2, 2026 from $1,560 million at November 2, 2025 primarily due to the timing of inventory purchases and payments."
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 11,
-      "diff": [
-        [
-          "=",
-          "\u2022Other current liabilities increased to"
-        ],
-        [
-          "-",
-          "$13,139"
-        ],
-        [
-          "+",
-          "$13,080"
-        ],
-        [
-          "=",
-          "million at"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026 from $11,673 million at November 2, 2025 primarily from higher"
-        ],
-        [
-          "-",
-          "contract liabilities."
-        ],
-        [
-          "+",
-          "income tax payable."
-        ]
-      ],
-      "similarity": 0.86
-    },
-    {
-      "kind": "revised",
-      "topics": [],
-      "key": false,
-      "changed_words": 14,
-      "diff": [
-        [
-          "=",
-          "In April 2025, our Board of Directors authorized a stock repurchase program to repurchase up to $10 billion of our common stock through December 31, 2025, which was subsequently extended through December 31, 2026 and increased to $11 billion. In March 2026, our Board of Directors authorized a stock repurchase program to repurchase up to $10 billion of our common stock from time to time through December 31, 2026. During the"
-        ],
-        [
-          "-",
-          "two"
-        ],
-        [
-          "+",
-          "three"
-        ],
-        [
-          "=",
-          "fiscal quarters ended"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026 and"
-        ],
-        [
-          "-",
-          "May 4,"
-        ],
-        [
-          "+",
-          "August 3,"
-        ],
-        [
-          "=",
-          "2025, we repurchased and retired 25 million and 16 million shares for $8,450 million and $2,450 million, respectively. As of"
-        ],
-        [
-          "-",
-          "May 3,"
-        ],
-        [
-          "+",
-          "August 2,"
-        ],
-        [
-          "=",
-          "2026, $10.1 billion of the authorized amount remained available for repurchase."
-        ]
-      ],
-      "similarity": 0.99
+      "similarity": 0.83
     },
     {
       "kind": "revised",
@@ -2470,35 +1764,1228 @@
       "diff": [
         [
           "=",
-          "During the"
+          "We have two reportable segments: semiconductor solutions and infrastructure software. Our semiconductor solutions segment includes all of our semiconductor-based product lines and intellectual property (\u201cIP\u201d) licensing. Our infrastructure software segment includes our private cloud,"
         ],
         [
           "-",
-          "two"
+          "mainframe software,"
         ],
         [
           "+",
-          "three"
+          "mainframe,"
         ],
         [
           "=",
-          "fiscal quarters ended"
+          "cybersecurity and enterprise software portfolios, and our"
         ],
         [
           "-",
-          "May 4,"
+          "FC SAN"
         ],
         [
           "+",
-          "August 3,"
+          "Fibre Channel networking"
         ],
         [
           "=",
-          "2025, we paid"
+          "business."
+        ]
+      ],
+      "similarity": 0.91
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 14,
+      "text": "\u2022general economic and market conditions in the industries and markets in which we compete;"
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 34,
+      "text": "\u2022the shift to cloud-based information technology solutions and services, such as hyperscale computing, which may adversely affect the timing and volume of sales of our solutions for use in traditional enterprise data centers; and"
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 107,
+      "text": "On November 22, 2023, we acquired VMware, Inc. (\u201cVMware\u201d) in a cash-and-stock transaction (the \u201cVMware Merger\u201d). The VMware stockholders received approximately $30,788 million in cash and 544 million shares of Broadcom common stock with a fair value of $53,398 million. In addition, we assumed all outstanding VMware restricted stock unit (\u201cRSU\u201d) awards and performance stock unit awards held by continuing employees. The assumed awards were converted into RSU awards for shares of Broadcom common stock. All outstanding RSU awards held by non-employee directors and in-the-money VMware stock options were accelerated and converted into the right to receive cash and shares of Broadcom common stock, in equal parts."
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 26,
+      "text": "On July 1, 2024, we sold VMware\u2019s end-user computing (\u201cEUC\u201d) business to KKR & Co. Inc. for cash consideration of $3.5 billion, after working capital adjustments."
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 26,
+      "text": "On April 23, 2024, we acquired certain assets related to the design, development, and manufacture of System-on-Chip operations of Seagate Technology Holdings plc for $600 million."
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 73,
+      "text": "A majority of our net revenue is derived from sales of a broad range of semiconductor and semiconductor-based solutions that are incorporated into electronic products, as well as from modules, switches and subsystems and, in some cases, racks. Net revenue is also generated from the sale of software solutions that enable our customers to plan, develop, deliver, automate, manage, and secure applications across mainframe, distributed, edge, mobile, and private and hybrid cloud platforms."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 82,
+      "text": "We are subject to risks and exposures from evolving macroeconomic conditions, including uncertainty and volatility in financial markets, geopolitical events, supply chain constraints, efforts of governments to stimulate or stabilize the economy and other unfavorable changes in economic conditions, as well as an increase in trade tensions and related tariffs with U.S. trading partners. While difficult to isolate and quantify, these factors may cause our revenue to fluctuate significantly, disrupt supply chain operations and could affect trends in our results of operations."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 105,
+      "text": "A majority of our revenue is derived from sales of a broad range of semiconductor and semiconductor-based solutions that are used in a wide array of environments, end products and applications, such as enterprise and AI data centers and servers and networking connectivity equipment, as well as storage systems, home connectivity devices, telecommunication equipment, wireless devices and base stations and industrial products. Revenue is also generated from the sale of software solutions that help enterprises simplify, modernize, optimize, manage, scale and secure their information technology environments, enabling them to manage and run mission-critical workloads in the most complex private cloud, hybrid cloud and edge environments."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 50,
+      "diff": [
+        [
+          "=",
+          "Our software customers generally consist of large enterprises that have computing environments from multiple vendors and are highly complex. Our private cloud infrastructure suite of solutions is available"
+        ],
+        [
+          "+",
+          "primarily and"
+        ],
+        [
+          "=",
+          "directly from Broadcom, resellers and"
         ],
         [
           "-",
-          "$3,802"
+          "distributors, hyperscale cloud providers, value-added OEMs"
+        ],
+        [
+          "+",
+          "distributors"
+        ],
+        [
+          "=",
+          "and VMware cloud service provider partners. VMware Cloud Foundation (\u201cVCF\u201d) provides license portability, which enables customers to purchase subscriptions of VCF software and move their VCF environments between on-premises data centers and supported cloud endpoints. We"
+        ],
+        [
+          "-",
+          "remain focused on strengthening relationships"
+        ],
+        [
+          "+",
+          "believe our enterprise-wide license model will continue to offer our customers reduced complexity, more flexibility"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "increasing penetration within our existing core, mainframe, VMware, and Symantec endpoint"
+        ],
+        [
+          "+",
+          "an easier renewal process that will help drive revenue growth."
+        ]
+      ],
+      "similarity": 0.74
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 40,
+      "text": "customers and expanding the adoption of our enterprise software offerings with these customers. We believe our enterprise-wide license model will continue to offer our customers reduced complexity, more flexibility and an easier renewal process that will help drive revenue growth."
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 113,
+      "text": "Provision for (benefit from) income taxes. We benefit from the tax incentives extended to us in various jurisdictions to encourage investment or employment. Our tax incentives from the Singapore Economic Development Board provide that any qualifying income earned in Singapore is subject to tax incentives or reduced rates of Singapore income tax, subject to our compliance with the conditions specified in these incentives and legislative developments. These Singapore tax incentives are scheduled to expire through November 2030. The corporate income tax rate in Singapore that would otherwise apply to us would be 17%. We also have a tax holiday from our qualifying income earned in Malaysia, which is scheduled to expire in 2028."
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 80,
+      "text": "Each tax incentive and tax holiday is subject to our compliance with various operating and other conditions. If we cannot, or elect not to, comply with any such operating conditions specified, we could, in some instances, be required to refund previously realized material tax benefits, or if such tax incentive or tax holiday is terminated prior to its expiration absent a new incentive applying, we will lose the related tax benefits earlier than scheduled. We may elect to modify our"
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 61,
+      "text": "operational structure and tax strategy, which may not be as beneficial to us as the benefits provided under the present tax concession arrangements. Before taking into consideration the impacts of indirect taxes, the effect of these tax incentives and tax holiday decreased the provision for income taxes by approximately $2,709 million and $2,261 million for fiscal years 2025 and 2024, respectively."
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 36,
+      "text": "Our interpretations and conclusions regarding the tax incentives are not binding on any taxing authority, and if our assumptions about tax and other laws are incorrect, the benefits of the tax incentives may be adversely affected."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 52,
+      "text": "Provision for (benefit from) income taxes. We pay income taxes in the United States and globally in the jurisdictions in which we operate, including Singapore, where we have benefited from tax incentives. Singapore's global minimum tax took effect beginning in fiscal year 2026, which largely eliminated the benefit from the tax incentive."
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 95,
+      "text": "Revenue recognition. We account for a contract with a customer when both parties have approved the contract and are committed to perform their respective obligations, each party\u2019s rights can be identified, payment terms can be identified, the contract has commercial substance, and it is probable we will collect substantially all of the consideration we are entitled to. Revenue is recognized when, or as, performance obligations are satisfied by transferring control of a promised product or service to a customer. Our products and services can be broadly categorized as sales of products and subscriptions and services."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 12,
+      "diff": [
+        [
+          "+",
+          "Revenue recognition."
+        ],
+        [
+          "=",
+          "We recognize"
+        ],
+        [
+          "-",
+          "products"
+        ],
+        [
+          "+",
+          "product"
+        ],
+        [
+          "=",
+          "revenue"
+        ],
+        [
+          "-",
+          "from sales to direct customers and distributors"
+        ],
+        [
+          "=",
+          "when control transfers to the customer. An allowance for distributor credits covering price adjustments is made based on our estimate of historical experience rates as well as considering economic conditions and contractual terms. To date, actual distributor claims activity has been materially consistent with the provisions we have made based on our historical estimates. However, because of the inherent nature of estimates, there is always a risk that there could be significant differences between actual amounts and our estimates. Different judgments or estimates could result in variances that might be significant to reported operating results. We also record reductions of revenue for rebates in the same period that the related revenue is recorded. We accrue 100% of potential rebates at the time of sale. We reverse the accrual of unclaimed rebate amounts as specific rebate programs contractually end and when we believe unclaimed rebates are no longer subject to payment and will not be paid. Thus, the reversal of unclaimed rebates may have a positive impact on our"
+        ],
+        [
+          "-",
+          "net"
+        ],
+        [
+          "=",
+          "revenue and net income in subsequent periods."
+        ]
+      ],
+      "similarity": 0.97
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 69,
+      "text": "Our contracts may contain more than one performance obligation. Judgment is required in determining whether each performance obligation within a customer contract is distinct. Except for non-recurring engineering arrangements, products, subscriptions and services function on a standalone basis and do not require a significant amount of integration or interdependency. Therefore, multiple performance obligations contained within a customer contract are considered distinct and are not combined for revenue recognition purposes."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 50,
+      "text": "We allocate the total transaction price to each distinct performance obligation in an arrangement with multiple performance obligations on a relative standalone selling price basis. In most cases, we can establish standalone selling price based on directly observable prices of products, subscriptions or services sold separately in comparable circumstances to"
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 36,
+      "text": "similar customers. If standalone selling price is not directly observable, such as when we do not sell a product, subscription or service separately, we determine standalone selling price based on market data and other observable inputs."
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "guidance",
+        "liquidity"
+      ],
+      "key": false,
+      "changed_words": 2,
+      "diff": [
+        [
+          "=",
+          "Determining the fair value of a reporting unit involves the use of significant estimates and assumptions. Our goodwill impairment test uses both the income approach and the market approach to estimate a reporting unit's fair value. The income approach is based on the discounted cash flow method that uses the reporting unit estimates for forecasted future financial performance, including revenues, operating expenses, and taxes, as well as working capital and capital asset requirements. These estimates are developed as part of our long-term planning process based on assumed market segment growth rates and our assumed market segment share, estimated costs based on historical data and various internal estimates. Projected cash flows are then discounted to a present value employing a discount rate that properly accounts for the estimated market weighted-average cost of capital, as well as any risk unique to the subject cash flows. The market approach is based on weighting the financial multiples of comparable companies and applying a control premium. A reporting unit's carrying"
+        ],
+        [
+          "-",
+          "value"
+        ],
+        [
+          "+",
+          "amount"
+        ],
+        [
+          "=",
+          "represents the assignment of various assets and liabilities, excluding certain corporate assets and liabilities, such as cash and debt."
+        ]
+      ],
+      "similarity": 0.99
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 28,
+      "text": "believe the assumptions and estimates we have made in the past have been reasonable and appropriate, changes in assumptions and estimates could materially impact our reported financial results."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 31,
+      "diff": [
+        [
+          "=",
+          "We operate on a 52- or 53-week fiscal year ending on the Sunday closest to October 31. Our fiscal"
+        ],
+        [
+          "-",
+          "year"
+        ],
+        [
+          "+",
+          "years 2026 and"
+        ],
+        [
+          "=",
+          "2025"
+        ],
+        [
+          "-",
+          "was a 52-week fiscal year. Fiscal year 2024 was a 53-week fiscal year and fiscal year 2023 was a 52-week fiscal year."
+        ],
+        [
+          "+",
+          "each consisted of 52 weeks."
+        ]
+      ],
+      "similarity": 0.58
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 83,
+      "text": "In fiscal year 2025, we included upfront license revenue of $7,800 million within products revenue. To conform to the current year presentation, we reclassified $4,601 million of upfront license revenue from subscriptions and services revenue to products revenue for fiscal year 2024. We also reclassified the related costs for the upfront license revenue, which were immaterial, for the periods presented. See Note 3. \u201cRevenue from Contracts with Customers\u201d in Part II, Item 8. of this Annual Report on Form 10-K for additional information."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 10,
+      "diff": [
+        [
+          "=",
+          "A relatively small number of customers account for a significant portion of our"
+        ],
+        [
+          "-",
+          "net"
+        ],
+        [
+          "=",
+          "revenue. Direct sales to one semiconductor solutions customer, which is a distributor, accounted for"
+        ],
+        [
+          "+",
+          "49% and"
+        ],
+        [
+          "=",
+          "32%"
+        ],
+        [
+          "-",
+          "and 28%"
+        ],
+        [
+          "=",
+          "of our"
+        ],
+        [
+          "-",
+          "net"
+        ],
+        [
+          "=",
+          "revenue for fiscal years"
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2026"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "2024,"
+        ],
+        [
+          "+",
+          "2025,"
+        ],
+        [
+          "=",
+          "respectively."
+        ]
+      ],
+      "similarity": 0.97
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 26,
+      "text": "revenue is ultimately dependent on sales of either our product or our customers\u2019 product incorporating our product, to end customers located in China (including Hong Kong)."
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 13,
+      "text": "The following tables set forth net revenue by segment for the periods presented:"
+    },
+    {
+      "kind": "revised",
+      "topics": [
+        "demand"
+      ],
+      "key": false,
+      "changed_words": 3,
+      "diff": [
+        [
+          "-",
+          "Operating income"
+        ],
+        [
+          "+",
+          "Revenue"
+        ],
+        [
+          "=",
+          "from our semiconductor solutions segment increased due to strong demand for our networking solutions, primarily custom AI accelerators and AI networking products."
+        ]
+      ],
+      "similarity": 0.94
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 40,
+      "diff": [
+        [
+          "=",
+          "Research and development expense increased"
+        ],
+        [
+          "-",
+          "$1,667"
+        ],
+        [
+          "+",
+          "$849"
+        ],
+        [
+          "=",
+          "million, or"
+        ],
+        [
+          "-",
+          "18%,"
+        ],
+        [
+          "+",
+          "8%,"
+        ],
+        [
+          "=",
+          "in fiscal year"
+        ],
+        [
+          "-",
+          "2025,"
+        ],
+        [
+          "+",
+          "2026,"
+        ],
+        [
+          "=",
+          "compared to the prior fiscal year. The increase was primarily due to higher stock-based"
+        ],
+        [
+          "-",
+          "compensation."
+        ],
+        [
+          "+",
+          "compensation reflecting the full impact of the Two-Year Equity Awards granted in the second quarter of fiscal year 2025, and higher engineering project costs, offset by an impact from a decrease in headcount."
+        ]
+      ],
+      "similarity": 0.63
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 23,
+      "diff": [
+        [
+          "=",
+          "Selling, general and administrative expense decreased"
+        ],
+        [
+          "-",
+          "$748"
+        ],
+        [
+          "+",
+          "$118"
+        ],
+        [
+          "=",
+          "million, or"
+        ],
+        [
+          "-",
+          "15%,"
+        ],
+        [
+          "+",
+          "3%,"
+        ],
+        [
+          "=",
+          "in fiscal year"
+        ],
+        [
+          "-",
+          "2025,"
+        ],
+        [
+          "+",
+          "2026,"
+        ],
+        [
+          "=",
+          "compared to the prior fiscal year. The decrease was primarily due to lower"
+        ],
+        [
+          "+",
+          "acquisition-related costs and lower"
+        ],
+        [
+          "=",
+          "compensation resulting from a decrease in"
+        ],
+        [
+          "-",
+          "headcount and lower VMware acquisition-related costs, partially offset by higher stock-based compensation."
+        ],
+        [
+          "+",
+          "headcount."
+        ]
+      ],
+      "similarity": 0.81
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 40,
+      "text": "Amortization of acquisition-related intangible assets recognized in operating expenses decreased $1,213 million, or 37%, in fiscal year 2025, compared to the prior fiscal year primarily due to full amortization of customer-related intangible assets from previous software acquisitions other than VMware."
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 38,
+      "text": "Restructuring and other charges recognized in operating expenses decreased $942 million, or 61%, in fiscal year 2025, compared to the prior fiscal year primarily due to lower employee termination costs associated with the integration of the VMware business."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 41,
+      "diff": [
+        [
+          "=",
+          "During the fiscal quarter ended May 4, 2025, we granted two-year time- and market-based restricted stock unit awards (the \u201cTwo-Year Equity Awards\u201d), in lieu of our annual employee equity awards historically granted in the second quarter of each fiscal year. Each"
+        ],
+        [
+          "+",
+          "of the"
+        ],
+        [
+          "=",
+          "Two-Year Equity"
+        ],
+        [
+          "-",
+          "Award"
+        ],
+        [
+          "+",
+          "Awards"
+        ],
+        [
+          "=",
+          "vests on the same basis as two annual grants with staggered vesting start dates"
+        ],
+        [
+          "+",
+          "of March 15, 2025 and March 15, 2026 and successive four-year vesting periods. We recognize stock-based compensation expense related to these awards from the grant date through their respective vesting date, ranging from four to five years."
+        ]
+      ],
+      "similarity": 0.74
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 37,
+      "text": "of March 15, 2025 and March 15, 2026 and successive four-year vesting periods. We recognize stock-based compensation expense related to these awards from the grant date through their respective vesting date, ranging from four to five years."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 43,
+      "diff": [
+        [
+          "=",
+          "Total stock-based compensation expense was"
+        ],
+        [
+          "-",
+          "$7,568"
+        ],
+        [
+          "+",
+          "$8,328"
+        ],
+        [
+          "=",
+          "million and"
+        ],
+        [
+          "-",
+          "$5,670"
+        ],
+        [
+          "+",
+          "$7,568"
+        ],
+        [
+          "=",
+          "million for fiscal years"
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2026"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "2024,"
+        ],
+        [
+          "+",
+          "2025,"
+        ],
+        [
+          "=",
+          "respectively. The increase was primarily due to the"
+        ],
+        [
+          "+",
+          "full impact in the current fiscal year of the"
+        ],
+        [
+          "=",
+          "Two-Year Equity Awards granted"
+        ],
+        [
+          "-",
+          "at higher grant-date fair values, partially offset by"
+        ],
+        [
+          "+",
+          "during"
+        ],
+        [
+          "=",
+          "the"
+        ],
+        [
+          "-",
+          "full vesting and forfeitures"
+        ],
+        [
+          "+",
+          "second quarter"
+        ],
+        [
+          "=",
+          "of"
+        ],
+        [
+          "-",
+          "certain equity awards assumed in the VMware acquisition."
+        ],
+        [
+          "+",
+          "fiscal year 2025."
+        ]
+      ],
+      "similarity": 0.6
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 36,
+      "diff": [
+        [
+          "=",
+          "Unallocated expenses include"
+        ],
+        [
+          "+",
+          "stock-based compensation expense,"
+        ],
+        [
+          "=",
+          "amortization of acquisition-related intangible assets,"
+        ],
+        [
+          "-",
+          "stock-based compensation expense,"
+        ],
+        [
+          "=",
+          "restructuring and other charges,"
+        ],
+        [
+          "+",
+          "acquisition-related costs,"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "acquisition-related costs"
+        ],
+        [
+          "+",
+          "other costs,"
+        ],
+        [
+          "=",
+          "which are not used in evaluating the results of, or in allocating resources to, our segments. Unallocated expenses"
+        ],
+        [
+          "-",
+          "decreased 4%"
+        ],
+        [
+          "+",
+          "increased 1%"
+        ],
+        [
+          "=",
+          "in fiscal year"
+        ],
+        [
+          "-",
+          "2025,"
+        ],
+        [
+          "+",
+          "2026,"
+        ],
+        [
+          "=",
+          "compared to the prior fiscal year,"
+        ],
+        [
+          "-",
+          "primarily"
+        ],
+        [
+          "=",
+          "due to"
+        ],
+        [
+          "-",
+          "lower amortization of acquisition-related intangible assets, restructuring and other charges, and acquisition-related costs, partially offset by higher"
+        ],
+        [
+          "=",
+          "stock-based compensation expense."
+        ]
+      ],
+      "similarity": 0.74
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 91,
+      "diff": [
+        [
+          "=",
+          "Other income, net. Other income, net includes interest income, gains and losses on investments, foreign currency remeasurement and other miscellaneous items. Other income, net, was"
+        ],
+        [
+          "-",
+          "$455"
+        ],
+        [
+          "+",
+          "$518"
+        ],
+        [
+          "=",
+          "million and"
+        ],
+        [
+          "-",
+          "$406"
+        ],
+        [
+          "+",
+          "$455"
+        ],
+        [
+          "=",
+          "million for fiscal years"
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2026"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "2024,"
+        ],
+        [
+          "+",
+          "2025,"
+        ],
+        [
+          "=",
+          "respectively."
+        ],
+        [
+          "-",
+          "The increase was primarily due to"
+        ],
+        [
+          "+",
+          "Interest income increased as a result of higher invested balances. For fiscal year 2026, we had a $315 million gain from the reversal of excise tax charges on our acquisition of VMware, Inc., as the final Inflation Reduction Act of 2022 regulations exempted purchases of common stock on acquisitions from excise tax. For fiscal year 2025, we had"
+        ],
+        [
+          "=",
+          "a gain on the sale of a"
+        ],
+        [
+          "-",
+          "business, partially offset by lower interest income as a result of lower interest rates on lower invested balances."
+        ],
+        [
+          "+",
+          "business."
+        ]
+      ],
+      "similarity": 0.52
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 43,
+      "diff": [
+        [
+          "+",
+          "Provision for (benefit from) income taxes. The provision for income taxes was $6,789 million for fiscal year 2026 and was primarily due to income before income taxes, partially offset by excess tax benefits from stock-based awards."
+        ],
+        [
+          "=",
+          "The benefit from income taxes was $397 million for fiscal year"
+        ],
+        [
+          "-",
+          "2025,"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          "and was primarily due to the recognition of uncertain tax benefits from expiration of statutes of limitations and audit settlements, and excess tax benefits from stock-based awards, partially offset by income from operations and a valuation allowance against our"
+        ],
+        [
+          "-",
+          "CAMT"
+        ],
+        [
+          "+",
+          "Corporate Alternative Minimum Tax"
+        ],
+        [
+          "=",
+          "credits."
+        ]
+      ],
+      "similarity": 0.72
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 58,
+      "text": "The provision for income taxes was $3,748 million for fiscal year 2024, and was primarily due to the impact of a non-recurring intra-group transfer of certain IP rights to the United States as a result of supply chain realignment and the resulting shift in the jurisdictional mix of income, partially offset by excess tax benefits from stock-based awards."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 48,
+      "text": "The effective tax rate changed from a benefit of 1.7% in fiscal year 2025 to an expense of 13.0% in fiscal year 2026. The increase was primarily due to the recognition of uncertain tax benefits from expiration of statutes of limitations and audit settlements in fiscal year 2025."
+    },
+    {
+      "kind": "figures",
+      "topics": [],
+      "key": false,
+      "changed_words": 16,
+      "diff": [
+        [
+          "=",
+          "Working capital increased to"
+        ],
+        [
+          "+",
+          "$44,216 million at November 1, 2026 from"
+        ],
+        [
+          "=",
+          "$13,059 million at November 2,"
+        ],
+        [
+          "-",
+          "2025 from $2,898 million at November 3, 2024."
+        ],
+        [
+          "+",
+          "2025."
+        ],
+        [
+          "=",
+          "The increase was primarily attributable to the following:"
+        ]
+      ]
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 22,
+      "diff": [
+        [
+          "=",
+          "\u2022Trade accounts receivable, net increased to"
+        ],
+        [
+          "+",
+          "$19,910 million at November 1, 2026 from"
+        ],
+        [
+          "=",
+          "$7,145 million at November 2, 2025"
+        ],
+        [
+          "-",
+          "from $4,416 million at November 3, 2024"
+        ],
+        [
+          "=",
+          "primarily due to higher"
+        ],
+        [
+          "-",
+          "billings."
+        ],
+        [
+          "+",
+          "semiconductor revenue and the timing of collections."
+        ]
+      ],
+      "similarity": 0.81
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 27,
+      "text": "\u2022Accounts payable increased to $6,243 million at November 1, 2026 from $1,560 million at November 2, 2025 primarily due to the timing of inventory purchases and payments."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 38,
+      "diff": [
+        [
+          "=",
+          "\u2022Other current"
+        ],
+        [
+          "-",
+          "assets"
+        ],
+        [
+          "+",
+          "liabilities"
+        ],
+        [
+          "=",
+          "increased to"
+        ],
+        [
+          "-",
+          "$5,980"
+        ],
+        [
+          "+",
+          "$14,739 million at November 1, 2026 from $11,673"
+        ],
+        [
+          "=",
+          "million at November 2, 2025"
+        ],
+        [
+          "-",
+          "from $4,071 million at November 3, 2024"
+        ],
+        [
+          "=",
+          "primarily from higher"
+        ],
+        [
+          "-",
+          "software"
+        ],
+        [
+          "=",
+          "contract"
+        ],
+        [
+          "-",
+          "assets,"
+        ],
+        [
+          "+",
+          "liabilities and income tax payable,"
+        ],
+        [
+          "=",
+          "offset in part by"
+        ],
+        [
+          "-",
+          "lower prepaid taxes and the sale"
+        ],
+        [
+          "+",
+          "recognition"
+        ],
+        [
+          "=",
+          "of"
+        ],
+        [
+          "-",
+          "assets held for sale."
+        ],
+        [
+          "+",
+          "software revenue."
+        ]
+      ],
+      "similarity": 0.65
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 76,
+      "text": "In April 2025, our Board of Directors authorized a stock repurchase program to repurchase up to $10 billion of our common stock from time to time through December 31, 2025, which was extended to December 31, 2026 subsequent to fiscal year 2025. During fiscal year 2025, we repurchased and retired 16 million shares of our common stock for $2,450 million with a $7,550 million remaining authorized amount available for future purchases as of November 2, 2025."
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 77,
+      "text": "Repurchases under this stock repurchase program may be effected through a variety of methods, including open market or privately negotiated purchases. The timing and amount of shares repurchased will depend on the stock price, business and market conditions, corporate and regulatory requirements, alternative investment opportunities, acquisition opportunities, and other factors. We are not obligated to repurchase any specific amount of shares of common stock, and the stock repurchase program may be suspended or terminated at any time."
+    },
+    {
+      "kind": "removed",
+      "topics": [],
+      "key": false,
+      "changed_words": 75,
+      "text": "In December 2021 and May 2022, our Board of Directors authorized stock repurchase programs to repurchase up to an aggregate of $20 billion of our common stock from time to time through December 31, 2023. During the first quarter of fiscal year 2024, we repurchased and retired 67 million shares of our common stock for $7,176 million, and all $20 billion of the aggregate authorized amount was utilized prior to expiration on December 31, 2023."
+    },
+    {
+      "kind": "added",
+      "topics": [],
+      "key": false,
+      "changed_words": 27,
+      "text": "During fiscal years 2026 and 2025, we repurchased and retired 25 million and 16 million shares of our common stock for $8,450 million and $2,450 million, respectively."
+    },
+    {
+      "kind": "revised",
+      "topics": [],
+      "key": false,
+      "changed_words": 61,
+      "diff": [
+        [
+          "=",
+          "During fiscal years"
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2026"
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "-",
+          "2024,"
+        ],
+        [
+          "+",
+          "2025,"
+        ],
+        [
+          "=",
+          "we"
+        ],
+        [
+          "-",
+          "paid $3,860"
+        ],
+        [
+          "+",
+          "withheld 6"
+        ],
+        [
+          "=",
+          "million and"
+        ],
+        [
+          "-",
+          "$5,216 million, respectively,"
+        ],
+        [
+          "+",
+          "17 million shares from employees"
+        ],
+        [
+          "=",
+          "in"
+        ],
+        [
+          "-",
+          "employee"
+        ],
+        [
+          "+",
+          "connection with"
+        ],
+        [
+          "=",
+          "withholding taxes due upon the vesting of"
+        ],
+        [
+          "-",
+          "net settled"
+        ],
+        [
+          "=",
+          "equity"
+        ],
+        [
+          "-",
+          "awards. We withheld 17"
+        ],
+        [
+          "+",
+          "awards and paid $1,843"
+        ],
+        [
+          "=",
+          "million and"
+        ],
+        [
+          "-",
+          "38"
         ],
         [
           "+",
@@ -2506,10 +2993,46 @@
         ],
         [
           "=",
-          "million in employee withholding taxes due upon the vesting of net settled equity awards and withheld 17 million shares from employees in connection with such net share settlements. In the current year fiscal period, we settled withholding taxes upon the vesting of employee equity awards using proceeds from the sale of a portion of the vested shares."
+          "million"
+        ],
+        [
+          "-",
+          "shares of common stock from employees"
+        ],
+        [
+          "=",
+          "in"
+        ],
+        [
+          "-",
+          "connection with such net share settlements during fiscal years 2025 and 2024,"
+        ],
+        [
+          "+",
+          "withholding taxes,"
+        ],
+        [
+          "=",
+          "respectively. In"
+        ],
+        [
+          "+",
+          "the first three quarters of fiscal year 2026 and"
+        ],
+        [
+          "=",
+          "the second half of fiscal year 2025, we settled withholding taxes"
+        ],
+        [
+          "+",
+          "due"
+        ],
+        [
+          "=",
+          "upon the vesting of employee equity awards using proceeds from the sale of a portion of the vested shares."
         ]
       ],
-      "similarity": 0.98
+      "similarity": 0.69
     }
   ]
 }
