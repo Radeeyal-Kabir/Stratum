@@ -1199,36 +1199,13 @@
         "kind": "capital",
         "statements": [
           {
-            "accession": "0000723125-24-000027",
-            "form": "10-K",
-            "filed": "2024-10-04",
-            "period_end": "2024-08-29",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312524000027/mu-20240829.htm",
-            "quote": "We estimate capital expenditures in 2025 for property, plant, and equipment, net of proceeds from government incentives, to be around mid-30% range of revenue for the year.",
-            "change": "original"
-          },
-          {
             "accession": "0000723125-24-000047",
             "form": "10-Q",
             "filed": "2024-12-19",
             "period_end": "2024-11-28",
             "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312524000047/mu-20241128.htm",
             "quote": "We estimate capital expenditures in 2025 for property, plant, and equipment, net of proceeds from government incentives, to be approximately $14 billion plus or minus $500 million.",
-            "change": "revised",
-            "diff": [
-              [
-                "=",
-                "We estimate capital expenditures in 2025 for property, plant, and equipment, net of proceeds from government incentives, to be"
-              ],
-              [
-                "-",
-                "around mid-30% range of revenue for the year."
-              ],
-              [
-                "+",
-                "approximately $14 billion plus or minus $500 million."
-              ]
-            ]
+            "change": "original"
           },
           {
             "accession": "0000723125-25-000009",
@@ -1401,11 +1378,46 @@
                 "billion in 2026."
               ]
             ]
+          },
+          {
+            "accession": "0000723125-26-000023",
+            "form": "10-K",
+            "filed": "2026-10-09",
+            "period_end": "2026-09-03",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+            "quote": "We estimate capital expenditures for property, plant, and equipment, net of proceeds from government incentives, to be approximately $11.5 billion in the first quarter of 2027, approximately $25 billion in the first six months of 2027, and higher in the second half of 2027.",
+            "change": "revised",
+            "diff": [
+              [
+                "=",
+                "We estimate capital expenditures for property, plant, and equipment, net of proceeds from government incentives, to be approximately"
+              ],
+              [
+                "-",
+                "$27"
+              ],
+              [
+                "+",
+                "$11.5"
+              ],
+              [
+                "=",
+                "billion in"
+              ],
+              [
+                "-",
+                "2026."
+              ],
+              [
+                "+",
+                "the first quarter of 2027, approximately $25 billion in the first six months of 2027, and higher in the second half of 2027."
+              ]
+            ]
           }
         ],
-        "id": "c1",
-        "first_seen": "2024-10-04",
-        "last_seen": "2026-06-25",
+        "id": "c2",
+        "first_seen": "2024-12-19",
+        "last_seen": "2026-10-09",
         "status": "revised"
       },
       {
@@ -1467,73 +1479,20 @@
                 "2028."
               ]
             ]
+          },
+          {
+            "accession": "0000723125-26-000023",
+            "form": "10-K",
+            "filed": "2026-10-09",
+            "period_end": "2026-09-03",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+            "quote": "Construction activities for the second Idaho fab began in 2026, and we expect initial wafer output by late calendar 2028.",
+            "change": "reworded"
           }
         ],
         "id": "c4",
         "first_seen": "2025-12-18",
-        "last_seen": "2026-06-25",
-        "status": "revised"
-      },
-      {
-        "kind": "capital",
-        "statements": [
-          {
-            "accession": "0000723125-25-000046",
-            "form": "10-Q",
-            "filed": "2025-12-18",
-            "period_end": "2025-11-27",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000046/mu-20251127.htm",
-            "quote": "We plan to break ground on our first New York fab in early calendar 2026, which will provide supply in 2030 and beyond.",
-            "change": "original"
-          },
-          {
-            "accession": "0000723125-26-000006",
-            "form": "10-Q",
-            "filed": "2026-03-19",
-            "period_end": "2026-02-26",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000006/mu-20260226.htm",
-            "quote": "In January 2026, we broke ground on our first New York fab, which will provide supply in 2030 and beyond.",
-            "change": "revised",
-            "diff": [
-              [
-                "-",
-                "We plan to break"
-              ],
-              [
-                "+",
-                "In January 2026, we broke"
-              ],
-              [
-                "=",
-                "ground on our first New York"
-              ],
-              [
-                "-",
-                "fab in early calendar 2026,"
-              ],
-              [
-                "+",
-                "fab,"
-              ],
-              [
-                "=",
-                "which will provide supply in 2030 and beyond."
-              ]
-            ]
-          },
-          {
-            "accession": "0000723125-26-000015",
-            "form": "10-Q",
-            "filed": "2026-06-25",
-            "period_end": "2026-05-28",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm",
-            "quote": "In January 2026, we broke ground on our first New York fab, which will provide supply in 2030 and beyond.",
-            "change": "same"
-          }
-        ],
-        "id": "c5",
-        "first_seen": "2025-12-18",
-        "last_seen": "2026-06-25",
+        "last_seen": "2026-10-09",
         "status": "revised"
       },
       {
@@ -1570,48 +1529,57 @@
                 "mid-calendar 2027."
               ]
             ]
+          },
+          {
+            "accession": "0000723125-26-000023",
+            "form": "10-K",
+            "filed": "2026-10-09",
+            "period_end": "2026-09-03",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+            "quote": "We expect this site to support meaningful product shipments from the existing fab beginning in mid-calendar 2027.",
+            "change": "same"
           }
         ],
         "id": "c8",
         "first_seen": "2026-03-19",
-        "last_seen": "2026-06-25",
+        "last_seen": "2026-10-09",
         "status": "revised"
       },
       {
-        "kind": "capital",
+        "kind": "milestone",
         "statements": [
           {
-            "accession": "0000723125-25-000046",
-            "form": "10-Q",
-            "filed": "2025-12-18",
-            "period_end": "2025-11-27",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000046/mu-20251127.htm",
-            "quote": "India: our assembly and test facility in Gujarat has initiated pilot production and will ramp in 2026;",
+            "accession": "0000723125-26-000023",
+            "form": "10-K",
+            "filed": "2026-10-09",
+            "period_end": "2026-09-03",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+            "quote": "Nearly all of the deposits are scheduled to be repaid between 2029 and 2031.",
             "change": "original"
-          },
-          {
-            "accession": "0000723125-26-000006",
-            "form": "10-Q",
-            "filed": "2026-03-19",
-            "period_end": "2026-02-26",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000006/mu-20260226.htm",
-            "quote": "India: Our assembly and test facility in Gujarat commenced commercial shipments and will start ramping production in 2026;",
-            "change": "reworded"
-          },
-          {
-            "accession": "0000723125-26-000015",
-            "form": "10-Q",
-            "filed": "2026-06-25",
-            "period_end": "2026-05-28",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm",
-            "quote": "India: Our assembly and test facility in Gujarat commenced commercial shipments and will start ramping production in 2026;",
-            "change": "same"
           }
         ],
-        "id": "c6",
-        "first_seen": "2025-12-18",
-        "last_seen": "2026-06-25",
-        "status": "unchanged"
+        "id": "c10",
+        "first_seen": "2026-10-09",
+        "last_seen": "2026-10-09",
+        "status": "new"
+      },
+      {
+        "kind": "milestone",
+        "statements": [
+          {
+            "accession": "0000723125-26-000023",
+            "form": "10-K",
+            "filed": "2026-10-09",
+            "period_end": "2026-09-03",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+            "quote": "The project will expand available cleanroom space and we expect initial output in late calendar 2028, enhancing our advanced memory manufacturing capabilities and supporting future customer demand;",
+            "change": "original"
+          }
+        ],
+        "id": "c11",
+        "first_seen": "2026-10-09",
+        "last_seen": "2026-10-09",
+        "status": "new"
       },
       {
         "kind": "capital",
@@ -1631,27 +1599,27 @@
             "filed": "2026-06-25",
             "period_end": "2026-05-28",
             "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm",
+            "quote": "This facility will provide additional cleanroom space when it becomes operational in the second half of calendar 2028, helping address growing market demand for NAND technology driven by the rapid expansion of AI and data-centric applications; and",
+            "change": "same"
+          },
+          {
+            "accession": "0000723125-26-000023",
+            "form": "10-K",
+            "filed": "2026-10-09",
+            "period_end": "2026-09-03",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
             "quote": "This facility will provide additional cleanroom space when it becomes operational in the second half of calendar 2028, helping address growing market demand for NAND technology driven by the rapid expansion of AI and data-centric applications; and",
             "change": "same"
           }
         ],
         "id": "c7",
         "first_seen": "2026-03-19",
-        "last_seen": "2026-06-25",
+        "last_seen": "2026-10-09",
         "status": "unchanged"
       },
       {
         "kind": "capital",
         "statements": [
-          {
-            "accession": "0000723125-24-000027",
-            "form": "10-K",
-            "filed": "2024-10-04",
-            "period_end": "2024-08-29",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312524000027/mu-20240829.htm",
-            "quote": "We expect construction site preparation to begin in calendar 2025, with production anticipated to ramp in the latter half of the decade.",
-            "change": "original"
-          },
           {
             "accession": "0000723125-24-000047",
             "form": "10-Q",
@@ -1659,7 +1627,7 @@
             "period_end": "2024-11-28",
             "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312524000047/mu-20241128.htm",
             "quote": "We expect construction site preparation to begin in calendar 2025, with production anticipated to ramp in the latter half of the decade.",
-            "change": "same"
+            "change": "original"
           },
           {
             "accession": "0000723125-25-000009",
@@ -1726,9 +1694,107 @@
             ]
           }
         ],
-        "id": "c2",
-        "first_seen": "2024-10-04",
+        "id": "c3",
+        "first_seen": "2024-12-19",
         "last_seen": "2025-06-26",
+        "status": "not_repeated"
+      },
+      {
+        "kind": "capital",
+        "statements": [
+          {
+            "accession": "0000723125-25-000046",
+            "form": "10-Q",
+            "filed": "2025-12-18",
+            "period_end": "2025-11-27",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000046/mu-20251127.htm",
+            "quote": "We plan to break ground on our first New York fab in early calendar 2026, which will provide supply in 2030 and beyond.",
+            "change": "original"
+          },
+          {
+            "accession": "0000723125-26-000006",
+            "form": "10-Q",
+            "filed": "2026-03-19",
+            "period_end": "2026-02-26",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000006/mu-20260226.htm",
+            "quote": "In January 2026, we broke ground on our first New York fab, which will provide supply in 2030 and beyond.",
+            "change": "revised",
+            "diff": [
+              [
+                "-",
+                "We plan to break"
+              ],
+              [
+                "+",
+                "In January 2026, we broke"
+              ],
+              [
+                "=",
+                "ground on our first New York"
+              ],
+              [
+                "-",
+                "fab in early calendar 2026,"
+              ],
+              [
+                "+",
+                "fab,"
+              ],
+              [
+                "=",
+                "which will provide supply in 2030 and beyond."
+              ]
+            ]
+          },
+          {
+            "accession": "0000723125-26-000015",
+            "form": "10-Q",
+            "filed": "2026-06-25",
+            "period_end": "2026-05-28",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm",
+            "quote": "In January 2026, we broke ground on our first New York fab, which will provide supply in 2030 and beyond.",
+            "change": "same"
+          }
+        ],
+        "id": "c5",
+        "first_seen": "2025-12-18",
+        "last_seen": "2026-06-25",
+        "status": "not_repeated"
+      },
+      {
+        "kind": "capital",
+        "statements": [
+          {
+            "accession": "0000723125-25-000046",
+            "form": "10-Q",
+            "filed": "2025-12-18",
+            "period_end": "2025-11-27",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000046/mu-20251127.htm",
+            "quote": "India: our assembly and test facility in Gujarat has initiated pilot production and will ramp in 2026;",
+            "change": "original"
+          },
+          {
+            "accession": "0000723125-26-000006",
+            "form": "10-Q",
+            "filed": "2026-03-19",
+            "period_end": "2026-02-26",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000006/mu-20260226.htm",
+            "quote": "India: Our assembly and test facility in Gujarat commenced commercial shipments and will start ramping production in 2026;",
+            "change": "reworded"
+          },
+          {
+            "accession": "0000723125-26-000015",
+            "form": "10-Q",
+            "filed": "2026-06-25",
+            "period_end": "2026-05-28",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm",
+            "quote": "India: Our assembly and test facility in Gujarat commenced commercial shipments and will start ramping production in 2026;",
+            "change": "same"
+          }
+        ],
+        "id": "c6",
+        "first_seen": "2025-12-18",
+        "last_seen": "2026-06-25",
         "status": "not_repeated"
       },
       {
@@ -1780,7 +1846,7 @@
             "change": "same"
           }
         ],
-        "id": "c3",
+        "id": "c1",
         "first_seen": "2024-12-19",
         "last_seen": "2025-06-26",
         "status": "not_repeated"
@@ -5495,7 +5561,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-17T13:09:12+00:00",
+  "generated_at": "2026-12-18T12:50:44+00:00",
   "quality": {
     "checked": "first build, by hand",
     "revised": {
